@@ -1,0 +1,1546 @@
+{"_meta": {"layer": "글자 뜻(영어·베트남어·스페인어)", "version": "v2026.12.09", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["새김자막(Saegim) — AI 두 모델 합의분", "베트남어 독음 대조 자료: Unicode, Inc. Unihan Database(https://www.unicode.org/charts/unihan.html), Unicode License V3(kVietnamese, 값을 옮겨 싣지 않고 대조에만 사용)·한국어 위키낱말사전(https://ko.wiktionary.org)·영어 위키낱말사전(https://en.wiktionary.org), CC BY-SA 4.0"], "description": "dict-hun-en/vi/es.js 의 HUN_EN·HUN_VI·HUN_ES. 낱말을 이루는 한자 글자별 뜻(' · '로 구분). vi_type=sino_vietnamese_reading 이면 한월 독음.", "rows": 1545, "generated_from_commit": "ea10d158c7d93d7607429f52c89557ed8bb04921"}}
+{"word": "가격표", "label": "價格表", "en": "price · rate · list", "vi": "giá · mức · bảng", "vi_type": "char_gloss"}
+{"word": "가능", "label": "可能", "en": "can · able", "vi": "khả năng", "vi_type": "sino_vietnamese_reading"}
+{"word": "가능성", "label": "可能性", "en": "can · able · nature", "vi": "được · có thể · tính", "vi_type": "char_gloss"}
+{"word": "가로등", "label": "街路燈", "en": "street · road · lamp", "vi": "phố · đường · đèn", "vi_type": "char_gloss"}
+{"word": "가로수", "label": "街路樹", "en": "street · road · tree", "vi": "phố · đường · cây", "vi_type": "char_gloss"}
+{"word": "가면", "label": "假面", "en": "fake · face", "vi": "giả · mặt", "vi_type": "char_gloss"}
+{"word": "가사", "label": "歌詞", "en": "song · words", "vi": "ca từ", "vi_type": "sino_vietnamese_reading"}
+{"word": "가상", "label": "假想", "en": "false · imagine", "vi": "giả tưởng", "vi_type": "sino_vietnamese_reading"}
+{"word": "가속", "label": "加速", "en": "add · speed"}
+{"word": "가수", "label": "歌手", "en": "song · hand", "vi": "hát · người", "vi_type": "char_gloss"}
+{"word": "가식", "label": "假飾", "en": "false · decorate", "vi": "giả · tô vẽ", "vi_type": "char_gloss"}
+{"word": "가족", "label": "家族", "en": "home · clan", "vi": "nhà · họ", "vi_type": "char_gloss"}
+{"word": "가증", "label": "可憎", "en": "can · hate"}
+{"word": "가치", "label": "價値", "en": "price · worth", "vi": "giá trị", "vi_type": "sino_vietnamese_reading"}
+{"word": "가치관", "label": "價値觀", "en": "price · worth · view", "vi": "giá trị quan", "vi_type": "sino_vietnamese_reading"}
+{"word": "가혹", "label": "苛酷", "en": "harsh · severe"}
+{"word": "각개", "label": "各個", "en": "each · single", "vi": "mỗi · cái", "vi_type": "char_gloss"}
+{"word": "각막", "label": "角膜", "en": "horn · membrane", "vi": "sừng · màng", "vi_type": "char_gloss"}
+{"word": "각오", "label": "覺悟", "en": "realize · understand", "vi": "nhận ra · hiểu ra", "vi_type": "char_gloss"}
+{"word": "각인", "label": "刻印", "en": "carve · stamp", "vi": "khắc · dấu", "vi_type": "char_gloss"}
+{"word": "각자", "label": "各自", "en": "each · self", "vi": "mỗi · tự mình", "vi_type": "char_gloss"}
+{"word": "간단", "label": "簡單", "en": "simple · single", "vi": "giản đơn", "vi_type": "sino_vietnamese_reading"}
+{"word": "간략", "label": "簡略", "en": "simple · brief"}
+{"word": "간섭", "label": "干涉", "vi": "can thiệp", "vi_type": "sino_vietnamese_reading"}
+{"word": "간신", "label": "艱辛", "en": "hard · bitter"}
+{"word": "간절", "label": "懇切", "en": "earnest · urgent", "vi": "hết lòng · tha thiết", "vi_type": "char_gloss"}
+{"word": "간파", "label": "看破", "en": "see · break"}
+{"word": "갈등", "label": "葛藤", "en": "kudzu · wisteria", "vi": "sắn dây · dây leo", "vi_type": "char_gloss"}
+{"word": "갈망", "label": "渴望", "en": "thirst · hope", "vi": "khát vọng", "vi_type": "sino_vietnamese_reading"}
+{"word": "갈증", "label": "渴症", "en": "thirst · symptom", "vi": "khát · bệnh", "vi_type": "char_gloss"}
+{"word": "감각", "label": "感覺", "en": "feel · perceive", "vi": "cảm giác", "vi_type": "sino_vietnamese_reading"}
+{"word": "감당", "label": "堪當", "en": "bear · undertake", "vi": "chịu · gánh", "vi_type": "char_gloss"}
+{"word": "감독", "label": "監督", "en": "watch · oversee", "vi": "trông · thúc", "vi_type": "char_gloss"}
+{"word": "감동", "label": "感動", "en": "feel · move", "vi": "cảm động", "vi_type": "sino_vietnamese_reading"}
+{"word": "감미", "label": "甘味", "en": "sweet · taste", "vi": "ngọt · vị", "vi_type": "char_gloss"}
+{"word": "감미", "label": "甘美", "en": "sweet · beautiful", "vi": "ngọt · đẹp", "vi_type": "char_gloss"}
+{"word": "감사", "label": "感謝", "en": "feel · thank", "vi": "cảm tạ", "vi_type": "sino_vietnamese_reading"}
+{"word": "감성", "label": "感性", "en": "feel · nature"}
+{"word": "감옥", "label": "監獄", "en": "watch · prison", "vi": "coi · tù", "vi_type": "char_gloss"}
+{"word": "감정", "label": "感情", "en": "feel · emotion", "vi": "cảm nhận · lòng", "vi_type": "char_gloss"}
+{"word": "감정선", "label": "感情線", "en": "feel · emotion · line"}
+{"word": "감질", "label": "疳疾", "en": "malnutrition · illness"}
+{"word": "감탄", "label": "感歎", "en": "feel · sigh", "vi": "cảm thán", "vi_type": "sino_vietnamese_reading"}
+{"word": "강력", "label": "強力", "en": "strong · power"}
+{"word": "강림", "label": "降臨", "en": "descend · arrive", "vi": "xuống · đến", "vi_type": "char_gloss"}
+{"word": "강인", "label": "強靭", "en": "strong · tough", "vi": "mạnh · dai", "vi_type": "char_gloss"}
+{"word": "개념", "label": "槪念", "en": "general · thought"}
+{"word": "개론", "label": "槪論", "en": "general · discuss"}
+{"word": "개봉", "label": "開封", "en": "open · seal"}
+{"word": "개봉박두", "label": "開封迫頭", "en": "open · seal · near · head"}
+{"word": "개시", "label": "開始", "en": "open · begin"}
+{"word": "개인", "label": "個人", "en": "single · person"}
+{"word": "개입", "label": "介入", "en": "between · enter"}
+{"word": "개척", "label": "開拓", "en": "open · expand", "vi": "mở · mở rộng", "vi_type": "char_gloss"}
+{"word": "객기", "label": "客氣", "en": "guest · spirit", "vi": "khách · hơi", "vi_type": "char_gloss"}
+{"word": "객석", "label": "客席", "en": "guest · seat"}
+{"word": "갱신", "label": "更新", "en": "again · new", "vi": "đổi · mới", "vi_type": "char_gloss"}
+{"word": "거대", "label": "巨大", "en": "huge · big", "vi": "khổng lồ · to", "vi_type": "char_gloss"}
+{"word": "거리", "label": "距離", "en": "apart · separate", "vi": "cự ly", "vi_type": "sino_vietnamese_reading"}
+{"word": "거리감", "label": "距離感", "en": "gap · apart · feel"}
+{"word": "거부", "label": "拒否", "en": "block · no", "vi": "chống · không", "vi_type": "char_gloss"}
+{"word": "거실", "label": "居室", "en": "live · room"}
+{"word": "거인", "label": "巨人", "en": "huge · person", "vi": "to lớn · người", "vi_type": "char_gloss"}
+{"word": "거절", "label": "拒絕", "en": "refuse · cut"}
+{"word": "건반", "label": "鍵盤", "en": "key · tray"}
+{"word": "건배", "label": "乾杯", "en": "dry · cup"}
+{"word": "건전", "label": "健全", "en": "healthy · whole"}
+{"word": "건조", "label": "乾燥", "en": "dry · dry", "vi": "khô · khô", "vi_type": "char_gloss"}
+{"word": "걸작", "label": "傑作", "en": "great · work", "vi": "kiệt tác", "vi_type": "sino_vietnamese_reading"}
+{"word": "격파", "label": "擊破", "en": "strike · break"}
+{"word": "견고", "label": "堅固", "en": "firm · solid", "vi": "kiên cố", "vi_type": "sino_vietnamese_reading"}
+{"word": "견해", "label": "見解", "en": "see · understand"}
+{"word": "결과", "label": "結果", "en": "bear · fruit", "vi": "kết quả", "vi_type": "sino_vietnamese_reading"}
+{"word": "결국", "label": "結局", "vi": "kết cục", "vi_type": "sino_vietnamese_reading"}
+{"word": "결론", "label": "結論", "en": "tie · discuss", "vi": "kết luận", "vi_type": "sino_vietnamese_reading"}
+{"word": "결말", "label": "結末", "en": "tie · end", "vi": "thắt · cuối", "vi_type": "char_gloss"}
+{"word": "결속", "label": "結束", "en": "tie · bind", "vi": "nối · buộc", "vi_type": "char_gloss"}
+{"word": "결승", "label": "決勝", "en": "decide · win"}
+{"word": "결승선", "label": "決勝線", "en": "decide · win · line", "vi": "định đoạt · thắng · vạch", "vi_type": "char_gloss"}
+{"word": "결심", "label": "決心", "en": "decide · heart", "vi": "quyết tâm", "vi_type": "sino_vietnamese_reading"}
+{"word": "결여", "label": "缺如", "vi": "thiếu · như", "vi_type": "char_gloss"}
+{"word": "결정", "label": "決定", "en": "decide · settle", "vi": "quyết định", "vi_type": "sino_vietnamese_reading"}
+{"word": "결핍", "label": "缺乏", "en": "lack · scarce", "vi": "thiếu · thiếu thốn", "vi_type": "char_gloss"}
+{"word": "결핍증", "label": "缺乏症", "en": "missing · lack · symptom"}
+{"word": "겸손", "label": "謙遜", "en": "humble · modest", "vi": "khiêm tốn", "vi_type": "sino_vietnamese_reading"}
+{"word": "경계", "label": "境界", "en": "border · boundary", "vi": "cõi · ranh", "vi_type": "char_gloss"}
+{"word": "경계선", "label": "境界線", "en": "boundary · border · line", "vi": "cảnh · giới · đường", "vi_type": "char_gloss"}
+{"word": "경고음", "label": "警告音", "en": "warn · tell · sound"}
+{"word": "경례", "label": "敬禮", "vi": "kính · lễ", "vi_type": "char_gloss"}
+{"word": "경로", "label": "經路", "en": "pass · path", "vi": "qua · đường", "vi_type": "char_gloss"}
+{"word": "경멸", "label": "輕蔑", "en": "light · scorn", "vi": "khinh miệt", "vi_type": "sino_vietnamese_reading"}
+{"word": "경쟁", "label": "競爭", "en": "compete · fight", "vi": "cạnh tranh", "vi_type": "sino_vietnamese_reading"}
+{"word": "경찰", "label": "警察", "en": "warn · watch", "vi": "cảnh sát", "vi_type": "sino_vietnamese_reading"}
+{"word": "경험치", "label": "經驗値", "en": "pass · test · value"}
+{"word": "계기판", "label": "計器板", "en": "measure · instrument · board"}
+{"word": "계산", "label": "計算", "en": "count · calculate", "vi": "tính · đếm", "vi_type": "char_gloss"}
+{"word": "계산기", "label": "計算器", "en": "count · calculate · tool", "vi": "tính · đếm · dụng cụ", "vi_type": "char_gloss"}
+{"word": "계속", "label": "繼續", "en": "link · continue", "vi": "nối · tiếp", "vi_type": "char_gloss"}
+{"word": "계절", "label": "季節", "en": "season · segment", "vi": "mùa · đốt", "vi_type": "char_gloss"}
+{"word": "계획", "label": "計劃", "en": "count · draw", "vi": "kế hoạch", "vi_type": "sino_vietnamese_reading"}
+{"word": "고갈", "label": "枯渴", "en": "dry · thirsty"}
+{"word": "고결", "label": "高潔", "en": "high · pure", "vi": "cao khiết", "vi_type": "sino_vietnamese_reading"}
+{"word": "고고", "label": "孤高", "en": "alone · high", "vi": "cô đơn · cao", "vi_type": "char_gloss"}
+{"word": "고난", "label": "苦難", "en": "bitter · hard", "vi": "đắng · khó", "vi_type": "char_gloss"}
+{"word": "고독", "label": "孤獨", "en": "lonely · alone", "vi": "cô độc", "vi_type": "sino_vietnamese_reading"}
+{"word": "고립", "label": "孤立", "en": "alone · stand", "vi": "cô lập", "vi_type": "sino_vietnamese_reading"}
+{"word": "고민", "label": "苦悶", "en": "bitter · distress", "vi": "khổ · buồn bực", "vi_type": "char_gloss"}
+{"word": "고백", "label": "告白", "en": "tell · clear", "vi": "tỏ · trắng", "vi_type": "char_gloss"}
+{"word": "고생", "label": "苦生", "en": "bitter · life", "vi": "khổ · sống", "vi_type": "char_gloss"}
+{"word": "고역", "label": "苦役", "en": "bitter · labor", "vi": "khổ · việc", "vi_type": "char_gloss"}
+{"word": "고용", "label": "雇用", "en": "hire · use"}
+{"word": "고장", "label": "故障", "en": "fault · block"}
+{"word": "고집", "label": "固執", "en": "firm · grip", "vi": "cố chấp", "vi_type": "sino_vietnamese_reading"}
+{"word": "고통", "label": "苦痛", "en": "bitter · pain", "vi": "khổ · đau", "vi_type": "char_gloss"}
+{"word": "골반", "label": "骨盤", "en": "bone · basin", "vi": "xương · mâm", "vi_type": "char_gloss"}
+{"word": "공간", "label": "空間", "en": "empty · between", "vi": "không gian", "vi_type": "sino_vietnamese_reading"}
+{"word": "공감", "label": "共感", "en": "together · feel"}
+{"word": "공개", "label": "公開", "en": "public · open", "vi": "công khai", "vi_type": "sino_vietnamese_reading"}
+{"word": "공격", "label": "攻擊", "en": "attack · strike", "vi": "công kích", "vi_type": "sino_vietnamese_reading"}
+{"word": "공기", "label": "空氣", "en": "empty · air", "vi": "không khí", "vi_type": "sino_vietnamese_reading"}
+{"word": "공략법", "label": "攻略法", "en": "attack · capture · method", "vi": "đánh · chiếm · cách", "vi_type": "char_gloss"}
+{"word": "공백", "label": "空白", "en": "empty · white", "vi": "trống · trắng", "vi_type": "char_gloss"}
+{"word": "공복", "label": "空腹", "en": "empty · belly"}
+{"word": "공식", "label": "公式", "en": "official · form", "vi": "công thức", "vi_type": "sino_vietnamese_reading"}
+{"word": "공유", "label": "共有", "en": "together · have"}
+{"word": "공존", "label": "共存", "en": "together · exist"}
+{"word": "공통", "label": "共通", "en": "together · through", "vi": "cùng · thông nhau", "vi_type": "char_gloss"}
+{"word": "공통점", "label": "共通點", "en": "shared · common · point", "vi": "chung · thông suốt · nét", "vi_type": "char_gloss"}
+{"word": "공평", "label": "公平", "en": "fair · even", "vi": "công bình", "vi_type": "sino_vietnamese_reading"}
+{"word": "공포", "label": "恐怖", "en": "fear · dread", "vi": "sợ · hãi", "vi_type": "char_gloss"}
+{"word": "공포영화", "label": "恐怖映畫", "en": "fear · fear · project · picture", "vi": "sợ · hãi · chiếu · hình", "vi_type": "char_gloss"}
+{"word": "공항", "label": "空港", "en": "air · port"}
+{"word": "공허", "label": "空虛", "en": "empty · hollow", "vi": "trống · rỗng", "vi_type": "char_gloss"}
+{"word": "과감", "label": "果敢", "en": "decisive · daring", "vi": "dứt khoát · dám", "vi_type": "char_gloss"}
+{"word": "과거", "label": "過去", "en": "pass · go", "vi": "quá khứ", "vi_type": "sino_vietnamese_reading"}
+{"word": "과다", "label": "過多", "en": "over · many", "vi": "quá · nhiều", "vi_type": "char_gloss"}
+{"word": "과몰입", "label": "過沒入", "en": "excess · sink · enter"}
+{"word": "과분", "label": "過分", "en": "exceed · share", "vi": "vượt · phần", "vi_type": "char_gloss"}
+{"word": "과식", "label": "過食", "en": "excess · eat"}
+{"word": "과연", "label": "果然", "en": "indeed · so", "vi": "quả nhiên", "vi_type": "sino_vietnamese_reading"}
+{"word": "과열", "label": "過熱", "en": "over · heat", "vi": "quá nhiệt", "vi_type": "sino_vietnamese_reading"}
+{"word": "과자", "label": "菓子", "vi": "quả · cái", "vi_type": "char_gloss"}
+{"word": "과적", "label": "過積", "en": "exceed · load"}
+{"word": "과정", "label": "過程", "en": "pass · course", "vi": "quá trình", "vi_type": "sino_vietnamese_reading"}
+{"word": "과즙", "label": "果汁", "en": "fruit · juice"}
+{"word": "관객", "label": "觀客", "en": "watch · guest", "vi": "xem · khách", "vi_type": "char_gloss"}
+{"word": "관계자", "label": "關係者", "en": "link · tie · person"}
+{"word": "관련", "label": "關聯", "en": "relate · link", "vi": "gắn · nối", "vi_type": "char_gloss"}
+{"word": "관심", "label": "關心", "en": "connect · heart", "vi": "quan tâm", "vi_type": "sino_vietnamese_reading"}
+{"word": "관심사", "label": "關心事", "en": "link · heart · matter"}
+{"word": "관종", "label": "關種", "en": "attention · type"}
+{"word": "관측", "label": "觀測", "en": "watch · measure", "vi": "quan trắc", "vi_type": "sino_vietnamese_reading"}
+{"word": "관통", "label": "貫通", "en": "pierce · through"}
+{"word": "광기", "label": "狂氣", "en": "mad · spirit", "vi": "điên · khí", "vi_type": "char_gloss"}
+{"word": "광란", "label": "狂亂", "en": "mad · chaos", "vi": "cuồng loạn", "vi_type": "sino_vietnamese_reading"}
+{"word": "괴담", "label": "怪談", "en": "strange · tale", "vi": "lạ · chuyện", "vi_type": "char_gloss"}
+{"word": "괴물", "label": "怪物", "en": "strange · thing", "vi": "quái vật", "vi_type": "sino_vietnamese_reading"}
+{"word": "교묘", "label": "巧妙", "en": "skillful · subtle", "vi": "khéo · diệu", "vi_type": "char_gloss"}
+{"word": "교복", "label": "校服", "en": "school · clothes", "vi": "trường · áo", "vi_type": "char_gloss"}
+{"word": "교실", "label": "敎室", "en": "teach · room", "vi": "dạy · phòng", "vi_type": "char_gloss"}
+{"word": "교양", "label": "敎養", "en": "teach · nurture", "vi": "dạy · nuôi", "vi_type": "char_gloss"}
+{"word": "교집합", "label": "交集合", "en": "cross · gather · join"}
+{"word": "교차", "label": "交叉", "en": "cross · fork", "vi": "giao nhau · chéo", "vi_type": "char_gloss"}
+{"word": "교차점", "label": "交叉點", "en": "cross · fork · point", "vi": "gặp nhau · chéo · chỗ", "vi_type": "char_gloss"}
+{"word": "구급차", "label": "救急車", "en": "rescue · urgent · vehicle", "vi": "cứu · gấp · xe", "vi_type": "char_gloss"}
+{"word": "구별", "label": "區別", "en": "divide · separate", "vi": "phân · tách", "vi_type": "char_gloss"}
+{"word": "구분", "label": "區分", "en": "section · divide", "vi": "tách · chia", "vi_type": "char_gloss"}
+{"word": "구시대", "label": "舊時代", "en": "old · time · era"}
+{"word": "구애", "label": "拘礙", "en": "bind · block", "vi": "giữ · cản", "vi_type": "char_gloss"}
+{"word": "구역", "label": "區域", "en": "divide · area", "vi": "khu vực", "vi_type": "sino_vietnamese_reading"}
+{"word": "구원", "label": "救援", "en": "save · help", "vi": "cứu viện", "vi_type": "sino_vietnamese_reading"}
+{"word": "국내", "label": "國內", "en": "country · inside", "vi": "quốc nội", "vi_type": "sino_vietnamese_reading"}
+{"word": "굴복", "label": "屈服", "en": "bend · submit"}
+{"word": "권력", "label": "權力", "en": "authority · power", "vi": "quyền lực", "vi_type": "sino_vietnamese_reading"}
+{"word": "권리", "label": "權利", "en": "power · benefit"}
+{"word": "권위", "label": "權威", "en": "power · dignity", "vi": "quyền uy", "vi_type": "sino_vietnamese_reading"}
+{"word": "궤도", "label": "軌道", "en": "track · path", "vi": "quỹ đạo", "vi_type": "sino_vietnamese_reading"}
+{"word": "궤적", "label": "軌跡", "en": "track · trace", "vi": "đường đi · dấu vết", "vi_type": "char_gloss"}
+{"word": "규칙", "label": "規則", "en": "rule · law"}
+{"word": "균형", "label": "均衡", "en": "even · balance", "vi": "đều · cân", "vi_type": "char_gloss"}
+{"word": "극락", "label": "極樂", "en": "utmost · joy", "vi": "cực lạc", "vi_type": "sino_vietnamese_reading"}
+{"word": "극점", "label": "極點", "en": "extreme · point", "vi": "cực điểm", "vi_type": "sino_vietnamese_reading"}
+{"word": "근거", "label": "根據", "en": "root · rely", "vi": "căn cứ", "vi_type": "sino_vietnamese_reading"}
+{"word": "근본", "label": "根本", "en": "root · base", "vi": "căn bản", "vi_type": "sino_vietnamese_reading"}
+{"word": "근자감", "label": "根自感", "en": "root · self · feeling", "vi": "gốc · tự mình · cảm thấy", "vi_type": "char_gloss"}
+{"word": "근처", "label": "近處", "en": "near · place", "vi": "gần · chỗ", "vi_type": "char_gloss"}
+{"word": "금기", "label": "禁忌", "en": "forbid · shun", "vi": "cấm kỵ", "vi_type": "sino_vietnamese_reading"}
+{"word": "금물", "label": "禁物", "en": "forbid · thing"}
+{"word": "금방", "label": "今方", "en": "now · just"}
+{"word": "금색", "label": "金色", "en": "gold · color", "vi": "vàng · màu", "vi_type": "char_gloss"}
+{"word": "금지", "label": "禁止", "en": "forbid · stop", "vi": "cấm · dừng", "vi_type": "char_gloss"}
+{"word": "급상승", "label": "急上昇", "en": "sudden · up · rise"}
+{"word": "긍정", "label": "肯定", "en": "agree · settle", "vi": "khẳng định", "vi_type": "sino_vietnamese_reading"}
+{"word": "긍지", "label": "矜持", "en": "pride · hold", "vi": "tự hào · giữ", "vi_type": "char_gloss"}
+{"word": "기관차", "label": "機關車", "en": "machine · mechanism · vehicle"}
+{"word": "기념", "label": "紀念", "en": "record · remember", "vi": "kỷ niệm", "vi_type": "sino_vietnamese_reading"}
+{"word": "기대", "label": "期待", "en": "expect · wait", "vi": "kỳ · chờ", "vi_type": "char_gloss"}
+{"word": "기도", "label": "祈禱", "en": "pray · pray", "vi": "cầu · khấn", "vi_type": "char_gloss"}
+{"word": "기록", "label": "記錄", "en": "note · record", "vi": "ghi · chép", "vi_type": "char_gloss"}
+{"word": "기본", "label": "基本", "en": "base · root", "vi": "cơ bản", "vi_type": "sino_vietnamese_reading"}
+{"word": "기분", "label": "氣分", "en": "energy · part", "vi": "tinh thần · phần", "vi_type": "char_gloss"}
+{"word": "기세", "label": "氣勢", "en": "energy · force", "vi": "khí thế", "vi_type": "sino_vietnamese_reading"}
+{"word": "기억", "label": "記憶", "en": "record · remember", "vi": "ký ức", "vi_type": "sino_vietnamese_reading"}
+{"word": "기적", "label": "奇跡", "en": "wondrous · trace", "vi": "kỳ tích", "vi_type": "sino_vietnamese_reading"}
+{"word": "기적", "label": "奇蹟", "en": "strange · trace", "vi": "kỳ tích", "vi_type": "sino_vietnamese_reading"}
+{"word": "기준", "label": "基準", "en": "base · standard", "vi": "nền · chuẩn", "vi_type": "char_gloss"}
+{"word": "기필", "label": "期必", "en": "expect · surely"}
+{"word": "기회", "label": "機會", "vi": "cơ hội", "vi_type": "sino_vietnamese_reading"}
+{"word": "기획", "label": "企劃", "en": "plan · outline", "vi": "toan · vạch", "vi_type": "char_gloss"}
+{"word": "기후", "label": "氣候", "en": "air · weather"}
+{"word": "긴장", "label": "緊張", "en": "tight · stretch", "vi": "chặt · căng", "vi_type": "char_gloss"}
+{"word": "긴장감", "label": "緊張感", "en": "tight · stretch · feeling"}
+{"word": "나사", "label": "螺絲", "en": "snail · thread"}
+{"word": "나약", "label": "懦弱", "en": "timid · weak"}
+{"word": "나체", "label": "裸體", "en": "naked · body", "vi": "trần · thân", "vi_type": "char_gloss"}
+{"word": "나침", "label": "羅針", "en": "array · needle"}
+{"word": "나침반", "label": "羅針盤", "en": "spread · needle · dial", "vi": "lưới · kim · bàn", "vi_type": "char_gloss"}
+{"word": "나팔", "label": "喇叭", "vi": "kèn · kèn", "vi_type": "char_gloss"}
+{"word": "낙서", "label": "落書", "en": "fall · write", "vi": "rơi · viết", "vi_type": "char_gloss"}
+{"word": "낙엽", "label": "落葉", "en": "fall · leaf", "vi": "rụng · lá", "vi_type": "char_gloss"}
+{"word": "낙원", "label": "樂園", "en": "joy · garden", "vi": "vui · vườn", "vi_type": "char_gloss"}
+{"word": "낙인", "label": "烙印", "en": "burn · stamp"}
+{"word": "낙하산", "label": "落下傘", "en": "fall · down · umbrella", "vi": "rơi · dưới · dù", "vi_type": "char_gloss"}
+{"word": "난리", "label": "亂離", "en": "chaos · parting"}
+{"word": "난무", "label": "亂舞", "en": "wild · dance", "vi": "rối · múa", "vi_type": "char_gloss"}
+{"word": "난이도", "label": "難易度", "en": "hard · easy · degree", "vi": "khó · dễ · mức", "vi_type": "char_gloss"}
+{"word": "남녀", "label": "男女", "en": "man · woman", "vi": "nam nữ", "vi_type": "sino_vietnamese_reading"}
+{"word": "남녀노소", "label": "男女老少", "en": "man · woman · old · young", "vi": "trai · gái · già · trẻ", "vi_type": "char_gloss"}
+{"word": "남자", "label": "男子", "en": "male · person", "vi": "trai · con", "vi_type": "char_gloss"}
+{"word": "남친", "label": "男親", "en": "male · friend"}
+{"word": "납득", "label": "納得", "en": "accept · gain", "vi": "nhận · được", "vi_type": "char_gloss"}
+{"word": "낭만", "label": "浪漫", "en": "wave · overflow"}
+{"word": "낭비", "label": "浪費", "en": "reckless · spend", "vi": "lãng phí", "vi_type": "sino_vietnamese_reading"}
+{"word": "내년", "label": "來年", "en": "coming · year", "vi": "đến · năm", "vi_type": "char_gloss"}
+{"word": "내면", "label": "內面", "en": "inner · face", "vi": "trong · mặt", "vi_type": "char_gloss"}
+{"word": "내용", "label": "內容", "en": "inside · contain", "vi": "nội dung", "vi_type": "sino_vietnamese_reading"}
+{"word": "내일", "label": "來日", "en": "coming · day", "vi": "tới · ngày", "vi_type": "char_gloss"}
+{"word": "냉장고", "label": "冷藏庫", "en": "cold · store · storehouse", "vi": "lạnh · cất · kho", "vi_type": "char_gloss"}
+{"word": "년생", "label": "年生", "en": "year · born"}
+{"word": "노력", "label": "努力", "en": "strive · strength"}
+{"word": "노출증", "label": "露出症", "en": "expose · out · symptom", "vi": "lộ · ra · chứng", "vi_type": "char_gloss"}
+{"word": "논리", "label": "論理", "en": "discuss · reason", "vi": "bàn · lẽ", "vi_type": "char_gloss"}
+{"word": "논문", "label": "論文", "en": "discuss · writing", "vi": "luận văn", "vi_type": "sino_vietnamese_reading"}
+{"word": "농담", "label": "弄談", "en": "tease · talk", "vi": "đùa · nói", "vi_type": "char_gloss"}
+{"word": "뇌리", "label": "腦裏", "en": "brain · inside", "vi": "óc · trong", "vi_type": "char_gloss"}
+{"word": "뇌신경", "label": "腦神經", "en": "brain · spirit · path"}
+{"word": "능력", "label": "能力", "en": "able · power", "vi": "năng lực", "vi_type": "sino_vietnamese_reading"}
+{"word": "능숙", "label": "能熟", "en": "able · practiced"}
+{"word": "다수", "label": "多數", "en": "many · number", "vi": "đa số", "vi_type": "sino_vietnamese_reading"}
+{"word": "다양", "label": "多樣", "en": "many · forms", "vi": "đa dạng", "vi_type": "sino_vietnamese_reading"}
+{"word": "다정", "label": "多情", "en": "much · affection", "vi": "nhiều · tình cảm", "vi_type": "char_gloss"}
+{"word": "다행", "label": "多幸", "en": "much · luck"}
+{"word": "단계", "label": "段階", "en": "step · stair", "vi": "đoạn · bậc", "vi_type": "char_gloss"}
+{"word": "단번", "label": "單番", "en": "single · turn", "vi": "một · lượt", "vi_type": "char_gloss"}
+{"word": "단순", "label": "單純", "en": "single · pure", "vi": "đơn thuần", "vi_type": "sino_vietnamese_reading"}
+{"word": "단어", "label": "單語", "en": "single · word", "vi": "lẻ · tiếng", "vi_type": "char_gloss"}
+{"word": "단체", "label": "團體", "en": "group · body", "vi": "đoàn thể", "vi_type": "sino_vietnamese_reading"}
+{"word": "답안지", "label": "答案紙", "en": "answer · draft · paper", "vi": "trả lời · bài giải · giấy", "vi_type": "char_gloss"}
+{"word": "답장", "label": "答狀", "en": "reply · letter"}
+{"word": "당당", "label": "堂堂", "en": "grand · grand", "vi": "đường đường", "vi_type": "sino_vietnamese_reading"}
+{"word": "당돌", "label": "唐突", "en": "rash · sudden", "vi": "đường đột", "vi_type": "sino_vietnamese_reading"}
+{"word": "당시", "label": "當時", "en": "that · time", "vi": "đang · lúc", "vi_type": "char_gloss"}
+{"word": "당신", "label": "當身", "en": "this · body", "vi": "chính · mình", "vi_type": "char_gloss"}
+{"word": "당연", "label": "當然", "en": "proper · so", "vi": "đương nhiên", "vi_type": "sino_vietnamese_reading"}
+{"word": "당장", "label": "當場", "en": "right · spot", "vi": "ngay · chỗ", "vi_type": "char_gloss"}
+{"word": "당황", "label": "唐慌", "en": "rash · flustered"}
+{"word": "대가", "label": "代價", "en": "replace · price", "vi": "thay · giá", "vi_type": "char_gloss"}
+{"word": "대결", "label": "對決", "en": "face · decide"}
+{"word": "대기권", "label": "大氣圈", "en": "great · air · sphere", "vi": "đại khí quyển", "vi_type": "sino_vietnamese_reading"}
+{"word": "대담", "label": "大膽", "en": "big · gall"}
+{"word": "대답", "label": "對答", "en": "face · answer", "vi": "đáp · trả lời", "vi_type": "char_gloss"}
+{"word": "대륙", "label": "大陸", "en": "big · land"}
+{"word": "대리", "label": "代理", "en": "substitute · manage", "vi": "đại lý", "vi_type": "sino_vietnamese_reading"}
+{"word": "대립", "label": "對立", "en": "face · stand"}
+{"word": "대문", "label": "大門", "en": "big · gate"}
+{"word": "대성공", "label": "大成功", "en": "big · achieve · merit"}
+{"word": "대신", "label": "代身", "en": "replace · body", "vi": "thay · mình", "vi_type": "char_gloss"}
+{"word": "대응", "label": "對應", "en": "face · respond"}
+{"word": "대입", "label": "代入", "en": "substitute · enter", "vi": "thay · vào", "vi_type": "char_gloss"}
+{"word": "대자보", "label": "大字報", "en": "big · letter · notice"}
+{"word": "대지", "label": "大地", "en": "big · earth", "vi": "lớn · đất", "vi_type": "char_gloss"}
+{"word": "대책", "label": "對策", "en": "face · plan", "vi": "đối sách", "vi_type": "sino_vietnamese_reading"}
+{"word": "대체", "label": "大體", "en": "big · body", "vi": "đại thể", "vi_type": "sino_vietnamese_reading"}
+{"word": "대폭발", "label": "大爆發", "en": "big · burst · release", "vi": "lớn · nổ · bùng", "vi_type": "char_gloss"}
+{"word": "대표", "label": "代表", "en": "substitute · show", "vi": "đại biểu", "vi_type": "sino_vietnamese_reading"}
+{"word": "대혼란", "label": "大混亂", "en": "big · mix · chaos", "vi": "đại hỗn loạn", "vi_type": "sino_vietnamese_reading"}
+{"word": "대화", "label": "對話", "en": "face · talk", "vi": "đối thoại", "vi_type": "sino_vietnamese_reading"}
+{"word": "덕분", "label": "德分", "en": "kindness · share", "vi": "ơn · phần", "vi_type": "char_gloss"}
+{"word": "도대체", "label": "都大體", "en": "all · big · body", "vi": "đô · lớn · thể", "vi_type": "char_gloss"}
+{"word": "도망", "label": "逃亡", "en": "escape · flee", "vi": "trốn · mất", "vi_type": "char_gloss"}
+{"word": "도발", "label": "挑發", "vi": "khiêu phát", "vi_type": "sino_vietnamese_reading"}
+{"word": "도배", "label": "塗褙", "en": "coat · paper"}
+{"word": "도시", "label": "都市", "en": "capital · market", "vi": "đô thị", "vi_type": "sino_vietnamese_reading"}
+{"word": "도심", "label": "都心", "en": "city · center"}
+{"word": "도저", "label": "到底", "en": "reach · bottom", "vi": "đến · đáy", "vi_type": "char_gloss"}
+{"word": "도전", "label": "挑戰", "en": "provoke · fight", "vi": "khiêu chiến", "vi_type": "sino_vietnamese_reading"}
+{"word": "도주", "label": "逃走", "en": "flee · run", "vi": "đào tẩu", "vi_type": "sino_vietnamese_reading"}
+{"word": "도착", "label": "到着", "en": "reach · land", "vi": "đến · bám", "vi_type": "char_gloss"}
+{"word": "도착지", "label": "到着地", "en": "reach · land · place"}
+{"word": "도취", "label": "陶醉", "en": "merry · drunk", "vi": "vui · say", "vi_type": "char_gloss"}
+{"word": "독백", "label": "獨白", "en": "alone · speak"}
+{"word": "독보", "label": "獨步", "en": "alone · step", "vi": "một mình · bước", "vi_type": "char_gloss"}
+{"word": "독서광", "label": "讀書狂", "en": "read · book · mad", "vi": "đọc · sách · mê", "vi_type": "char_gloss"}
+{"word": "독소", "label": "毒素", "en": "poison · element", "vi": "độc tố", "vi_type": "sino_vietnamese_reading"}
+{"word": "독촉", "label": "督促", "en": "oversee · urge", "vi": "coi · giục", "vi_type": "char_gloss"}
+{"word": "독특", "label": "獨特", "en": "alone · special"}
+{"word": "돌연변이", "label": "突然變異", "vi": "bỗng · vậy · biến · khác", "vi_type": "char_gloss"}
+{"word": "돌입", "label": "突入", "en": "rush · enter", "vi": "đột nhập", "vi_type": "sino_vietnamese_reading"}
+{"word": "돌파", "label": "突破", "vi": "đột phá", "vi_type": "sino_vietnamese_reading"}
+{"word": "동갑", "label": "同甲", "en": "same · year", "vi": "cùng · tuổi", "vi_type": "char_gloss"}
+{"word": "동공", "label": "瞳孔", "en": "pupil · hole"}
+{"word": "동물", "label": "動物", "en": "move · thing", "vi": "động vật", "vi_type": "sino_vietnamese_reading"}
+{"word": "동서", "label": "東西", "en": "east · west", "vi": "đông tây", "vi_type": "sino_vietnamese_reading"}
+{"word": "동서남북", "label": "東西南北", "en": "east · west · south · north", "vi": "đông tây nam bắc", "vi_type": "sino_vietnamese_reading"}
+{"word": "동심", "label": "童心", "en": "child · heart", "vi": "trẻ · lòng", "vi_type": "char_gloss"}
+{"word": "동의", "label": "同意", "en": "same · mind"}
+{"word": "동화", "label": "童話", "en": "child · tale", "vi": "trẻ · chuyện", "vi_type": "char_gloss"}
+{"word": "동화책", "label": "童話冊", "en": "child · story · book", "vi": "trẻ · chuyện · sách", "vi_type": "char_gloss"}
+{"word": "두통", "label": "頭痛", "en": "head · pain", "vi": "đầu · đau", "vi_type": "char_gloss"}
+{"word": "등장", "label": "登場", "en": "rise · stage", "vi": "lên · sân", "vi_type": "char_gloss"}
+{"word": "마법", "label": "魔法", "en": "demon · method", "vi": "ma · phép", "vi_type": "char_gloss"}
+{"word": "마성", "label": "魔性", "en": "demon · nature", "vi": "quỷ · tính", "vi_type": "char_gloss"}
+{"word": "마약", "label": "痲藥", "en": "numb · drug"}
+{"word": "마차", "label": "馬車", "en": "horse · cart", "vi": "ngựa · xe", "vi_type": "char_gloss"}
+{"word": "막론", "label": "莫論", "en": "not · discuss"}
+{"word": "막막", "label": "漠漠", "en": "vast · vast"}
+{"word": "만끽", "label": "滿喫", "en": "full · eat", "vi": "đầy · ăn", "vi_type": "char_gloss"}
+{"word": "만년", "label": "萬年", "en": "myriad · year", "vi": "vạn niên", "vi_type": "sino_vietnamese_reading"}
+{"word": "만능", "label": "萬能", "en": "myriad · able", "vi": "vạn năng", "vi_type": "sino_vietnamese_reading"}
+{"word": "만루", "label": "滿壘", "en": "full · base", "vi": "đầy · chốt", "vi_type": "char_gloss"}
+{"word": "만무", "label": "萬無", "en": "myriad · none", "vi": "muôn · không", "vi_type": "char_gloss"}
+{"word": "만발", "label": "滿發", "en": "full · bloom", "vi": "đầy · nở", "vi_type": "char_gloss"}
+{"word": "만약", "label": "萬若", "en": "myriad · if", "vi": "muôn · nếu", "vi_type": "char_gloss"}
+{"word": "만월", "label": "滿月", "en": "full · moon"}
+{"word": "만점", "label": "滿點", "en": "full · point", "vi": "mãn điểm", "vi_type": "sino_vietnamese_reading"}
+{"word": "만족", "label": "滿足", "en": "full · enough", "vi": "đầy · đủ", "vi_type": "char_gloss"}
+{"word": "만찬", "label": "晩餐", "en": "evening · meal", "vi": "tối · bữa ăn", "vi_type": "char_gloss"}
+{"word": "망각", "label": "忘却", "en": "forget · away", "vi": "quên · bỏ", "vi_type": "char_gloss"}
+{"word": "망상", "label": "妄想", "en": "false · thought"}
+{"word": "매년", "label": "每年", "en": "every · year"}
+{"word": "매력", "label": "魅力", "en": "charm · power", "vi": "mê hoặc · sức", "vi_type": "char_gloss"}
+{"word": "매번", "label": "每番", "en": "every · turn", "vi": "mỗi · lần", "vi_type": "char_gloss"}
+{"word": "매일", "label": "每日", "en": "every · day", "vi": "mỗi · ngày", "vi_type": "char_gloss"}
+{"word": "매일매일", "label": "每日每日", "en": "every · day · every · day", "vi": "mỗi · ngày · mỗi · ngày", "vi_type": "char_gloss"}
+{"word": "매초", "label": "每秒", "en": "every · second", "vi": "mỗi · giây", "vi_type": "char_gloss"}
+{"word": "매혹", "label": "魅惑", "en": "charm · bewitch", "vi": "quyến rũ · mê lầm", "vi_type": "char_gloss"}
+{"word": "맹세", "label": "盟誓", "en": "oath · vow"}
+{"word": "명배우", "label": "名俳優", "en": "famed · actor · actor", "vi": "nổi tiếng · diễn trò · người diễn", "vi_type": "char_gloss"}
+{"word": "명분", "label": "名分", "en": "name · role", "vi": "tên · phận", "vi_type": "char_gloss"}
+{"word": "명상", "label": "冥想", "en": "deep · think", "vi": "tối · nghĩ", "vi_type": "char_gloss"}
+{"word": "명색", "label": "名色", "en": "name · color", "vi": "tên · vẻ", "vi_type": "char_gloss"}
+{"word": "명암", "label": "明暗", "en": "bright · dark", "vi": "sáng · tối", "vi_type": "char_gloss"}
+{"word": "명예", "label": "名譽", "en": "name · praise", "vi": "danh dự", "vi_type": "sino_vietnamese_reading"}
+{"word": "명작", "label": "名作", "en": "famous · work", "vi": "danh tác", "vi_type": "sino_vietnamese_reading"}
+{"word": "명장면", "label": "名場面", "vi": "nổi tiếng · cảnh · mặt", "vi_type": "char_gloss"}
+{"word": "명품", "label": "名品", "en": "name · goods"}
+{"word": "명화", "label": "名畫", "en": "famous · painting"}
+{"word": "명확", "label": "明確", "en": "clear · firm", "vi": "minh xác", "vi_type": "sino_vietnamese_reading"}
+{"word": "모순", "label": "矛盾", "en": "spear · shield", "vi": "mâu thuẫn", "vi_type": "sino_vietnamese_reading"}
+{"word": "모양", "label": "模樣", "en": "model · shape"}
+{"word": "모험", "label": "冒險", "vi": "mạo hiểm", "vi_type": "sino_vietnamese_reading"}
+{"word": "목격", "label": "目擊", "en": "eye · strike", "vi": "mục kích", "vi_type": "sino_vietnamese_reading"}
+{"word": "목적", "label": "目的", "en": "eye · target", "vi": "mục đích", "vi_type": "sino_vietnamese_reading"}
+{"word": "목적지", "label": "目的地", "en": "eye · target · land", "vi": "mắt · đích · đất", "vi_type": "char_gloss"}
+{"word": "목표", "label": "目標", "en": "eye · mark", "vi": "mục tiêu", "vi_type": "sino_vietnamese_reading"}
+{"word": "목표물", "label": "目標物", "en": "eye · mark · thing"}
+{"word": "목표치", "label": "目標値", "en": "eye · mark · value"}
+{"word": "몰입", "label": "沒入", "en": "sink · enter"}
+{"word": "몽상", "label": "夢想", "en": "dream · thought", "vi": "mộng tưởng", "vi_type": "sino_vietnamese_reading"}
+{"word": "묘미", "label": "妙味", "en": "subtle · taste"}
+{"word": "무감각", "label": "無感覺", "en": "no · feel · perceive", "vi": "không · cảm · giác", "vi_type": "char_gloss"}
+{"word": "무감정", "label": "無感情", "en": "without · feel · emotion"}
+{"word": "무결", "label": "無缺", "en": "without · flaw", "vi": "không · thiếu", "vi_type": "char_gloss"}
+{"word": "무기", "label": "武器", "en": "martial · tool"}
+{"word": "무기력", "label": "無氣力", "en": "without · energy · strength"}
+{"word": "무난", "label": "無難", "en": "no · difficulty", "vi": "không · khó", "vi_type": "char_gloss"}
+{"word": "무대", "label": "舞臺", "en": "dance · platform", "vi": "múa · bục", "vi_type": "char_gloss"}
+{"word": "무도회", "label": "舞蹈會", "en": "dance · step · gathering", "vi": "múa · nhảy · hội", "vi_type": "char_gloss"}
+{"word": "무리", "label": "無理", "en": "no · reason", "vi": "vô lý", "vi_type": "sino_vietnamese_reading"}
+{"word": "무모", "label": "無謀", "en": "without · plan"}
+{"word": "무색", "label": "無色", "en": "no · color", "vi": "vô sắc", "vi_type": "sino_vietnamese_reading"}
+{"word": "무시", "label": "無視", "en": "no · look", "vi": "không · nhìn", "vi_type": "char_gloss"}
+{"word": "무의미", "label": "無意味", "en": "without · meaning · taste", "vi": "không · ý nghĩa · vị", "vi_type": "char_gloss"}
+{"word": "무의식", "label": "無意識", "en": "no · mind · awareness", "vi": "vô ý thức", "vi_type": "sino_vietnamese_reading"}
+{"word": "무자비", "label": "無慈悲", "en": "no · kindness · pity", "vi": "không · thương · xót", "vi_type": "char_gloss"}
+{"word": "무조건", "label": "無條件", "en": "no · clause · item", "vi": "vô điều kiện", "vi_type": "sino_vietnamese_reading"}
+{"word": "무질서", "label": "無秩序", "en": "no · order · sequence", "vi": "vô trật tự", "vi_type": "sino_vietnamese_reading"}
+{"word": "무표정", "label": "無表情", "en": "no · surface · feeling"}
+{"word": "무한", "label": "無限", "en": "no · limit", "vi": "vô hạn", "vi_type": "sino_vietnamese_reading"}
+{"word": "무한대", "label": "無限大", "en": "no · limit · big", "vi": "không · giới hạn · lớn", "vi_type": "char_gloss"}
+{"word": "무해", "label": "無害", "en": "no · harm", "vi": "vô hại", "vi_type": "sino_vietnamese_reading"}
+{"word": "무형", "label": "無形", "en": "no · shape", "vi": "vô hình", "vi_type": "sino_vietnamese_reading"}
+{"word": "문구", "label": "文句", "en": "writing · phrase", "vi": "lời văn · câu", "vi_type": "char_gloss"}
+{"word": "문구점", "label": "文具店", "vi": "chữ · đồ dùng · tiệm", "vi_type": "char_gloss"}
+{"word": "문신", "label": "文身", "en": "pattern · body"}
+{"word": "문자", "label": "文字", "en": "writing · letter"}
+{"word": "문장", "label": "文章", "en": "writing · passage"}
+{"word": "문제", "label": "問題", "en": "ask · topic", "vi": "vấn đề", "vi_type": "sino_vietnamese_reading"}
+{"word": "문제아", "label": "問題兒", "en": "ask · topic · child"}
+{"word": "물건", "label": "物件", "en": "thing · item"}
+{"word": "미궁", "label": "迷宮", "en": "lost · palace", "vi": "mê cung", "vi_type": "sino_vietnamese_reading"}
+{"word": "미녀", "label": "美女", "en": "beautiful · woman", "vi": "mỹ nữ", "vi_type": "sino_vietnamese_reading"}
+{"word": "미래", "label": "未來", "en": "not · coming", "vi": "chưa · đến", "vi_type": "char_gloss"}
+{"word": "미련", "label": "未練", "en": "not · trained", "vi": "chưa · luyện", "vi_type": "char_gloss"}
+{"word": "미로", "label": "迷路", "en": "lost · path", "vi": "lạc · đường", "vi_type": "char_gloss"}
+{"word": "미묘", "label": "微妙", "en": "tiny · subtle"}
+{"word": "미세", "label": "微細", "en": "tiny · fine", "vi": "nhỏ · mảnh", "vi_type": "char_gloss"}
+{"word": "미소", "label": "微笑", "en": "small · smile", "vi": "nhỏ · cười", "vi_type": "char_gloss"}
+{"word": "미숙", "label": "未熟", "en": "not · ripe", "vi": "chưa · chín", "vi_type": "char_gloss"}
+{"word": "미안", "label": "未安", "en": "not · peace", "vi": "chưa · yên", "vi_type": "char_gloss"}
+{"word": "미열", "label": "微熱", "en": "slight · heat"}
+{"word": "미인", "label": "美人", "en": "beautiful · person", "vi": "mỹ nhân", "vi_type": "sino_vietnamese_reading"}
+{"word": "미확인", "label": "未確認", "en": "not · firm · recognize", "vi": "chưa · chắc · nhận", "vi_type": "char_gloss"}
+{"word": "박수", "label": "拍手", "en": "clap · hand", "vi": "vỗ · tay", "vi_type": "char_gloss"}
+{"word": "박제", "label": "剝製", "en": "skin · make", "vi": "lột · làm", "vi_type": "char_gloss"}
+{"word": "반격", "label": "反擊", "en": "counter · strike"}
+{"word": "반대", "label": "反對", "en": "against · face", "vi": "phản đối", "vi_type": "sino_vietnamese_reading"}
+{"word": "반대편", "label": "反對便", "en": "reverse · face · side"}
+{"word": "반복", "label": "反復", "en": "back · again", "vi": "trở lại · lặp lại", "vi_type": "char_gloss"}
+{"word": "반비례", "label": "反比例", "en": "reverse · compare · rule", "vi": "ngược · so · lệ", "vi_type": "char_gloss"}
+{"word": "반사판", "label": "反射板", "en": "back · shoot · board", "vi": "dội lại · chiếu · tấm", "vi_type": "char_gloss"}
+{"word": "반응", "label": "反應", "en": "back · respond", "vi": "phản ứng", "vi_type": "sino_vietnamese_reading"}
+{"word": "반전", "label": "反轉", "en": "reverse · turn", "vi": "trở · xoay", "vi_type": "char_gloss"}
+{"word": "반지", "label": "半指", "en": "half · finger"}
+{"word": "반칙", "label": "反則", "en": "against · rule", "vi": "trái · phép", "vi_type": "char_gloss"}
+{"word": "반투명", "label": "半透明", "en": "half · through · clear", "vi": "bán thấu minh", "vi_type": "sino_vietnamese_reading"}
+{"word": "반파", "label": "半破", "en": "half · break", "vi": "nửa · phá", "vi_type": "char_gloss"}
+{"word": "반항아", "label": "反抗兒", "en": "against · resist · child"}
+{"word": "반향", "label": "反響", "en": "back · echo", "vi": "phản hưởng", "vi_type": "sino_vietnamese_reading"}
+{"word": "발견", "label": "發見", "en": "reveal · see", "vi": "bắn · thấy", "vi_type": "char_gloss"}
+{"word": "발사", "label": "發射", "en": "send · shoot", "vi": "phóng · bắn", "vi_type": "char_gloss"}
+{"word": "발산", "label": "發散", "vi": "phát tán", "vi_type": "sino_vietnamese_reading"}
+{"word": "발생", "label": "發生", "en": "arise · born", "vi": "phát sinh", "vi_type": "sino_vietnamese_reading"}
+{"word": "발악", "label": "發惡", "en": "burst · evil", "vi": "bộc lộ · dữ", "vi_type": "char_gloss"}
+{"word": "발언", "label": "發言", "en": "utter · word", "vi": "phát ngôn", "vi_type": "sino_vietnamese_reading"}
+{"word": "발음", "label": "發音", "en": "emit · sound", "vi": "phát âm", "vi_type": "sino_vietnamese_reading"}
+{"word": "발현", "label": "發現", "en": "emerge · appear", "vi": "nảy · hiện", "vi_type": "char_gloss"}
+{"word": "발화", "label": "發火", "en": "spark · fire"}
+{"word": "방금", "label": "方今", "en": "just · now", "vi": "vừa · nay", "vi_type": "char_gloss"}
+{"word": "방법", "label": "方法", "vi": "phương pháp", "vi_type": "sino_vietnamese_reading"}
+{"word": "방생", "label": "放生", "en": "release · life", "vi": "phóng sinh", "vi_type": "sino_vietnamese_reading"}
+{"word": "방송", "label": "放送", "en": "release · send", "vi": "phát · gửi", "vi_type": "char_gloss"}
+{"word": "방식", "label": "方式", "en": "way · form", "vi": "phương thức", "vi_type": "sino_vietnamese_reading"}
+{"word": "방심", "label": "放心", "en": "release · mind", "vi": "buông · lòng", "vi_type": "char_gloss"}
+{"word": "방치", "label": "放置", "en": "leave · place"}
+{"word": "방패", "label": "防牌", "en": "block · shield"}
+{"word": "방해", "label": "妨害", "en": "hinder · harm", "vi": "cản · hại", "vi_type": "char_gloss"}
+{"word": "방향", "label": "方向", "en": "direction · toward", "vi": "phương hướng", "vi_type": "sino_vietnamese_reading"}
+{"word": "방황", "label": "彷徨", "en": "wander · roam", "vi": "lang thang · quanh quẩn", "vi_type": "char_gloss"}
+{"word": "배경", "label": "背景", "en": "back · scene", "vi": "bối cảnh", "vi_type": "sino_vietnamese_reading"}
+{"word": "배려", "label": "配慮", "en": "share · think", "vi": "sắp xếp · nghĩ", "vi_type": "char_gloss"}
+{"word": "배수관", "label": "排水管", "en": "expel · water · pipe", "vi": "thoát · nước · ống", "vi_type": "char_gloss"}
+{"word": "배신", "label": "背信", "en": "back · trust", "vi": "bội tín", "vi_type": "sino_vietnamese_reading"}
+{"word": "백기", "label": "白旗", "en": "white · flag", "vi": "trắng · cờ", "vi_type": "char_gloss"}
+{"word": "백만", "label": "百萬", "en": "hundred · myriad"}
+{"word": "백번", "label": "百番", "en": "hundred · times", "vi": "trăm · lần", "vi_type": "char_gloss"}
+{"word": "백색소음", "label": "白色騷音", "en": "white · color · noisy · sound", "vi": "trắng · màu · ồn · tiếng", "vi_type": "char_gloss"}
+{"word": "백색왜성", "label": "白色矮星", "en": "white · color · dwarf · star", "vi": "trắng · màu · lùn · sao", "vi_type": "char_gloss"}
+{"word": "백억", "label": "百億", "en": "hundred · 100million", "vi": "trăm · trăm triệu", "vi_type": "char_gloss"}
+{"word": "백조", "label": "白鳥", "en": "white · bird", "vi": "trắng · chim", "vi_type": "char_gloss"}
+{"word": "백지", "label": "白紙", "en": "white · paper"}
+{"word": "백팔십도", "label": "百八十度", "en": "hundred · eight · ten · degree", "vi": "trăm · tám · mười · độ", "vi_type": "char_gloss"}
+{"word": "번뇌", "label": "煩惱", "vi": "phiền não", "vi_type": "sino_vietnamese_reading"}
+{"word": "번역", "label": "飜譯", "en": "turn · translate", "vi": "phiên dịch", "vi_type": "sino_vietnamese_reading"}
+{"word": "번잡", "label": "煩雜", "en": "troublesome · mixed"}
+{"word": "번호", "label": "番號", "en": "order · number", "vi": "lượt · số", "vi_type": "char_gloss"}
+{"word": "번화", "label": "繁華", "en": "thriving · bright", "vi": "phồn hoa", "vi_type": "sino_vietnamese_reading"}
+{"word": "범상", "label": "凡常", "en": "ordinary · usual", "vi": "phàm thường", "vi_type": "sino_vietnamese_reading"}
+{"word": "범생", "label": "範生", "en": "model · student", "vi": "mẫu · trò", "vi_type": "char_gloss"}
+{"word": "범위", "label": "範圍", "en": "model · surround"}
+{"word": "범인", "label": "犯人", "en": "offend · person", "vi": "phạm nhân", "vi_type": "sino_vietnamese_reading"}
+{"word": "범죄", "label": "犯罪", "en": "commit · crime", "vi": "phạm tội", "vi_type": "sino_vietnamese_reading"}
+{"word": "범죄자", "label": "犯罪者", "en": "commit · crime · person", "vi": "vi phạm · tội · người", "vi_type": "char_gloss"}
+{"word": "법도", "label": "法度", "en": "law · rule", "vi": "luật · lệ", "vi_type": "char_gloss"}
+{"word": "법칙", "label": "法則", "en": "law · rule"}
+{"word": "벽시계", "label": "壁時計", "en": "wall · time · measure"}
+{"word": "변명", "label": "辨明", "en": "distinguish · clear", "vi": "biện minh", "vi_type": "sino_vietnamese_reading"}
+{"word": "변성기", "label": "變聲期", "en": "change · voice · period"}
+{"word": "변신", "label": "變身", "en": "change · body", "vi": "biến thân", "vi_type": "sino_vietnamese_reading"}
+{"word": "변종", "label": "變種", "en": "change · kind", "vi": "biến chủng", "vi_type": "sino_vietnamese_reading"}
+{"word": "변질", "label": "變質", "en": "change · quality", "vi": "biến chất", "vi_type": "sino_vietnamese_reading"}
+{"word": "변칙", "label": "變則", "en": "change · rule"}
+{"word": "변화", "label": "變化", "en": "change · become", "vi": "biến hóa", "vi_type": "sino_vietnamese_reading"}
+{"word": "별도", "label": "別途", "en": "separate · path"}
+{"word": "별명", "label": "別名", "en": "other · name", "vi": "biệt danh", "vi_type": "sino_vietnamese_reading"}
+{"word": "별별", "label": "別別", "en": "different · different"}
+{"word": "별종", "label": "別種", "en": "different · kind"}
+{"word": "보고서", "label": "報告書", "en": "report · tell · document"}
+{"word": "보답", "label": "報答", "en": "repay · answer", "vi": "báo đáp", "vi_type": "sino_vietnamese_reading"}
+{"word": "보물", "label": "寶物", "en": "treasure · thing", "vi": "bảo vật", "vi_type": "sino_vietnamese_reading"}
+{"word": "보석함", "label": "寶石函", "en": "treasure · stone · box", "vi": "báu · đá · hộp", "vi_type": "char_gloss"}
+{"word": "보통", "label": "普通", "en": "general · common", "vi": "phổ thông", "vi_type": "sino_vietnamese_reading"}
+{"word": "보폭", "label": "步幅", "en": "step · width", "vi": "bước · rộng", "vi_type": "char_gloss"}
+{"word": "복근", "label": "腹筋", "en": "belly · muscle", "vi": "bụng · gân", "vi_type": "char_gloss"}
+{"word": "복도", "label": "複道", "en": "double · path"}
+{"word": "복선", "label": "伏線", "en": "hidden · line", "vi": "ẩn · đường", "vi_type": "char_gloss"}
+{"word": "복잡", "label": "複雜", "en": "multiple · mixed", "vi": "phức tạp", "vi_type": "sino_vietnamese_reading"}
+{"word": "복종", "label": "服從", "en": "obey · follow", "vi": "phục tùng", "vi_type": "sino_vietnamese_reading"}
+{"word": "복합", "label": "複合", "en": "multiple · combine"}
+{"word": "본능", "label": "本能", "en": "root · ability", "vi": "bản năng", "vi_type": "sino_vietnamese_reading"}
+{"word": "본론", "label": "本論", "en": "main · argument", "vi": "gốc · bàn", "vi_type": "char_gloss"}
+{"word": "본부", "label": "本部", "en": "main · division"}
+{"word": "본색", "label": "本色", "en": "original · color"}
+{"word": "본심", "label": "本心", "en": "root · heart", "vi": "bản tâm", "vi_type": "sino_vietnamese_reading"}
+{"word": "본업", "label": "本業", "en": "main · job", "vi": "gốc · nghề", "vi_type": "char_gloss"}
+{"word": "본질", "label": "本質", "en": "root · substance", "vi": "bản chất", "vi_type": "sino_vietnamese_reading"}
+{"word": "본체", "label": "本體", "en": "root · body"}
+{"word": "본편", "label": "本篇", "en": "main · chapter"}
+{"word": "부담", "label": "負擔", "en": "bear · carry"}
+{"word": "부대", "label": "部隊", "en": "unit · troop"}
+{"word": "부모", "label": "父母", "en": "father · mother", "vi": "cha · mẹ", "vi_type": "char_gloss"}
+{"word": "부모덕", "label": "父母德", "en": "father · mother · favor", "vi": "cha · mẹ · đức hạnh", "vi_type": "char_gloss"}
+{"word": "부분", "label": "部分", "en": "part · share", "vi": "bộ phận", "vi_type": "sino_vietnamese_reading"}
+{"word": "부서", "label": "部署", "en": "section · office"}
+{"word": "부작용", "label": "副作用", "en": "side · act · use", "vi": "phụ · làm · dùng", "vi_type": "char_gloss"}
+{"word": "부재중", "label": "不在中", "en": "not · present · during", "vi": "không · có mặt · trong lúc", "vi_type": "char_gloss"}
+{"word": "부정", "label": "否定", "en": "no · decide", "vi": "phủ định", "vi_type": "sino_vietnamese_reading"}
+{"word": "부정문", "label": "否定文", "en": "not · settle · sentence"}
+{"word": "부족", "label": "不足", "en": "not · enough", "vi": "không · đủ", "vi_type": "char_gloss"}
+{"word": "부탁", "label": "付託", "en": "give · entrust", "vi": "giao · nhờ", "vi_type": "char_gloss"}
+{"word": "부품", "label": "部品", "en": "part · item", "vi": "phần · món", "vi_type": "char_gloss"}
+{"word": "부활", "label": "復活", "en": "again · live", "vi": "lại · sống", "vi_type": "char_gloss"}
+{"word": "분노", "label": "憤怒", "en": "fury · anger", "vi": "phẫn nộ", "vi_type": "sino_vietnamese_reading"}
+{"word": "분명", "label": "分明", "en": "divide · clear", "vi": "phân minh", "vi_type": "sino_vietnamese_reading"}
+{"word": "분위기", "label": "雰圍氣", "en": "mist · surround · air", "vi": "sương · vây · hơi", "vi_type": "char_gloss"}
+{"word": "분필", "label": "粉筆", "en": "powder · brush", "vi": "bột · bút", "vi_type": "char_gloss"}
+{"word": "분홍", "label": "粉紅", "en": "powder · red", "vi": "phấn hồng", "vi_type": "sino_vietnamese_reading"}
+{"word": "불가", "label": "不可", "en": "not · allowed"}
+{"word": "불가능", "label": "不可能", "en": "not · possible · able"}
+{"word": "불가사의", "label": "不可思議", "en": "not · can · think · discuss", "vi": "không · có thể · nghĩ · bàn", "vi_type": "char_gloss"}
+{"word": "불가항력", "label": "不可抗力", "en": "not · can · resist · force", "vi": "bất khả kháng lực", "vi_type": "sino_vietnamese_reading"}
+{"word": "불과", "label": "不過", "en": "not · exceed", "vi": "không · vượt", "vi_type": "char_gloss"}
+{"word": "불규칙", "label": "不規則", "en": "not · rule · rule"}
+{"word": "불능", "label": "不能", "en": "not · able", "vi": "không · có thể", "vi_type": "char_gloss"}
+{"word": "불만", "label": "不滿", "en": "not · full", "vi": "bất mãn", "vi_type": "sino_vietnamese_reading"}
+{"word": "불법", "label": "不法", "en": "not · law", "vi": "bất pháp", "vi_type": "sino_vietnamese_reading"}
+{"word": "불사조", "label": "不死鳥", "en": "not · die · bird"}
+{"word": "불시착", "label": "不時着", "en": "not · time · land", "vi": "không · lúc · đáp", "vi_type": "char_gloss"}
+{"word": "불안", "label": "不安", "en": "not · peace", "vi": "bất an", "vi_type": "sino_vietnamese_reading"}
+{"word": "불안감", "label": "不安感", "en": "not · ease · feeling"}
+{"word": "불안정", "label": "不安定", "en": "not · calm · fixed"}
+{"word": "불완전", "label": "不完全", "en": "not · complete · whole", "vi": "không · trọn · vẹn", "vi_type": "char_gloss"}
+{"word": "불운", "label": "不運", "en": "not · luck", "vi": "không · vận may", "vi_type": "char_gloss"}
+{"word": "불치병", "label": "不治病", "en": "not · cure · disease", "vi": "không · chữa · bệnh", "vi_type": "char_gloss"}
+{"word": "불투명", "label": "不透明", "en": "not · through · clear"}
+{"word": "불편", "label": "不便", "en": "not · ease", "vi": "bất tiện", "vi_type": "sino_vietnamese_reading"}
+{"word": "불평", "label": "不平", "en": "not · even", "vi": "bất bình", "vi_type": "sino_vietnamese_reading"}
+{"word": "불필요", "label": "不必要", "en": "not · must · need"}
+{"word": "불행", "label": "不幸", "en": "not · luck", "vi": "bất hạnh", "vi_type": "sino_vietnamese_reading"}
+{"word": "불확실", "label": "不確實", "en": "not · certain · real", "vi": "không · chắc · thật", "vi_type": "char_gloss"}
+{"word": "비겁", "label": "卑怯", "en": "low · timid"}
+{"word": "비공개", "label": "非公開", "en": "not · public · open"}
+{"word": "비교", "label": "比較", "en": "compare · compare", "vi": "so · sánh", "vi_type": "char_gloss"}
+{"word": "비극", "label": "悲劇", "en": "sad · drama", "vi": "bi kịch", "vi_type": "sino_vietnamese_reading"}
+{"word": "비난", "label": "非難", "en": "fault · blame"}
+{"word": "비논리", "label": "非論理", "en": "not · argue · reason", "vi": "không · bàn · lẽ", "vi_type": "char_gloss"}
+{"word": "비밀", "label": "祕密", "en": "hidden · close"}
+{"word": "비밀", "label": "秘密", "vi": "bí mật", "vi_type": "sino_vietnamese_reading"}
+{"word": "비밀번호", "label": "秘密番號", "vi": "giấu · kín · thứ tự · số", "vi_type": "char_gloss"}
+{"word": "비범", "label": "非凡", "en": "not · ordinary"}
+{"word": "비상", "label": "非常", "en": "not · usual"}
+{"word": "비상구", "label": "非常口", "en": "not · usual · exit"}
+{"word": "비상사태", "label": "非常事態", "en": "not · usual · matter · state", "vi": "không · thường · việc · tình trạng", "vi_type": "char_gloss"}
+{"word": "비염", "label": "鼻炎", "en": "nose · inflammation", "vi": "tị viêm", "vi_type": "sino_vietnamese_reading"}
+{"word": "비운", "label": "悲運", "en": "sad · fortune", "vi": "buồn · số phận", "vi_type": "char_gloss"}
+{"word": "비정상", "label": "非正常", "en": "not · proper · usual"}
+{"word": "비참", "label": "悲慘", "en": "sad · miserable", "vi": "bi thảm", "vi_type": "sino_vietnamese_reading"}
+{"word": "비추", "label": "非推", "en": "not · recommend", "vi": "không · đẩy", "vi_type": "char_gloss"}
+{"word": "비판", "label": "批判", "en": "criticize · judge", "vi": "phê phán", "vi_type": "sino_vietnamese_reading"}
+{"word": "비포장도로", "label": "非鋪裝道路", "en": "not · pave · cover · road · path"}
+{"word": "비행", "label": "飛行", "en": "fly · go", "vi": "bay · đi", "vi_type": "char_gloss"}
+{"word": "비행기", "label": "飛行機", "en": "fly · go · machine", "vi": "bay · đi · máy", "vi_type": "char_gloss"}
+{"word": "빙수", "label": "氷水", "en": "ice · water", "vi": "đá · nước", "vi_type": "char_gloss"}
+{"word": "빙판", "label": "氷板", "en": "ice · sheet"}
+{"word": "빙하", "label": "氷河", "en": "ice · river", "vi": "băng hà", "vi_type": "sino_vietnamese_reading"}
+{"word": "사건", "label": "事件", "en": "event · case", "vi": "sự kiện", "vi_type": "sino_vietnamese_reading"}
+{"word": "사계절", "label": "四季節", "en": "four · season · period"}
+{"word": "사막", "label": "沙漠", "en": "sand · vast"}
+{"word": "사무", "label": "事務", "en": "work · strive"}
+{"word": "사방", "label": "四方", "en": "four · direction", "vi": "tứ phương", "vi_type": "sino_vietnamese_reading"}
+{"word": "사실", "label": "事實", "en": "matter · real", "vi": "sự thực", "vi_type": "sino_vietnamese_reading"}
+{"word": "사실상", "label": "事實上", "vi": "việc · thật · trên", "vi_type": "char_gloss"}
+{"word": "사양", "label": "辭讓", "en": "decline · yield", "vi": "chối · nhường", "vi_type": "char_gloss"}
+{"word": "사임", "label": "辭任", "en": "quit · post", "vi": "từ nhiệm", "vi_type": "sino_vietnamese_reading"}
+{"word": "사자", "label": "獅子", "vi": "sư tử", "vi_type": "sino_vietnamese_reading"}
+{"word": "사진", "label": "寫眞", "en": "copy · true", "vi": "chép · thật", "vi_type": "char_gloss"}
+{"word": "사춘기", "label": "思春期", "en": "yearn · spring · period", "vi": "nghĩ · xuân · kỳ", "vi_type": "char_gloss"}
+{"word": "사치", "label": "奢侈", "en": "lavish · extravagant", "vi": "xa xỉ", "vi_type": "sino_vietnamese_reading"}
+{"word": "사탕", "label": "沙糖", "en": "sand · sugar"}
+{"word": "사회성", "label": "社會性", "en": "community · gather · nature"}
+{"word": "삭제", "label": "削除", "en": "cut · remove", "vi": "gọt · bỏ", "vi_type": "char_gloss"}
+{"word": "산맥", "label": "山脈", "en": "mountain · vein", "vi": "sơn mạch", "vi_type": "sino_vietnamese_reading"}
+{"word": "산책", "label": "散策", "en": "scatter · cane"}
+{"word": "삼삼오오", "label": "三三五五", "en": "three · three · five · five", "vi": "ba · ba · năm · năm", "vi_type": "char_gloss"}
+{"word": "상관", "label": "相關", "en": "mutual · link"}
+{"word": "상대", "label": "相對", "en": "mutual · face"}
+{"word": "상반기", "label": "上半期", "en": "upper · half · period", "vi": "trên · nửa · kỳ", "vi_type": "char_gloss"}
+{"word": "상상", "label": "想像", "en": "think · image", "vi": "tưởng tượng", "vi_type": "sino_vietnamese_reading"}
+{"word": "상상력", "label": "想像力", "en": "think · image · power", "vi": "nghĩ · hình · sức", "vi_type": "char_gloss"}
+{"word": "상처", "label": "傷處", "en": "wound · place", "vi": "vết thương · chỗ", "vi_type": "char_gloss"}
+{"word": "상쾌", "label": "爽快", "en": "fresh · pleasant", "vi": "sảng khoái", "vi_type": "sino_vietnamese_reading"}
+{"word": "상태", "label": "狀態", "en": "shape · form", "vi": "trạng thái", "vi_type": "sino_vietnamese_reading"}
+{"word": "상품", "label": "商品", "en": "trade · goods", "vi": "thương phẩm", "vi_type": "sino_vietnamese_reading"}
+{"word": "상황", "label": "狀況", "vi": "dáng · tình thế", "vi_type": "char_gloss"}
+{"word": "색감", "label": "色感", "en": "color · feel"}
+{"word": "색색", "label": "色色", "en": "color · color", "vi": "màu · màu", "vi_type": "char_gloss"}
+{"word": "색안경", "label": "色眼鏡", "en": "color · eye · lens", "vi": "màu · mắt · kính", "vi_type": "char_gloss"}
+{"word": "색칠", "label": "色漆", "en": "color · lacquer", "vi": "màu · sơn", "vi_type": "char_gloss"}
+{"word": "생략", "label": "省略", "en": "reduce · omit", "vi": "bớt · tóm tắt", "vi_type": "char_gloss"}
+{"word": "생명", "label": "生命", "en": "live · life"}
+{"word": "생일", "label": "生日", "en": "birth · day", "vi": "sinh nhật", "vi_type": "sino_vietnamese_reading"}
+{"word": "생전", "label": "生前", "en": "life · before", "vi": "sống · trước", "vi_type": "char_gloss"}
+{"word": "생활", "label": "生活", "en": "life · live", "vi": "sinh hoạt", "vi_type": "sino_vietnamese_reading"}
+{"word": "서론", "label": "序論", "en": "opening · discourse", "vi": "mở đầu · bàn", "vi_type": "char_gloss"}
+{"word": "서서", "label": "徐徐", "en": "slowly · slowly", "vi": "từ từ", "vi_type": "sino_vietnamese_reading"}
+{"word": "서열", "label": "序列", "en": "order · row", "vi": "thứ tự · hàng", "vi_type": "char_gloss"}
+{"word": "석양", "label": "夕陽", "en": "evening · sun", "vi": "chiều · nắng", "vi_type": "char_gloss"}
+{"word": "선명", "label": "鮮明", "en": "vivid · bright", "vi": "tươi · sáng", "vi_type": "char_gloss"}
+{"word": "선물", "label": "膳物", "en": "food · thing", "vi": "món ăn · đồ", "vi_type": "char_gloss"}
+{"word": "선배", "label": "先輩", "en": "first · fellow", "vi": "tiên bối", "vi_type": "sino_vietnamese_reading"}
+{"word": "선생", "label": "先生", "en": "before · born"}
+{"word": "선악", "label": "善惡", "en": "good · evil", "vi": "thiện ác", "vi_type": "sino_vietnamese_reading"}
+{"word": "선율", "label": "旋律", "en": "turn · rhythm"}
+{"word": "선인장", "label": "仙人掌", "en": "immortal · person · palm", "vi": "tiên · người · lòng bàn tay", "vi_type": "char_gloss"}
+{"word": "선택", "label": "選擇", "en": "choose · pick", "vi": "chọn · lựa", "vi_type": "char_gloss"}
+{"word": "선택지", "label": "選擇肢", "en": "choose · pick · limb", "vi": "chọn · lựa · nhánh", "vi_type": "char_gloss"}
+{"word": "설교", "label": "說敎", "en": "speak · teach", "vi": "thuyết giáo", "vi_type": "sino_vietnamese_reading"}
+{"word": "설명", "label": "說明", "en": "speak · clear", "vi": "thuyết minh", "vi_type": "sino_vietnamese_reading"}
+{"word": "설정", "label": "設定", "en": "set · fix", "vi": "thiết định", "vi_type": "sino_vietnamese_reading"}
+{"word": "설탕", "label": "雪糖", "en": "snow · sugar"}
+{"word": "섬광", "label": "閃光", "en": "flash · light", "vi": "chớp · sáng", "vi_type": "char_gloss"}
+{"word": "섬세", "label": "纖細", "en": "thin · fine", "vi": "mảnh · nhỏ", "vi_type": "char_gloss"}
+{"word": "성격", "label": "性格", "en": "nature · pattern", "vi": "tính cách", "vi_type": "sino_vietnamese_reading"}
+{"word": "성공", "label": "成功", "en": "achieve · merit", "vi": "thành công", "vi_type": "sino_vietnamese_reading"}
+{"word": "성숙", "label": "成熟", "en": "become · ripe", "vi": "thành · chín", "vi_type": "char_gloss"}
+{"word": "성실", "label": "誠實", "en": "sincere · true", "vi": "thành thực", "vi_type": "sino_vietnamese_reading"}
+{"word": "성인식", "label": "成人式", "en": "become · person · ceremony", "vi": "lớn · người · nghi lễ", "vi_type": "char_gloss"}
+{"word": "성취", "label": "成就", "en": "achieve · attain", "vi": "thành tựu", "vi_type": "sino_vietnamese_reading"}
+{"word": "세계", "label": "世界", "en": "world · boundary", "vi": "thế giới", "vi_type": "sino_vietnamese_reading"}
+{"word": "세계관", "label": "世界觀", "en": "world · realm · view", "vi": "thế giới quan", "vi_type": "sino_vietnamese_reading"}
+{"word": "세계선", "label": "世界線", "en": "age · realm · line"}
+{"word": "세기", "label": "世紀", "en": "age · period", "vi": "thế kỷ", "vi_type": "sino_vietnamese_reading"}
+{"word": "세대", "label": "世代", "en": "era · generation"}
+{"word": "세상", "label": "世上", "en": "world · above", "vi": "đời · trên", "vi_type": "char_gloss"}
+{"word": "세월", "label": "歲月", "en": "year · moon"}
+{"word": "세척", "label": "洗滌", "en": "wash · rinse", "vi": "rửa · gột", "vi_type": "char_gloss"}
+{"word": "세탁기", "label": "洗濯機", "en": "wash · rinse · machine", "vi": "rửa · giặt · máy", "vi_type": "char_gloss"}
+{"word": "세포", "label": "細胞", "en": "tiny · cell", "vi": "tế bào", "vi_type": "sino_vietnamese_reading"}
+{"word": "소개", "label": "紹介", "en": "link · between", "vi": "nối · giữa", "vi_type": "char_gloss"}
+{"word": "소녀", "label": "少女", "en": "young · girl", "vi": "thiếu nữ", "vi_type": "sino_vietnamese_reading"}
+{"word": "소년", "label": "少年", "en": "young · years", "vi": "thiếu niên", "vi_type": "sino_vietnamese_reading"}
+{"word": "소동", "label": "騷動", "en": "clamor · move", "vi": "náo · động", "vi_type": "char_gloss"}
+{"word": "소란", "label": "騷亂", "en": "noise · chaos"}
+{"word": "소설", "label": "小說", "en": "small · tale"}
+{"word": "소설책", "label": "小說冊", "en": "small · talk · book", "vi": "nhỏ · kể · sách", "vi_type": "char_gloss"}
+{"word": "소소", "label": "小小", "en": "small · small", "vi": "nhỏ · nhỏ", "vi_type": "char_gloss"}
+{"word": "소식", "label": "消息", "vi": "tan · thở", "vi_type": "char_gloss"}
+{"word": "소실점", "label": "消失點", "en": "vanish · lose · point", "vi": "tan · mất · chấm", "vi_type": "char_gloss"}
+{"word": "소외", "label": "疏外", "en": "distant · outside", "vi": "xa cách · ngoài", "vi_type": "char_gloss"}
+{"word": "소음", "label": "騷音", "en": "noisy · sound", "vi": "ồn · tiếng", "vi_type": "char_gloss"}
+{"word": "소행성", "label": "小行星", "en": "small · travel · star", "vi": "tiểu hành tinh", "vi_type": "sino_vietnamese_reading"}
+{"word": "속도", "label": "速度", "en": "fast · degree", "vi": "tốc độ", "vi_type": "sino_vietnamese_reading"}
+{"word": "속보", "label": "速報", "en": "fast · report", "vi": "tốc báo", "vi_type": "sino_vietnamese_reading"}
+{"word": "손절", "label": "損切", "en": "loss · cut"}
+{"word": "손해", "label": "損害", "en": "loss · harm", "vi": "tổn hại", "vi_type": "sino_vietnamese_reading"}
+{"word": "솔직", "label": "率直", "en": "frank · straight", "vi": "thật thà · thẳng", "vi_type": "char_gloss"}
+{"word": "수거", "label": "收去", "en": "collect · go", "vi": "gom · đi", "vi_type": "char_gloss"}
+{"word": "수고", "label": "受苦", "en": "receive · suffering", "vi": "chịu · khổ", "vi_type": "char_gloss"}
+{"word": "수동태", "label": "受動態", "en": "receive · move · form"}
+{"word": "수록", "label": "收錄", "en": "gather · record", "vi": "thu · ghi", "vi_type": "char_gloss"}
+{"word": "수만", "label": "數萬", "en": "several · myriad"}
+{"word": "수면", "label": "水面", "en": "water · surface", "vi": "nước · mặt", "vi_type": "char_gloss"}
+{"word": "수백", "label": "數百", "en": "several · hundred"}
+{"word": "수백수천", "label": "數百數千", "en": "several · hundred · several · thousand", "vi": "vài · trăm · vài · nghìn", "vi_type": "char_gloss"}
+{"word": "수법", "label": "手法", "en": "hand · method", "vi": "thủ pháp", "vi_type": "sino_vietnamese_reading"}
+{"word": "수수방관", "label": "袖手傍觀", "en": "sleeve · hand · side · watch"}
+{"word": "수식어", "label": "修飾語", "vi": "sửa · tô điểm · lời", "vi_type": "char_gloss"}
+{"word": "수익", "label": "收益", "en": "collect · gain"}
+{"word": "수준", "label": "水準", "en": "water · level", "vi": "thủy chuẩn", "vi_type": "sino_vietnamese_reading"}
+{"word": "수평선", "label": "水平線", "en": "water · flat · line", "vi": "nước · bằng · đường", "vi_type": "char_gloss"}
+{"word": "수행", "label": "遂行", "en": "accomplish · act"}
+{"word": "숙련", "label": "熟鍊", "en": "ripe · refine"}
+{"word": "숙명", "label": "宿命", "en": "fixed · fate"}
+{"word": "숙제", "label": "宿題", "en": "overnight · topic", "vi": "qua đêm · bài", "vi_type": "char_gloss"}
+{"word": "순간", "label": "瞬間", "en": "blink · between", "vi": "chớp mắt · khoảng", "vi_type": "char_gloss"}
+{"word": "순수", "label": "純粹", "en": "pure · pure", "vi": "thuần tuý", "vi_type": "sino_vietnamese_reading"}
+{"word": "순식간", "label": "瞬息間", "en": "blink · breath · between", "vi": "chớp mắt · hơi thở · khoảng", "vi_type": "char_gloss"}
+{"word": "순진", "label": "純眞", "en": "pure · true", "vi": "trong · thật", "vi_type": "char_gloss"}
+{"word": "숫자", "label": "數字", "en": "count · letter"}
+{"word": "습격", "label": "襲擊", "en": "raid · strike", "vi": "tập kích", "vi_type": "sino_vietnamese_reading"}
+{"word": "습관", "label": "習慣", "en": "practice · familiar", "vi": "tập quán", "vi_type": "sino_vietnamese_reading"}
+{"word": "습관성", "label": "習慣性", "en": "practice · habit · nature"}
+{"word": "승리", "label": "勝利", "en": "win · gain", "vi": "thắng lợi", "vi_type": "sino_vietnamese_reading"}
+{"word": "승부", "label": "勝負", "en": "win · lose", "vi": "thắng · thua", "vi_type": "char_gloss"}
+{"word": "승승장구", "label": "乘勝長驅", "en": "ride · victory · long · drive"}
+{"word": "승천", "label": "昇天", "en": "rise · heaven", "vi": "thăng thiên", "vi_type": "sino_vietnamese_reading"}
+{"word": "시각화", "label": "視覺化", "en": "see · sense · become", "vi": "nhìn · cảm nhận · biến thành", "vi_type": "char_gloss"}
+{"word": "시간", "label": "時間", "en": "time · between", "vi": "thời gian", "vi_type": "sino_vietnamese_reading"}
+{"word": "시계", "label": "時計", "en": "time · count", "vi": "giờ · đếm", "vi_type": "char_gloss"}
+{"word": "시공", "label": "時空", "en": "time · space", "vi": "thời · không", "vi_type": "char_gloss"}
+{"word": "시공간", "label": "時空間", "en": "time · space · between", "vi": "lúc · trống · khoảng", "vi_type": "char_gloss"}
+{"word": "시기", "label": "猜忌", "en": "envy · resent", "vi": "ghen · ghét", "vi_type": "char_gloss"}
+{"word": "시기심", "label": "猜忌心", "en": "envy · resent · heart", "vi": "ghen · ghét · lòng", "vi_type": "char_gloss"}
+{"word": "시대", "label": "時代", "en": "time · era", "vi": "thời đại", "vi_type": "sino_vietnamese_reading"}
+{"word": "시도", "label": "試圖", "en": "try · plan"}
+{"word": "시동", "label": "始動", "en": "begin · move", "vi": "đầu · động", "vi_type": "char_gloss"}
+{"word": "시력", "label": "視力", "en": "sight · power", "vi": "thị lực", "vi_type": "sino_vietnamese_reading"}
+{"word": "시련", "label": "試鍊", "en": "test · refine", "vi": "thử · rèn", "vi_type": "char_gloss"}
+{"word": "시선", "label": "視線", "en": "look · line", "vi": "nhìn · đường", "vi_type": "char_gloss"}
+{"word": "시야", "label": "視野", "en": "sight · field", "vi": "nhìn · vùng", "vi_type": "char_gloss"}
+{"word": "시작", "label": "始作", "en": "begin · make", "vi": "bắt đầu · làm", "vi_type": "char_gloss"}
+{"word": "시작점", "label": "始作點", "en": "begin · make · point", "vi": "đầu · làm · chấm", "vi_type": "char_gloss"}
+{"word": "시절", "label": "時節", "en": "time · season", "vi": "lúc · mùa", "vi_type": "char_gloss"}
+{"word": "시점", "label": "視點", "en": "view · point", "vi": "nhìn · chấm", "vi_type": "char_gloss"}
+{"word": "시차", "label": "時差", "en": "time · difference"}
+{"word": "시청", "label": "視聽", "en": "watch · listen", "vi": "nhìn · nghe", "vi_type": "char_gloss"}
+{"word": "시침", "label": "時針", "en": "time · needle", "vi": "giờ · kim", "vi_type": "char_gloss"}
+{"word": "시험", "label": "試驗", "en": "try · test"}
+{"word": "시험지", "label": "試驗紙", "en": "test · check · paper", "vi": "thử · kiểm tra · giấy", "vi_type": "char_gloss"}
+{"word": "식겁", "label": "食怯", "en": "eat · fear", "vi": "ăn · sợ", "vi_type": "char_gloss"}
+{"word": "식물", "label": "植物", "en": "plant · thing", "vi": "thực vật", "vi_type": "sino_vietnamese_reading"}
+{"word": "식성", "label": "食性", "en": "eat · nature"}
+{"word": "식판", "label": "食板", "en": "food · board", "vi": "ăn · tấm", "vi_type": "char_gloss"}
+{"word": "신경", "label": "神經", "en": "spirit · channel", "vi": "thần kinh", "vi_type": "sino_vietnamese_reading"}
+{"word": "신기루", "label": "蜃氣樓", "en": "clam · vapor · tower"}
+{"word": "신념", "label": "信念", "en": "believe · thought", "vi": "tin · nghĩ", "vi_type": "char_gloss"}
+{"word": "신비", "label": "神祕", "en": "spirit · hidden", "vi": "thiêng · kín", "vi_type": "char_gloss"}
+{"word": "신선", "label": "神仙", "en": "spirit · immortal", "vi": "thần tiên", "vi_type": "sino_vietnamese_reading"}
+{"word": "신중", "label": "愼重", "en": "careful · heavy", "vi": "thận trọng", "vi_type": "sino_vietnamese_reading"}
+{"word": "신통", "label": "神通", "en": "divine · reach", "vi": "thần thông", "vi_type": "sino_vietnamese_reading"}
+{"word": "신호", "label": "信號", "en": "message · sign", "vi": "tín hiệu", "vi_type": "sino_vietnamese_reading"}
+{"word": "신호등", "label": "信號燈", "vi": "tin · dấu · đèn", "vi_type": "char_gloss"}
+{"word": "신호위반", "label": "信號違反", "en": "message · sign · violate · against", "vi": "tin · dấu · trái · ngược", "vi_type": "char_gloss"}
+{"word": "신호탄", "label": "信號彈", "en": "message · signal · shell", "vi": "tin · dấu · đạn", "vi_type": "char_gloss"}
+{"word": "실감", "label": "實感", "en": "real · feel", "vi": "thật · cảm nhận", "vi_type": "char_gloss"}
+{"word": "실례", "label": "失禮", "en": "lose · manners", "vi": "thất lễ", "vi_type": "sino_vietnamese_reading"}
+{"word": "실망", "label": "失望", "en": "lose · hope", "vi": "thất vọng", "vi_type": "sino_vietnamese_reading"}
+{"word": "실물", "label": "實物", "en": "real · thing"}
+{"word": "실성", "label": "失性", "en": "lose · mind", "vi": "mất · tính nết", "vi_type": "char_gloss"}
+{"word": "실수", "label": "失手", "en": "lose · hand", "vi": "lỡ · tay", "vi_type": "char_gloss"}
+{"word": "실제", "label": "實際", "vi": "thực tế", "vi_type": "sino_vietnamese_reading"}
+{"word": "실존", "label": "實存", "en": "real · exist"}
+{"word": "실패", "label": "失敗", "en": "lose · fail", "vi": "thất bại", "vi_type": "sino_vietnamese_reading"}
+{"word": "실행", "label": "實行", "en": "real · act", "vi": "thực hành", "vi_type": "sino_vietnamese_reading"}
+{"word": "실험", "label": "實驗", "en": "real · test", "vi": "thực nghiệm", "vi_type": "sino_vietnamese_reading"}
+{"word": "실현", "label": "實現", "en": "real · appear", "vi": "thực hiện", "vi_type": "sino_vietnamese_reading"}
+{"word": "실화", "label": "實話", "en": "true · story", "vi": "thật · chuyện", "vi_type": "char_gloss"}
+{"word": "심각", "label": "深刻", "en": "deep · carve", "vi": "sâu · khắc", "vi_type": "char_gloss"}
+{"word": "심술", "label": "心術", "en": "heart · trick"}
+{"word": "심야", "label": "深夜", "en": "deep · night"}
+{"word": "심연", "label": "深淵", "en": "deep · pool", "vi": "sâu · vực", "vi_type": "char_gloss"}
+{"word": "심장", "label": "心臟", "en": "heart · organ", "vi": "tim · tạng", "vi_type": "char_gloss"}
+{"word": "심판", "label": "審判", "en": "examine · judge", "vi": "xét · phán", "vi_type": "char_gloss"}
+{"word": "심해", "label": "深海", "en": "deep · sea", "vi": "sâu · biển", "vi_type": "char_gloss"}
+{"word": "심호흡", "label": "深呼吸", "en": "deep · exhale · inhale", "vi": "sâu · thở ra · hít vào", "vi_type": "char_gloss"}
+{"word": "아수라장", "label": "阿修羅場", "vi": "gò · sửa · giăng · sân", "vi_type": "char_gloss"}
+{"word": "악당", "label": "惡黨", "en": "evil · gang"}
+{"word": "악마", "label": "惡魔", "en": "evil · demon", "vi": "ác ma", "vi_type": "sino_vietnamese_reading"}
+{"word": "악몽", "label": "惡夢", "en": "bad · dream", "vi": "ác mộng", "vi_type": "sino_vietnamese_reading"}
+{"word": "악보", "label": "樂譜", "en": "music · chart", "vi": "nhạc · bản ghi", "vi_type": "char_gloss"}
+{"word": "악필", "label": "惡筆", "en": "bad · brush", "vi": "xấu · bút", "vi_type": "char_gloss"}
+{"word": "안경", "label": "眼鏡", "en": "eye · mirror", "vi": "mắt · gương", "vi_type": "char_gloss"}
+{"word": "안과", "label": "眼科", "en": "eye · branch"}
+{"word": "안내", "label": "案內", "en": "plan · inside", "vi": "bàn · trong", "vi_type": "char_gloss"}
+{"word": "안녕", "label": "安寧", "en": "peace · calm", "vi": "yên · yên", "vi_type": "char_gloss"}
+{"word": "안대", "label": "眼帶", "en": "eye · band"}
+{"word": "안도감", "label": "安堵感", "en": "peace · wall · feeling", "vi": "yên · tường · cảm giác", "vi_type": "char_gloss"}
+{"word": "안무", "label": "按舞", "en": "arrange · dance", "vi": "sắp đặt · múa", "vi_type": "char_gloss"}
+{"word": "안식", "label": "安息", "en": "peace · rest", "vi": "yên · nghỉ", "vi_type": "char_gloss"}
+{"word": "안식처", "label": "安息處", "en": "peace · rest · place", "vi": "yên · nghỉ · nơi", "vi_type": "char_gloss"}
+{"word": "안심", "label": "安心", "en": "calm · heart"}
+{"word": "안전", "label": "安全", "en": "safe · whole"}
+{"word": "안중", "label": "眼中", "en": "eye · within"}
+{"word": "안착", "label": "安着", "en": "safe · settle"}
+{"word": "암시", "label": "暗示", "en": "dark · show", "vi": "ám thị", "vi_type": "sino_vietnamese_reading"}
+{"word": "암호", "label": "暗號", "en": "hidden · sign", "vi": "kín · dấu", "vi_type": "char_gloss"}
+{"word": "암흑", "label": "暗黑", "en": "dark · black", "vi": "tối · đen", "vi_type": "char_gloss"}
+{"word": "압도", "label": "壓倒", "en": "press · topple", "vi": "áp đảo", "vi_type": "sino_vietnamese_reading"}
+{"word": "압박", "label": "壓迫", "en": "press · force", "vi": "đè · bức", "vi_type": "char_gloss"}
+{"word": "애석", "label": "哀惜", "en": "sad · regret", "vi": "buồn · tiếc", "vi_type": "char_gloss"}
+{"word": "애원", "label": "哀願", "en": "sad · wish"}
+{"word": "애인", "label": "愛人", "en": "love · person", "vi": "yêu · người", "vi_type": "char_gloss"}
+{"word": "애절", "label": "哀切", "en": "sad · keen"}
+{"word": "야반도주", "label": "夜半逃走", "en": "night · half · flee · run", "vi": "đêm · nửa · trốn · chạy", "vi_type": "char_gloss"}
+{"word": "야자수", "label": "椰子樹", "en": "palm · nut · tree", "vi": "dừa · con · cây", "vi_type": "char_gloss"}
+{"word": "야행성", "label": "夜行性", "en": "night · move · nature", "vi": "dạ hành tính", "vi_type": "sino_vietnamese_reading"}
+{"word": "약간", "label": "若干", "vi": "như · khiên", "vi_type": "char_gloss"}
+{"word": "약속", "label": "約束", "en": "pledge · bind", "vi": "hẹn · buộc", "vi_type": "char_gloss"}
+{"word": "약점", "label": "弱點", "en": "weak · point", "vi": "nhược điểm", "vi_type": "sino_vietnamese_reading"}
+{"word": "양보", "label": "讓步", "en": "yield · step", "vi": "nhượng bộ", "vi_type": "sino_vietnamese_reading"}
+{"word": "양심", "label": "良心", "en": "good · heart"}
+{"word": "양자역학", "label": "量子力學", "en": "measure · particle · force · study", "vi": "lượng tử lực học", "vi_type": "sino_vietnamese_reading"}
+{"word": "어색", "label": "語塞", "en": "speech · block", "vi": "lời · tắc", "vi_type": "char_gloss"}
+{"word": "억울", "label": "抑鬱", "en": "suppress · gloom"}
+{"word": "언어", "label": "言語", "en": "speech · words", "vi": "ngôn ngữ", "vi_type": "sino_vietnamese_reading"}
+{"word": "업계", "label": "業界", "en": "trade · world", "vi": "nghề · giới", "vi_type": "char_gloss"}
+{"word": "업무", "label": "業務", "en": "work · duty", "vi": "nghiệp vụ", "vi_type": "sino_vietnamese_reading"}
+{"word": "업보", "label": "業報", "en": "deed · repay", "vi": "nghiệp báo", "vi_type": "sino_vietnamese_reading"}
+{"word": "여백", "label": "餘白", "en": "leftover · white", "vi": "thừa · trắng", "vi_type": "char_gloss"}
+{"word": "여신", "label": "女神", "en": "female · god", "vi": "nữ thần", "vi_type": "sino_vietnamese_reading"}
+{"word": "여왕", "label": "女王", "en": "female · king", "vi": "nữ vương", "vi_type": "sino_vietnamese_reading"}
+{"word": "여운", "label": "餘韻", "en": "linger · resonance", "vi": "còn · âm vang", "vi_type": "char_gloss"}
+{"word": "여유", "label": "餘裕", "en": "spare · ample", "vi": "thừa · dư dả", "vi_type": "char_gloss"}
+{"word": "여의봉", "label": "如意棒", "en": "like · wish · staff", "vi": "như · ý · gậy", "vi_type": "char_gloss"}
+{"word": "여자", "label": "女子", "en": "woman · person", "vi": "gái · người", "vi_type": "char_gloss"}
+{"word": "여전", "label": "如前", "en": "like · before", "vi": "như · trước", "vi_type": "char_gloss"}
+{"word": "여전히", "label": "如前히", "en": "like · before"}
+{"word": "여정", "label": "旅程", "en": "travel · course", "vi": "lữ trình", "vi_type": "sino_vietnamese_reading"}
+{"word": "여친", "label": "女親", "en": "female · friend"}
+{"word": "여행", "label": "旅行", "en": "traveler · go", "vi": "lữ hành", "vi_type": "sino_vietnamese_reading"}
+{"word": "여행자", "label": "旅行者", "en": "travel · go · person"}
+{"word": "역경", "label": "逆境", "en": "against · circumstance", "vi": "nghịch cảnh", "vi_type": "sino_vietnamese_reading"}
+{"word": "역시", "label": "亦是", "en": "also · right", "vi": "cũng · là", "vi_type": "char_gloss"}
+{"word": "역풍", "label": "逆風", "en": "against · wind"}
+{"word": "역할", "label": "役割", "en": "duty · share", "vi": "việc · chia", "vi_type": "char_gloss"}
+{"word": "연결", "label": "連結", "en": "link · tie", "vi": "liên kết", "vi_type": "sino_vietnamese_reading"}
+{"word": "연구진", "label": "硏究陣", "vi": "tìm tòi · xét kỹ · đội ngũ", "vi_type": "char_gloss"}
+{"word": "연극", "label": "演劇", "en": "perform · drama", "vi": "diễn kịch", "vi_type": "sino_vietnamese_reading"}
+{"word": "연기", "label": "演技", "en": "perform · skill", "vi": "diễn · tài", "vi_type": "char_gloss"}
+{"word": "연기", "label": "煙氣", "en": "smoke · vapor", "vi": "khói · hơi", "vi_type": "char_gloss"}
+{"word": "연락", "label": "連絡", "en": "join · link", "vi": "liên lạc", "vi_type": "sino_vietnamese_reading"}
+{"word": "연속", "label": "連續", "en": "link · continue", "vi": "liên tục", "vi_type": "sino_vietnamese_reading"}
+{"word": "연습", "label": "練習", "en": "train · practice", "vi": "luyện tập", "vi_type": "sino_vietnamese_reading"}
+{"word": "연습실", "label": "練習室", "en": "practice · learn · room", "vi": "rèn · tập · phòng", "vi_type": "char_gloss"}
+{"word": "연애", "label": "戀愛", "en": "yearn · love"}
+{"word": "연약", "label": "軟弱", "en": "soft · weak", "vi": "mềm · yếu", "vi_type": "char_gloss"}
+{"word": "연주", "label": "演奏", "en": "perform · play"}
+{"word": "연출", "label": "演出", "en": "act · produce", "vi": "bày · ra", "vi_type": "char_gloss"}
+{"word": "열기", "label": "熱氣", "en": "heat · energy"}
+{"word": "열대야", "label": "熱帶夜", "en": "hot · belt · night"}
+{"word": "열병", "label": "熱病", "en": "heat · sickness", "vi": "nhiệt bệnh", "vi_type": "sino_vietnamese_reading"}
+{"word": "열심", "label": "熱心", "en": "heat · heart", "vi": "nhiệt tâm", "vi_type": "sino_vietnamese_reading"}
+{"word": "열정", "label": "熱情", "en": "heat · feeling", "vi": "nhiệt tình", "vi_type": "sino_vietnamese_reading"}
+{"word": "열중", "label": "熱中", "en": "heat · inside"}
+{"word": "염라", "label": "閻羅", "vi": "diêm la", "vi_type": "sino_vietnamese_reading"}
+{"word": "염색", "label": "染色", "en": "dye · color", "vi": "nhuộm · màu", "vi_type": "char_gloss"}
+{"word": "염색체", "label": "染色體", "en": "dye · color · body"}
+{"word": "염원", "label": "念願", "en": "thought · wish", "vi": "niệm nguyện", "vi_type": "sino_vietnamese_reading"}
+{"word": "영감", "label": "靈感", "en": "spirit · feel", "vi": "hồn · cảm", "vi_type": "char_gloss"}
+{"word": "영겁", "label": "永劫", "en": "forever · eon", "vi": "mãi · kiếp", "vi_type": "char_gloss"}
+{"word": "영광", "label": "榮光", "en": "glory · light", "vi": "vinh quang", "vi_type": "sino_vietnamese_reading"}
+{"word": "영상", "label": "映像", "en": "reflect · image", "vi": "chiếu · hình", "vi_type": "char_gloss"}
+{"word": "영업", "label": "營業", "en": "manage · business"}
+{"word": "영웅", "label": "英雄", "en": "outstanding · mighty", "vi": "anh hùng", "vi_type": "sino_vietnamese_reading"}
+{"word": "영원", "label": "永遠", "en": "eternal · far", "vi": "vĩnh viễn", "vi_type": "sino_vietnamese_reading"}
+{"word": "영입", "label": "迎入", "en": "welcome · enter"}
+{"word": "영점", "label": "零點", "en": "zero · point", "vi": "không · điểm", "vi_type": "char_gloss"}
+{"word": "영접", "label": "迎接", "en": "welcome · receive"}
+{"word": "영혼", "label": "靈魂", "en": "spirit · soul", "vi": "linh hồn", "vi_type": "sino_vietnamese_reading"}
+{"word": "영화", "label": "映畫", "en": "project · picture", "vi": "chiếu · tranh", "vi_type": "char_gloss"}
+{"word": "영화", "label": "映畵", "en": "project · picture"}
+{"word": "예감", "label": "豫感", "en": "before · feel", "vi": "dự cảm", "vi_type": "sino_vietnamese_reading"}
+{"word": "예고", "label": "豫告", "en": "beforehand · tell", "vi": "trước · báo", "vi_type": "char_gloss"}
+{"word": "예고편", "label": "豫告篇", "en": "ahead · announce · piece"}
+{"word": "예민", "label": "銳敏", "en": "sharp · quick", "vi": "sắc · nhạy", "vi_type": "char_gloss"}
+{"word": "예보", "label": "豫報", "en": "ahead · report", "vi": "dự báo", "vi_type": "sino_vietnamese_reading"}
+{"word": "예상", "label": "豫想", "en": "ahead · think", "vi": "trước · nghĩ", "vi_type": "char_gloss"}
+{"word": "예술", "label": "藝術", "en": "art · craft", "vi": "nghệ thuật", "vi_type": "sino_vietnamese_reading"}
+{"word": "예언", "label": "豫言", "en": "beforehand · words", "vi": "trước · lời", "vi_type": "char_gloss"}
+{"word": "예의", "label": "禮儀", "en": "courtesy · manner", "vi": "lễ nghi", "vi_type": "sino_vietnamese_reading"}
+{"word": "예정", "label": "豫定", "vi": "dự định", "vi_type": "sino_vietnamese_reading"}
+{"word": "예찬", "label": "禮讚", "en": "respect · praise"}
+{"word": "예측", "label": "豫測", "en": "beforehand · measure", "vi": "trước · đoán", "vi_type": "char_gloss"}
+{"word": "오답", "label": "誤答", "en": "wrong · answer", "vi": "sai · đáp", "vi_type": "char_gloss"}
+{"word": "오류", "label": "誤謬", "en": "mistake · error"}
+{"word": "오만", "label": "傲慢", "en": "proud · arrogant", "vi": "ngạo mạn", "vi_type": "sino_vietnamese_reading"}
+{"word": "오묘", "label": "奧妙", "vi": "áo diệu", "vi_type": "sino_vietnamese_reading"}
+{"word": "오색", "label": "五色", "en": "five · color"}
+{"word": "오월", "label": "五月", "en": "five · month", "vi": "năm · tháng", "vi_type": "char_gloss"}
+{"word": "오해", "label": "誤解", "en": "wrong · understand", "vi": "nhầm · hiểu", "vi_type": "char_gloss"}
+{"word": "오후", "label": "午後", "en": "noon · after", "vi": "trưa · sau", "vi_type": "char_gloss"}
+{"word": "온기", "label": "溫氣", "en": "warm · air", "vi": "ấm · hơi", "vi_type": "char_gloss"}
+{"word": "온도", "label": "溫度", "en": "warm · degree", "vi": "ấm · mức", "vi_type": "char_gloss"}
+{"word": "온도계", "label": "溫度計", "en": "warm · degree · measure"}
+{"word": "온습도", "label": "溫濕度", "en": "warm · damp · degree"}
+{"word": "온실효과", "label": "溫室效果", "en": "warm · room · effect · result"}
+{"word": "온전", "label": "穩全", "en": "stable · whole", "vi": "yên · trọn", "vi_type": "char_gloss"}
+{"word": "완벽", "label": "完璧", "en": "complete · jade", "vi": "trọn · ngọc", "vi_type": "char_gloss"}
+{"word": "완성", "label": "完成", "en": "complete · achieve", "vi": "hoàn thành", "vi_type": "sino_vietnamese_reading"}
+{"word": "완성품", "label": "完成品", "en": "complete · achieve · item"}
+{"word": "완전", "label": "完全", "en": "complete · whole", "vi": "hoàn toàn", "vi_type": "sino_vietnamese_reading"}
+{"word": "왕관", "label": "王冠", "en": "king · crown", "vi": "vua · mũ", "vi_type": "char_gloss"}
+{"word": "왕좌", "label": "王座", "en": "king · seat"}
+{"word": "왜곡", "label": "歪曲", "en": "crooked · bent"}
+{"word": "왜소", "label": "矮小", "en": "short · small", "vi": "lùn · nhỏ", "vi_type": "char_gloss"}
+{"word": "외계", "label": "外界", "en": "outside · realm", "vi": "ngoài · cõi", "vi_type": "char_gloss"}
+{"word": "외계인", "label": "外界人", "en": "outside · world · person"}
+{"word": "외교관", "label": "外交官", "en": "outside · exchange · official", "vi": "ngoài · kết giao · quan", "vi_type": "char_gloss"}
+{"word": "외면", "label": "外面", "en": "outside · face", "vi": "ngoài · mặt", "vi_type": "char_gloss"}
+{"word": "외부", "label": "外部", "en": "outside · part"}
+{"word": "외제", "label": "外製", "en": "outside · make"}
+{"word": "요동", "label": "搖動", "en": "shake · move", "vi": "dao động", "vi_type": "sino_vietnamese_reading"}
+{"word": "요란", "label": "搖亂", "en": "shake · disorder", "vi": "lắc · rối", "vi_type": "char_gloss"}
+{"word": "요리", "label": "料理", "en": "measure · manage"}
+{"word": "요소", "label": "要素", "en": "essential · element", "vi": "yếu tố", "vi_type": "sino_vietnamese_reading"}
+{"word": "요술", "label": "妖術", "vi": "yêu thuật", "vi_type": "sino_vietnamese_reading"}
+{"word": "요술봉", "label": "妖術棒", "en": "magic · skill · stick", "vi": "ma · phép · gậy", "vi_type": "char_gloss"}
+{"word": "요청", "label": "要請", "en": "demand · ask", "vi": "cần · xin", "vi_type": "char_gloss"}
+{"word": "욕망", "label": "欲望", "en": "desire · wish", "vi": "dục vọng", "vi_type": "sino_vietnamese_reading"}
+{"word": "욕심", "label": "欲心", "en": "desire · heart", "vi": "muốn · lòng", "vi_type": "char_gloss"}
+{"word": "용감", "label": "勇敢", "en": "brave · daring", "vi": "dũng cảm", "vi_type": "sino_vietnamese_reading"}
+{"word": "용건", "label": "用件", "en": "use · matter", "vi": "dùng · việc", "vi_type": "char_gloss"}
+{"word": "용기", "label": "勇氣", "en": "brave · spirit", "vi": "dũng khí", "vi_type": "sino_vietnamese_reading"}
+{"word": "용서", "label": "容恕", "en": "allow · forgive"}
+{"word": "우산", "label": "雨傘", "en": "rain · umbrella", "vi": "mưa · dù", "vi_type": "char_gloss"}
+{"word": "우아", "label": "優雅", "en": "graceful · refined", "vi": "đẹp · nhã nhặn", "vi_type": "char_gloss"}
+{"word": "우연", "label": "偶然", "vi": "ngẫu nhiên", "vi_type": "sino_vietnamese_reading"}
+{"word": "우왕좌왕", "label": "右往左往", "en": "right · go · left · go", "vi": "phải · đi · trái · đi", "vi_type": "char_gloss"}
+{"word": "우울", "label": "憂鬱", "en": "worry · gloom", "vi": "lo · ngột", "vi_type": "char_gloss"}
+{"word": "우주", "label": "宇宙", "en": "space · time", "vi": "vũ trụ", "vi_type": "sino_vietnamese_reading"}
+{"word": "우주선", "label": "宇宙船", "en": "space · time · ship"}
+{"word": "운동", "label": "運動", "en": "move · motion"}
+{"word": "운동화", "label": "運動靴", "en": "move · motion · shoe", "vi": "chuyển · cử động · giày", "vi_type": "char_gloss"}
+{"word": "운명", "label": "運命", "en": "fortune · life", "vi": "vận mệnh", "vi_type": "sino_vietnamese_reading"}
+{"word": "운명선", "label": "運命線", "en": "fortune · life · line", "vi": "vận · số · đường", "vi_type": "char_gloss"}
+{"word": "운세", "label": "運勢", "en": "luck · trend"}
+{"word": "운율", "label": "韻律", "en": "rhyme · rule"}
+{"word": "운전", "label": "運轉", "en": "move · turn"}
+{"word": "웅장", "label": "雄壯", "en": "mighty · strong"}
+{"word": "원래", "label": "元來", "en": "origin · come", "vi": "gốc · đến", "vi_type": "char_gloss"}
+{"word": "원망", "label": "怨望", "en": "resent · blame", "vi": "hờn · trách", "vi_type": "char_gloss"}
+{"word": "원성", "label": "怨聲", "en": "resent · voice", "vi": "oán thanh", "vi_type": "sino_vietnamese_reading"}
+{"word": "원점", "label": "原點", "en": "origin · point", "vi": "gốc · chấm", "vi_type": "char_gloss"}
+{"word": "원초", "label": "原初", "en": "origin · first", "vi": "nguyên sơ", "vi_type": "sino_vietnamese_reading"}
+{"word": "월요일", "label": "月曜日", "en": "moon · shine · day"}
+{"word": "위기", "label": "危機", "en": "danger · moment", "vi": "nguy cơ", "vi_type": "sino_vietnamese_reading"}
+{"word": "위로", "label": "慰勞", "en": "comfort · toil", "vi": "an ủi · nhọc", "vi_type": "char_gloss"}
+{"word": "위선", "label": "僞善", "en": "fake · good"}
+{"word": "위엄", "label": "威嚴", "vi": "uy nghiêm", "vi_type": "sino_vietnamese_reading"}
+{"word": "위임", "label": "委任", "en": "entrust · assign", "vi": "uỷ nhiệm", "vi_type": "sino_vietnamese_reading"}
+{"word": "위주", "label": "爲主", "en": "make · main", "vi": "làm · chính", "vi_type": "char_gloss"}
+{"word": "위치", "label": "位置", "vi": "vị trí", "vi_type": "sino_vietnamese_reading"}
+{"word": "위태", "label": "危殆", "en": "danger · peril", "vi": "nguy · gần", "vi_type": "char_gloss"}
+{"word": "위험", "label": "危險", "vi": "nguy hiểm", "vi_type": "sino_vietnamese_reading"}
+{"word": "위협", "label": "威脅", "en": "might · threaten", "vi": "uy hiếp", "vi_type": "sino_vietnamese_reading"}
+{"word": "유독", "label": "唯獨", "en": "only · alone", "vi": "chỉ · riêng", "vi_type": "char_gloss"}
+{"word": "유리병", "label": "琉璃甁", "en": "glass · glass · bottle"}
+{"word": "유리잔", "label": "琉璃盞", "en": "glass · glass · cup"}
+{"word": "유리창", "label": "琉璃窓", "en": "glass · glass · window"}
+{"word": "유영", "label": "游泳", "en": "swim · swim", "vi": "bơi · lội", "vi_type": "char_gloss"}
+{"word": "유일", "label": "唯一", "en": "only · one", "vi": "duy nhất", "vi_type": "sino_vietnamese_reading"}
+{"word": "유일무이", "label": "唯一無二", "en": "only · one · none · two"}
+{"word": "유죄", "label": "有罪", "en": "have · guilt", "vi": "có · tội", "vi_type": "char_gloss"}
+{"word": "유지", "label": "維持", "en": "bind · hold", "vi": "duy trì", "vi_type": "sino_vietnamese_reading"}
+{"word": "유쾌", "label": "愉快", "en": "glad · cheerful", "vi": "vui · sướng", "vi_type": "char_gloss"}
+{"word": "유행", "label": "流行", "en": "flow · go"}
+{"word": "육하원칙", "label": "六何原則", "vi": "sáu · gì · gốc · phép", "vi_type": "char_gloss"}
+{"word": "은밀", "label": "隱密", "en": "hidden · secret", "vi": "giấu · kín", "vi_type": "char_gloss"}
+{"word": "은은", "label": "隱隱", "en": "hidden · hidden"}
+{"word": "은하", "label": "銀河", "en": "silver · river", "vi": "ngân hà", "vi_type": "sino_vietnamese_reading"}
+{"word": "은하수", "label": "銀河水", "en": "silver · river · water", "vi": "bạc · sông · nước", "vi_type": "char_gloss"}
+{"word": "은행", "label": "銀行", "en": "silver · shop"}
+{"word": "음료", "label": "飮料", "en": "drink · stuff", "vi": "uống · đồ", "vi_type": "char_gloss"}
+{"word": "음료수", "label": "飮料水", "en": "drink · ingredient · water"}
+{"word": "음률", "label": "音律", "en": "sound · rhythm", "vi": "âm luật", "vi_type": "sino_vietnamese_reading"}
+{"word": "음미", "label": "吟味", "en": "recite · taste"}
+{"word": "음산", "label": "陰散", "en": "shade · scatter", "vi": "tối · tan", "vi_type": "char_gloss"}
+{"word": "음색", "label": "音色", "en": "sound · color", "vi": "âm sắc", "vi_type": "sino_vietnamese_reading"}
+{"word": "음식", "label": "飮食", "en": "drink · eat", "vi": "uống · ăn", "vi_type": "char_gloss"}
+{"word": "음악", "label": "音樂", "en": "sound · music", "vi": "âm nhạc", "vi_type": "sino_vietnamese_reading"}
+{"word": "음악방송", "label": "音樂放送", "en": "sound · music · release · send", "vi": "tiếng · nhạc · phát · gửi", "vi_type": "char_gloss"}
+{"word": "음정", "label": "音程", "en": "sound · distance", "vi": "tiếng · khoảng", "vi_type": "char_gloss"}
+{"word": "음표", "label": "音標", "en": "sound · mark", "vi": "tiếng · dấu", "vi_type": "char_gloss"}
+{"word": "응원", "label": "應援", "en": "respond · help", "vi": "đáp · giúp", "vi_type": "char_gloss"}
+{"word": "의견", "label": "意見", "en": "thought · view", "vi": "ý kiến", "vi_type": "sino_vietnamese_reading"}
+{"word": "의도", "label": "意圖", "en": "intent · plan", "vi": "ý đồ", "vi_type": "sino_vietnamese_reading"}
+{"word": "의문", "label": "疑問", "en": "doubt · ask", "vi": "nghi vấn", "vi_type": "sino_vietnamese_reading"}
+{"word": "의미", "label": "意味", "en": "meaning · taste", "vi": "ý · vị", "vi_type": "char_gloss"}
+{"word": "의식", "label": "意識", "en": "mind · know", "vi": "ý thức", "vi_type": "sino_vietnamese_reading"}
+{"word": "의식주", "label": "衣食住", "en": "clothes · food · home", "vi": "áo · ăn · ở", "vi_type": "char_gloss"}
+{"word": "의심", "label": "疑心", "en": "doubt · heart", "vi": "ngờ · lòng", "vi_type": "char_gloss"}
+{"word": "의심병", "label": "疑心病", "en": "doubt · mind · illness", "vi": "ngờ · lòng · bệnh", "vi_type": "char_gloss"}
+{"word": "의외", "label": "意外", "en": "thought · outside"}
+{"word": "의욕", "label": "意欲", "en": "will · desire", "vi": "ý · muốn", "vi_type": "char_gloss"}
+{"word": "이동", "label": "移動", "en": "shift · move"}
+{"word": "이득", "label": "利得", "en": "benefit · gain"}
+{"word": "이륙", "label": "離陸", "en": "leave · land", "vi": "rời · đất liền", "vi_type": "char_gloss"}
+{"word": "이방인", "label": "異邦人", "en": "different · country · person", "vi": "lạ · nước · người", "vi_type": "char_gloss"}
+{"word": "이변", "label": "異變", "en": "strange · change", "vi": "dị biến", "vi_type": "sino_vietnamese_reading"}
+{"word": "이별", "label": "離別", "en": "leave · part", "vi": "rời · chia", "vi_type": "char_gloss"}
+{"word": "이상", "label": "理想", "en": "reason · thought"}
+{"word": "이상", "label": "異常", "en": "different · usual", "vi": "dị thường", "vi_type": "sino_vietnamese_reading"}
+{"word": "이색", "label": "異色", "en": "different · color", "vi": "dị sắc", "vi_type": "sino_vietnamese_reading"}
+{"word": "이유", "label": "理由", "en": "reason · cause", "vi": "lý do", "vi_type": "sino_vietnamese_reading"}
+{"word": "이탈", "label": "離脫", "en": "leave · escape", "vi": "rời · thoát", "vi_type": "char_gloss"}
+{"word": "이팔청춘", "label": "二八靑春", "en": "two · eight · green · spring", "vi": "hai · tám · xanh · xuân", "vi_type": "char_gloss"}
+{"word": "이해", "label": "理解", "en": "reason · unravel", "vi": "lẽ · gỡ", "vi_type": "char_gloss"}
+{"word": "인간", "label": "人間", "en": "person · between", "vi": "người · giữa", "vi_type": "char_gloss"}
+{"word": "인간미", "label": "人間味", "en": "person · between · taste", "vi": "người · giữa · vị", "vi_type": "char_gloss"}
+{"word": "인기", "label": "人氣", "en": "people · spirit"}
+{"word": "인내심", "label": "忍耐心", "en": "bear · endure · heart", "vi": "nhịn · chịu · lòng", "vi_type": "char_gloss"}
+{"word": "인도", "label": "引導", "en": "pull · guide"}
+{"word": "인류", "label": "人類", "en": "human · kind", "vi": "nhân loại", "vi_type": "sino_vietnamese_reading"}
+{"word": "인맥", "label": "人脈", "en": "people · vein", "vi": "người · mạch", "vi_type": "char_gloss"}
+{"word": "인물", "label": "人物", "en": "person · thing", "vi": "nhân vật", "vi_type": "sino_vietnamese_reading"}
+{"word": "인분", "label": "人分", "en": "person · portion"}
+{"word": "인사", "label": "人事", "en": "person · matter", "vi": "người · việc", "vi_type": "char_gloss"}
+{"word": "인상", "label": "印象", "en": "stamp · image"}
+{"word": "인생", "label": "人生", "en": "person · life", "vi": "người · sống", "vi_type": "char_gloss"}
+{"word": "인어", "label": "人魚", "en": "person · fish", "vi": "người · cá", "vi_type": "char_gloss"}
+{"word": "인연", "label": "因緣", "en": "cause · bond"}
+{"word": "인정", "label": "認定", "en": "recognize · settle", "vi": "biết · định", "vi_type": "char_gloss"}
+{"word": "인정사정", "label": "人情事情", "en": "human · feeling · matter · condition", "vi": "người · tình cảm · việc · tình cảnh", "vi_type": "char_gloss"}
+{"word": "인증", "label": "認證", "en": "recognize · proof", "vi": "công nhận · bằng chứng", "vi_type": "char_gloss"}
+{"word": "인천공항", "label": "仁川空港", "en": "kind · stream · air · port"}
+{"word": "인파", "label": "人波", "en": "people · wave", "vi": "người · sóng", "vi_type": "char_gloss"}
+{"word": "인형", "label": "人形", "en": "person · shape", "vi": "người · dáng", "vi_type": "char_gloss"}
+{"word": "일기장", "label": "日記帳", "vi": "ngày · ghi · sổ", "vi_type": "char_gloss"}
+{"word": "일단", "label": "一旦", "en": "one · dawn"}
+{"word": "일당백", "label": "一當百", "en": "one · match · hundred"}
+{"word": "일대기", "label": "一代記", "en": "one · lifetime · record", "vi": "một · đời · ghi", "vi_type": "char_gloss"}
+{"word": "일말", "label": "一抹", "en": "one · stroke"}
+{"word": "일부", "label": "一部", "en": "one · part", "vi": "một · phần", "vi_type": "char_gloss"}
+{"word": "일상", "label": "日常", "en": "day · usual", "vi": "ngày · thường", "vi_type": "char_gloss"}
+{"word": "일요일", "label": "日曜日", "en": "sun · shine · day"}
+{"word": "일정", "label": "一定", "en": "one · fixed", "vi": "nhất định", "vi_type": "sino_vietnamese_reading"}
+{"word": "일주", "label": "一周", "en": "one · round", "vi": "một · vòng", "vi_type": "char_gloss"}
+{"word": "일주일", "label": "一週日", "en": "one · week · day"}
+{"word": "임무", "label": "任務", "en": "entrust · duty", "vi": "nhiệm vụ", "vi_type": "sino_vietnamese_reading"}
+{"word": "입력", "label": "入力", "en": "enter · power", "vi": "vào · sức", "vi_type": "char_gloss"}
+{"word": "입장", "label": "立場", "en": "stand · ground", "vi": "lập trường", "vi_type": "sino_vietnamese_reading"}
+{"word": "자가", "label": "自家", "en": "self · home"}
+{"word": "자각몽", "label": "自覺夢", "en": "self · aware · dream"}
+{"word": "자격", "label": "資格", "en": "quality · rank", "vi": "tư cách", "vi_type": "sino_vietnamese_reading"}
+{"word": "자극", "label": "刺戟", "en": "pierce · spear", "vi": "châm · giáo", "vi_type": "char_gloss"}
+{"word": "자기", "label": "自己", "en": "self · self", "vi": "tự · mình", "vi_type": "char_gloss"}
+{"word": "자기소개", "label": "自己紹介", "en": "self · self · link · between"}
+{"word": "자동차", "label": "自動車", "en": "self · move · cart", "vi": "tự mình · chuyển động · xe", "vi_type": "char_gloss"}
+{"word": "자비", "label": "慈悲", "en": "love · sorrow", "vi": "từ bi", "vi_type": "sino_vietnamese_reading"}
+{"word": "자세", "label": "姿勢", "en": "pose · stance", "vi": "tư thế", "vi_type": "sino_vietnamese_reading"}
+{"word": "자식", "label": "子息", "en": "child · offspring"}
+{"word": "자신", "label": "自信", "en": "self · trust", "vi": "tự · tin", "vi_type": "char_gloss"}
+{"word": "자신", "label": "自身", "en": "self · body", "vi": "tự thân", "vi_type": "sino_vietnamese_reading"}
+{"word": "자신감", "label": "自信感", "en": "self · trust · feeling"}
+{"word": "자아", "label": "自我", "en": "self · me"}
+{"word": "자연", "label": "自然", "en": "self · so", "vi": "tự nhiên", "vi_type": "sino_vietnamese_reading"}
+{"word": "자유", "label": "自由", "en": "self · from", "vi": "tự do", "vi_type": "sino_vietnamese_reading"}
+{"word": "자유자재", "label": "自由自在", "en": "self · from · self · exist"}
+{"word": "자전거", "label": "自轉車", "en": "self · turn · cart"}
+{"word": "자존심", "label": "自尊心", "en": "self · honor · heart", "vi": "tự mình · trọng · lòng", "vi_type": "char_gloss"}
+{"word": "자체", "label": "自體", "en": "self · body", "vi": "tự · thân", "vi_type": "char_gloss"}
+{"word": "자택", "label": "自宅", "en": "own · home"}
+{"word": "작가", "label": "作家", "en": "create · expert", "vi": "tác gia", "vi_type": "sino_vietnamese_reading"}
+{"word": "작년", "label": "昨年", "en": "last · year", "vi": "hôm qua · năm", "vi_type": "char_gloss"}
+{"word": "작별", "label": "作別", "en": "make · parting", "vi": "làm · chia lìa", "vi_type": "char_gloss"}
+{"word": "작업", "label": "作業", "en": "make · work", "vi": "tác nghiệp", "vi_type": "sino_vietnamese_reading"}
+{"word": "작업실", "label": "作業室", "en": "make · work · room"}
+{"word": "작품", "label": "作品", "en": "make · item", "vi": "tác phẩm", "vi_type": "sino_vietnamese_reading"}
+{"word": "잔상", "label": "殘像", "en": "remain · image", "vi": "sót · hình", "vi_type": "char_gloss"}
+{"word": "잔인", "label": "殘忍", "en": "cruel · ruthless", "vi": "tàn nhẫn", "vi_type": "sino_vietnamese_reading"}
+{"word": "잔해", "label": "殘骸", "en": "remain · bones", "vi": "sót · xương", "vi_type": "char_gloss"}
+{"word": "잔향", "label": "殘響", "en": "remain · echo"}
+{"word": "잔혹", "label": "殘酷", "en": "cruel · harsh", "vi": "tàn khốc", "vi_type": "sino_vietnamese_reading"}
+{"word": "잠시", "label": "暫時", "en": "brief · time", "vi": "chốc · lúc", "vi_type": "char_gloss"}
+{"word": "잡음", "label": "雜音", "en": "mixed · sound", "vi": "tạp âm", "vi_type": "sino_vietnamese_reading"}
+{"word": "장담", "label": "壯談", "en": "bold · talk", "vi": "mạnh · nói", "vi_type": "char_gloss"}
+{"word": "장면", "label": "場面", "en": "place · face", "vi": "sân · mặt", "vi_type": "char_gloss"}
+{"word": "장식", "label": "裝飾", "en": "adorn · decorate", "vi": "bày · tô", "vi_type": "char_gloss"}
+{"word": "장작", "label": "長斫", "en": "long · chop", "vi": "dài · chặt", "vi_type": "char_gloss"}
+{"word": "장점", "label": "長點", "en": "strong · point", "vi": "trội · điểm", "vi_type": "char_gloss"}
+{"word": "장착", "label": "裝着", "en": "equip · attach"}
+{"word": "재능", "label": "才能", "en": "talent · ability", "vi": "tài năng", "vi_type": "sino_vietnamese_reading"}
+{"word": "재생", "label": "再生", "en": "again · life"}
+{"word": "재생력", "label": "再生力", "en": "again · life · power", "vi": "lại · sinh · lực", "vi_type": "char_gloss"}
+{"word": "재수", "label": "財數", "en": "wealth · fate", "vi": "của · số", "vi_type": "char_gloss"}
+{"word": "재판", "label": "裁判", "en": "decide · judge"}
+{"word": "쟁취", "label": "爭取", "en": "fight · take", "vi": "giành · lấy", "vi_type": "char_gloss"}
+{"word": "저음", "label": "低音", "en": "low · sound"}
+{"word": "저작권", "label": "著作權", "en": "write · create · right"}
+{"word": "저주", "label": "詛呪", "en": "curse · chant"}
+{"word": "적나라", "label": "赤裸裸", "en": "bare · naked · naked", "vi": "trần · trụi · trụi", "vi_type": "char_gloss"}
+{"word": "적당", "label": "適當", "en": "fit · proper", "vi": "thích đáng", "vi_type": "sino_vietnamese_reading"}
+{"word": "적막", "label": "寂寞", "en": "silent · still", "vi": "vắng · lặng", "vi_type": "char_gloss"}
+{"word": "적색", "label": "赤色", "en": "red · color"}
+{"word": "적응", "label": "適應", "en": "fit · respond", "vi": "thích ứng", "vi_type": "sino_vietnamese_reading"}
+{"word": "적중", "label": "的中", "en": "target · hit", "vi": "đích · trúng", "vi_type": "char_gloss"}
+{"word": "적토마", "label": "赤兔馬", "en": "red · rabbit · horse", "vi": "đỏ · thỏ · ngựa", "vi_type": "char_gloss"}
+{"word": "전개", "label": "展開", "en": "unfold · open", "vi": "triển khai", "vi_type": "sino_vietnamese_reading"}
+{"word": "전광판", "label": "電光板", "en": "electric · light · board"}
+{"word": "전력", "label": "全力", "en": "full · strength"}
+{"word": "전류", "label": "電流", "en": "electricity · flow", "vi": "điện · chảy", "vi_type": "char_gloss"}
+{"word": "전방", "label": "前方", "en": "front · direction", "vi": "trước · phía", "vi_type": "char_gloss"}
+{"word": "전부", "label": "全部", "en": "whole · part", "vi": "toàn bộ", "vi_type": "sino_vietnamese_reading"}
+{"word": "전세기", "label": "專貰機", "en": "exclusive · rent · plane", "vi": "riêng · thuê · máy", "vi_type": "char_gloss"}
+{"word": "전속력", "label": "全速力", "en": "full · speed · power"}
+{"word": "전용", "label": "專用", "en": "only · use"}
+{"word": "전율", "label": "戰慄", "en": "tremble · shiver", "vi": "chiến · run", "vi_type": "char_gloss"}
+{"word": "전쟁", "label": "戰爭", "en": "fight · struggle", "vi": "chiến tranh", "vi_type": "sino_vietnamese_reading"}
+{"word": "전체", "label": "全體", "en": "whole · body", "vi": "toàn thể", "vi_type": "sino_vietnamese_reading"}
+{"word": "전치", "label": "全治", "en": "whole · cure"}
+{"word": "전화", "label": "電話", "en": "electric · talk", "vi": "điện thoại", "vi_type": "sino_vietnamese_reading"}
+{"word": "전화기", "label": "電話機", "en": "electric · talk · machine", "vi": "điện · nói · máy", "vi_type": "char_gloss"}
+{"word": "전화번호", "label": "電話番號", "en": "electric · talk · order · number", "vi": "điện · lời nói · thứ tự · số", "vi_type": "char_gloss"}
+{"word": "절경", "label": "絕景", "en": "supreme · scenery"}
+{"word": "절교", "label": "絕交", "en": "cut · friendship"}
+{"word": "절대", "label": "絕對", "en": "cut · oppose"}
+{"word": "절망", "label": "絕望", "en": "cut · hope", "vi": "dứt · mong", "vi_type": "char_gloss"}
+{"word": "절망감", "label": "絕望感", "en": "cut · hope · feeling", "vi": "dứt · mong · cảm giác", "vi_type": "char_gloss"}
+{"word": "절반", "label": "折半", "en": "break · half", "vi": "gãy · nửa", "vi_type": "char_gloss"}
+{"word": "절벽", "label": "絕壁", "en": "sheer · wall", "vi": "dứt · vách", "vi_type": "char_gloss"}
+{"word": "절정", "label": "絕頂", "en": "utmost · peak"}
+{"word": "절제", "label": "節制", "en": "limit · control", "vi": "tiết chế", "vi_type": "sino_vietnamese_reading"}
+{"word": "점수", "label": "點數", "en": "point · number", "vi": "điểm số", "vi_type": "sino_vietnamese_reading"}
+{"word": "점심", "label": "點心", "en": "touch · heart"}
+{"word": "점점", "label": "漸漸", "en": "gradually · gradually", "vi": "dần · dần", "vi_type": "char_gloss"}
+{"word": "접근", "label": "接近", "en": "contact · near", "vi": "tiếp cận", "vi_type": "sino_vietnamese_reading"}
+{"word": "접속", "label": "接續", "en": "join · continue"}
+{"word": "접촉", "label": "接觸", "en": "join · touch", "vi": "tiếp xúc", "vi_type": "sino_vietnamese_reading"}
+{"word": "정곡", "label": "正鵠", "en": "right · bullseye", "vi": "đúng · đích", "vi_type": "char_gloss"}
+{"word": "정답", "label": "正答", "en": "correct · answer", "vi": "đúng · trả lời", "vi_type": "char_gloss"}
+{"word": "정도", "label": "程度", "en": "extent · degree", "vi": "trình độ", "vi_type": "sino_vietnamese_reading"}
+{"word": "정류장", "label": "停留場", "en": "stop · stay · place", "vi": "dừng · ở · bến", "vi_type": "char_gloss"}
+{"word": "정리", "label": "整理", "en": "tidy · order", "vi": "chỉnh lý", "vi_type": "sino_vietnamese_reading"}
+{"word": "정면", "label": "正面", "en": "straight · face", "vi": "chính diện", "vi_type": "sino_vietnamese_reading"}
+{"word": "정반대", "label": "正反對", "en": "exact · reverse · oppose", "vi": "đúng · ngược · đối lại", "vi_type": "char_gloss"}
+{"word": "정상", "label": "頂上", "en": "peak · above"}
+{"word": "정신", "label": "精神", "en": "essence · spirit", "vi": "tinh thần", "vi_type": "sino_vietnamese_reading"}
+{"word": "정열", "label": "情熱", "en": "feeling · heat"}
+{"word": "정전기", "label": "靜電氣", "en": "still · electric · energy", "vi": "yên · điện · khí", "vi_type": "char_gloss"}
+{"word": "정점", "label": "頂點", "en": "peak · point", "vi": "đỉnh điểm", "vi_type": "sino_vietnamese_reading"}
+{"word": "정중앙", "label": "正中央", "en": "exact · middle · center"}
+{"word": "정확", "label": "正確", "en": "right · certain", "vi": "chính xác", "vi_type": "sino_vietnamese_reading"}
+{"word": "제목", "label": "題目", "en": "title · item"}
+{"word": "제시", "label": "提示", "en": "raise · show"}
+{"word": "제안", "label": "提案", "en": "raise · plan", "vi": "đề án", "vi_type": "sino_vietnamese_reading"}
+{"word": "제어", "label": "制御", "en": "restrain · steer"}
+{"word": "제일", "label": "第一", "en": "rank · one", "vi": "đệ nhất", "vi_type": "sino_vietnamese_reading"}
+{"word": "제자", "label": "弟子", "en": "brother · child"}
+{"word": "제패", "label": "制霸", "en": "control · rule", "vi": "chế ngự · làm chủ", "vi_type": "char_gloss"}
+{"word": "조명", "label": "照明", "en": "shine · bright", "vi": "rọi · sáng", "vi_type": "char_gloss"}
+{"word": "조속", "label": "早速", "en": "early · fast"}
+{"word": "조심", "label": "操心", "en": "hold · heart", "vi": "giữ · lòng", "vi_type": "char_gloss"}
+{"word": "조준", "label": "照準", "en": "sight · align"}
+{"word": "조직", "label": "組織", "en": "assemble · weave", "vi": "tổ chức", "vi_type": "sino_vietnamese_reading"}
+{"word": "조합", "label": "組合", "en": "group · join", "vi": "tổ hợp", "vi_type": "sino_vietnamese_reading"}
+{"word": "존재", "label": "存在", "vi": "tồn tại", "vi_type": "sino_vietnamese_reading"}
+{"word": "존재감", "label": "存在感", "en": "exist · present · feel"}
+{"word": "종결", "label": "終結", "en": "end · tie"}
+{"word": "종교", "label": "宗敎", "vi": "tôn giáo", "vi_type": "sino_vietnamese_reading"}
+{"word": "종말", "label": "終末", "en": "finish · end", "vi": "cuối · cùng", "vi_type": "char_gloss"}
+{"word": "종말론", "label": "終末論", "en": "end · last · theory", "vi": "chung mạt luận", "vi_type": "sino_vietnamese_reading"}
+{"word": "종일", "label": "終日", "en": "end · day", "vi": "hết · ngày", "vi_type": "char_gloss"}
+{"word": "종점", "label": "終點", "en": "end · point", "vi": "cuối · điểm", "vi_type": "char_gloss"}
+{"word": "종착지", "label": "終着地", "en": "end · arrive · ground"}
+{"word": "종합", "label": "綜合", "en": "gather · combine"}
+{"word": "좌우", "label": "左右", "en": "left · right"}
+{"word": "좌절", "label": "挫折", "en": "crush · break", "vi": "bẻ · gãy", "vi_type": "char_gloss"}
+{"word": "좌표", "label": "座標", "en": "seat · mark", "vi": "chỗ · mốc", "vi_type": "char_gloss"}
+{"word": "죄송", "label": "罪悚", "en": "guilt · fear", "vi": "lỗi · sợ", "vi_type": "char_gloss"}
+{"word": "죄인", "label": "罪人", "en": "sin · person"}
+{"word": "주관식", "label": "主觀式", "en": "self · view · form", "vi": "chủ · xem · kiểu", "vi_type": "char_gloss"}
+{"word": "주목", "label": "注目", "en": "pour · eye", "vi": "chú mục", "vi_type": "sino_vietnamese_reading"}
+{"word": "주문", "label": "呪文", "en": "spell · text", "vi": "niệm phép · lời", "vi_type": "char_gloss"}
+{"word": "주변", "label": "周邊", "en": "around · edge", "vi": "quanh · rìa", "vi_type": "char_gloss"}
+{"word": "주사", "label": "注射", "en": "pour · shoot"}
+{"word": "주식", "label": "株式", "en": "share · form"}
+{"word": "주옥", "label": "珠玉", "en": "pearl · jade", "vi": "châu ngọc", "vi_type": "sino_vietnamese_reading"}
+{"word": "주위", "label": "周圍", "en": "around · surround", "vi": "quanh · vây", "vi_type": "char_gloss"}
+{"word": "주인", "label": "主人", "en": "master · person", "vi": "chủ nhân", "vi_type": "sino_vietnamese_reading"}
+{"word": "주인공", "label": "主人公", "en": "main · person · lord", "vi": "chính · người · ông", "vi_type": "char_gloss"}
+{"word": "주저", "label": "躊躇", "en": "hesitate · hesitate"}
+{"word": "주저주저", "label": "躊躇躊躇", "en": "hesitate · hesitate · hesitate · hesitate"}
+{"word": "주제", "label": "主題", "en": "main · topic"}
+{"word": "주특기", "label": "主特技", "en": "main · special · skill", "vi": "chính · đặc biệt · ngón nghề", "vi_type": "char_gloss"}
+{"word": "주홍", "label": "朱紅", "en": "scarlet · red", "vi": "son · đỏ", "vi_type": "char_gloss"}
+{"word": "준비", "label": "準備", "en": "standard · equip", "vi": "chuẩn bị", "vi_type": "sino_vietnamese_reading"}
+{"word": "중간", "label": "中間", "en": "middle · between", "vi": "trung gian", "vi_type": "sino_vietnamese_reading"}
+{"word": "중간중간", "label": "中間中間", "en": "middle · between · middle · between", "vi": "giữa · khoảng · giữa · khoảng", "vi_type": "char_gloss"}
+{"word": "중독", "label": "中毒", "en": "hit · poison", "vi": "trung độc", "vi_type": "sino_vietnamese_reading"}
+{"word": "중독증", "label": "中毒症", "en": "hit · poison · symptom"}
+{"word": "중력", "label": "重力", "en": "heavy · force", "vi": "trọng lực", "vi_type": "sino_vietnamese_reading"}
+{"word": "중심", "label": "中心", "en": "middle · heart", "vi": "trung tâm", "vi_type": "sino_vietnamese_reading"}
+{"word": "중요", "label": "重要", "vi": "nặng · cần", "vi_type": "char_gloss"}
+{"word": "중천", "label": "中天", "en": "middle · sky", "vi": "giữa · trời", "vi_type": "char_gloss"}
+{"word": "즉시", "label": "卽時", "en": "instant · time", "vi": "tức thì", "vi_type": "sino_vietnamese_reading"}
+{"word": "즉흥", "label": "卽興", "en": "instant · inspiration", "vi": "ngay · hứng", "vi_type": "char_gloss"}
+{"word": "증거", "label": "證據", "en": "proof · basis", "vi": "chứng cứ", "vi_type": "sino_vietnamese_reading"}
+{"word": "증거물", "label": "證據物", "en": "proof · basis · thing"}
+{"word": "증명", "label": "證明", "en": "proof · clear", "vi": "chứng minh", "vi_type": "sino_vietnamese_reading"}
+{"word": "증언", "label": "證言", "en": "proof · words", "vi": "chứng · lời", "vi_type": "char_gloss"}
+{"word": "증오", "label": "憎惡", "en": "hate · hate"}
+{"word": "증표", "label": "證票", "en": "proof · ticket", "vi": "bằng chứng · vé", "vi_type": "char_gloss"}
+{"word": "지갑", "label": "紙匣", "en": "paper · case", "vi": "giấy · hộp", "vi_type": "char_gloss"}
+{"word": "지구", "label": "地球", "en": "earth · ball", "vi": "địa cầu", "vi_type": "sino_vietnamese_reading"}
+{"word": "지구본", "label": "地球本", "en": "earth · ball · model", "vi": "đất · cầu · gốc", "vi_type": "char_gloss"}
+{"word": "지구촌", "label": "地球村", "en": "earth · ball · village", "vi": "đất · quả cầu · làng", "vi_type": "char_gloss"}
+{"word": "지금", "label": "只今", "en": "only · now", "vi": "chỉ · nay", "vi_type": "char_gloss"}
+{"word": "지도", "label": "地圖", "en": "land · picture"}
+{"word": "지독", "label": "至毒", "en": "utmost · poison", "vi": "đến · độc", "vi_type": "char_gloss"}
+{"word": "지뢰", "label": "地雷", "en": "earth · thunder", "vi": "địa lôi", "vi_type": "sino_vietnamese_reading"}
+{"word": "지면", "label": "地面", "en": "ground · surface", "vi": "đất · mặt", "vi_type": "char_gloss"}
+{"word": "지문", "label": "指紋", "en": "finger · pattern", "vi": "ngón tay · vân", "vi_type": "char_gloss"}
+{"word": "지배", "label": "支配", "en": "hold · allot", "vi": "chi phối", "vi_type": "sino_vietnamese_reading"}
+{"word": "지병", "label": "持病", "en": "hold · illness"}
+{"word": "지복", "label": "至福", "en": "utmost · blessing", "vi": "tột · phúc", "vi_type": "char_gloss"}
+{"word": "지속", "label": "持續", "en": "hold · continue", "vi": "giữ · tiếp", "vi_type": "char_gloss"}
+{"word": "지옥", "label": "地獄", "en": "earth · prison", "vi": "địa ngục", "vi_type": "sino_vietnamese_reading"}
+{"word": "지점", "label": "地點", "en": "ground · point", "vi": "địa điểm", "vi_type": "sino_vietnamese_reading"}
+{"word": "지정석", "label": "指定席", "en": "point · set · seat", "vi": "trỏ · định · chỗ", "vi_type": "char_gloss"}
+{"word": "지평선", "label": "地平線", "en": "ground · level · line", "vi": "đất · phẳng · đường", "vi_type": "char_gloss"}
+{"word": "지하", "label": "地下", "en": "ground · below", "vi": "đất · dưới", "vi_type": "char_gloss"}
+{"word": "지혜", "label": "智慧", "en": "wisdom · insight", "vi": "trí tuệ", "vi_type": "sino_vietnamese_reading"}
+{"word": "지휘", "label": "指揮", "en": "point · wave", "vi": "chỉ huy", "vi_type": "sino_vietnamese_reading"}
+{"word": "직감", "label": "直感", "en": "direct · feel"}
+{"word": "직관", "label": "直觀", "en": "direct · see"}
+{"word": "직면", "label": "直面", "en": "direct · face", "vi": "trực diện", "vi_type": "sino_vietnamese_reading"}
+{"word": "직업", "label": "職業", "en": "duty · work", "vi": "việc · nghề", "vi_type": "char_gloss"}
+{"word": "직전", "label": "直前", "en": "right · before", "vi": "ngay · trước", "vi_type": "char_gloss"}
+{"word": "직접", "label": "直接", "en": "direct · connect", "vi": "trực tiếp", "vi_type": "sino_vietnamese_reading"}
+{"word": "직진", "label": "直進", "en": "straight · advance", "vi": "thẳng · tiến", "vi_type": "char_gloss"}
+{"word": "직후", "label": "直後", "en": "right · after"}
+{"word": "진동", "label": "振動", "en": "shake · move"}
+{"word": "진리", "label": "眞理", "en": "true · principle", "vi": "chân lý", "vi_type": "sino_vietnamese_reading"}
+{"word": "진부", "label": "陳腐", "en": "stale · rotten", "vi": "cũ · mục", "vi_type": "char_gloss"}
+{"word": "진실", "label": "眞實", "en": "true · real", "vi": "chân thực", "vi_type": "sino_vietnamese_reading"}
+{"word": "진심", "label": "眞心", "en": "true · heart", "vi": "thật · lòng", "vi_type": "char_gloss"}
+{"word": "진행", "label": "進行", "en": "advance · go", "vi": "tiến hành", "vi_type": "sino_vietnamese_reading"}
+{"word": "질문", "label": "質問", "en": "question · ask", "vi": "chất · hỏi", "vi_type": "char_gloss"}
+{"word": "질색", "label": "窒塞", "en": "choke · block"}
+{"word": "질서", "label": "秩序", "en": "order · sequence", "vi": "trật tự", "vi_type": "sino_vietnamese_reading"}
+{"word": "질식", "label": "窒息", "en": "block · breath", "vi": "nghẹt · thở", "vi_type": "char_gloss"}
+{"word": "질주", "label": "疾走", "en": "swift · run", "vi": "nhanh · chạy", "vi_type": "char_gloss"}
+{"word": "질투심", "label": "嫉妬心", "en": "envy · jealousy · heart"}
+{"word": "짐작", "label": "斟酌", "vi": "cân nhắc · suy xét", "vi_type": "char_gloss"}
+{"word": "집단", "label": "集團", "en": "gather · group"}
+{"word": "집요", "label": "執拗", "en": "cling · stubborn", "vi": "giữ · bướng", "vi_type": "char_gloss"}
+{"word": "집중", "label": "集中", "en": "gather · center", "vi": "tập trung", "vi_type": "sino_vietnamese_reading"}
+{"word": "집착", "label": "執着", "en": "grasp · cling", "vi": "nắm · bám", "vi_type": "char_gloss"}
+{"word": "차단", "label": "遮斷", "en": "block · cut", "vi": "che · cắt", "vi_type": "char_gloss"}
+{"word": "차례", "label": "次例", "vi": "lượt · phép", "vi_type": "char_gloss"}
+{"word": "차례차례", "label": "次例次例", "en": "turn · order · turn · order"}
+{"word": "차별", "label": "差別", "en": "differ · divide", "vi": "khác · phân biệt", "vi_type": "char_gloss"}
+{"word": "차선", "label": "車線", "en": "car · line", "vi": "xe · vạch", "vi_type": "char_gloss"}
+{"word": "차원", "label": "次元", "en": "order · unit", "vi": "bậc · đầu", "vi_type": "char_gloss"}
+{"word": "차이", "label": "差異", "en": "gap · differ", "vi": "khác · lạ", "vi_type": "char_gloss"}
+{"word": "착각", "label": "錯覺", "en": "wrong · perceive", "vi": "sai · ngỡ", "vi_type": "char_gloss"}
+{"word": "착륙", "label": "着陸", "en": "touch · land", "vi": "chạm · đất liền", "vi_type": "char_gloss"}
+{"word": "착지", "label": "着地", "en": "touch · ground", "vi": "chạm · đất", "vi_type": "char_gloss"}
+{"word": "찬란", "label": "燦爛", "vi": "xán lạn", "vi_type": "sino_vietnamese_reading"}
+{"word": "찬미", "label": "讚美", "en": "praise · beauty", "vi": "khen · đẹp", "vi_type": "char_gloss"}
+{"word": "참견", "label": "參見", "en": "join · see", "vi": "xen vào · nhìn", "vi_type": "char_gloss"}
+{"word": "창문", "label": "窓門", "en": "window · door", "vi": "cửa sổ · cửa", "vi_type": "char_gloss"}
+{"word": "창백", "label": "蒼白", "en": "bluish · white", "vi": "xanh xao · trắng", "vi_type": "char_gloss"}
+{"word": "창조", "label": "創造", "en": "begin · make", "vi": "sáng tạo", "vi_type": "sino_vietnamese_reading"}
+{"word": "채용", "label": "採用", "en": "pick · use"}
+{"word": "채취", "label": "採取", "en": "pick · take", "vi": "hái · lấy", "vi_type": "char_gloss"}
+{"word": "책상", "label": "冊床", "en": "book · table", "vi": "sách · bàn", "vi_type": "char_gloss"}
+{"word": "책임", "label": "責任", "en": "duty · entrust", "vi": "trách nhiệm", "vi_type": "sino_vietnamese_reading"}
+{"word": "책임감", "label": "責任感", "en": "duty · charge · feeling", "vi": "mắng · giao · thấy", "vi_type": "char_gloss"}
+{"word": "처지", "label": "處地", "en": "place · ground", "vi": "chỗ · đất", "vi_type": "char_gloss"}
+{"word": "천국", "label": "天國", "en": "heaven · land", "vi": "trời · nước", "vi_type": "char_gloss"}
+{"word": "천만", "label": "千萬", "en": "thousand · myriad", "vi": "nghìn · mười nghìn", "vi_type": "char_gloss"}
+{"word": "천사", "label": "天使", "en": "heaven · messenger", "vi": "thiên sứ", "vi_type": "sino_vietnamese_reading"}
+{"word": "천재", "label": "天才", "en": "heaven · talent"}
+{"word": "천체", "label": "天體", "en": "sky · body", "vi": "thiên thể", "vi_type": "sino_vietnamese_reading"}
+{"word": "철갑", "label": "鐵甲", "en": "iron · armor", "vi": "thiết giáp", "vi_type": "sino_vietnamese_reading"}
+{"word": "철학", "label": "哲學", "en": "wisdom · study", "vi": "triết học", "vi_type": "sino_vietnamese_reading"}
+{"word": "청량", "label": "淸涼", "en": "clear · cool", "vi": "trong · mát", "vi_type": "char_gloss"}
+{"word": "청산", "label": "淸算", "en": "clear · count", "vi": "thanh toán", "vi_type": "sino_vietnamese_reading"}
+{"word": "청순", "label": "淸純", "en": "clear · pure"}
+{"word": "청춘", "label": "靑春", "en": "green · spring", "vi": "thanh xuân", "vi_type": "sino_vietnamese_reading"}
+{"word": "체계", "label": "體系", "en": "body · link", "vi": "thể · hệ", "vi_type": "char_gloss"}
+{"word": "체력", "label": "體力", "en": "body · strength", "vi": "thể lực", "vi_type": "sino_vietnamese_reading"}
+{"word": "체온", "label": "體溫", "en": "body · warmth"}
+{"word": "체육관", "label": "體育館", "en": "body · nurture · hall"}
+{"word": "체취", "label": "體臭", "en": "body · smell", "vi": "thân · mùi", "vi_type": "char_gloss"}
+{"word": "체포", "label": "逮捕", "en": "catch · seize"}
+{"word": "초능력", "label": "超能力", "en": "beyond · ability · power"}
+{"word": "초록", "label": "草綠", "en": "grass · green", "vi": "cỏ · xanh", "vi_type": "char_gloss"}
+{"word": "초록색", "label": "草綠色", "en": "grass · green · color", "vi": "cỏ · xanh · màu", "vi_type": "char_gloss"}
+{"word": "초월", "label": "超越", "en": "surpass · cross", "vi": "siêu việt", "vi_type": "sino_vietnamese_reading"}
+{"word": "초입", "label": "初入", "en": "first · enter"}
+{"word": "초절정", "label": "超絕頂", "en": "beyond · utmost · peak"}
+{"word": "초점", "label": "焦點", "en": "burn · point", "vi": "tiêu điểm", "vi_type": "sino_vietnamese_reading"}
+{"word": "초조", "label": "焦燥", "en": "scorch · dry", "vi": "cháy · khô", "vi_type": "char_gloss"}
+{"word": "초침", "label": "秒針", "en": "second · needle", "vi": "giây · kim", "vi_type": "char_gloss"}
+{"word": "촉감", "label": "觸感", "en": "touch · feel", "vi": "chạm · cảm", "vi_type": "char_gloss"}
+{"word": "총성", "label": "銃聲", "en": "gun · sound", "vi": "súng · tiếng", "vi_type": "char_gloss"}
+{"word": "촬영", "label": "撮影", "en": "capture · shadow", "vi": "chụp · bóng", "vi_type": "char_gloss"}
+{"word": "최고", "label": "最高", "en": "most · high", "vi": "tối cao", "vi_type": "sino_vietnamese_reading"}
+{"word": "최고조", "label": "最高潮", "en": "most · high · tide"}
+{"word": "최고치", "label": "最高値", "en": "most · high · value", "vi": "nhất · cao · giá trị", "vi_type": "char_gloss"}
+{"word": "최대", "label": "最大", "en": "most · big", "vi": "nhất · lớn", "vi_type": "char_gloss"}
+{"word": "최대한", "label": "最大限", "en": "most · big · limit", "vi": "nhất · lớn · mức", "vi_type": "char_gloss"}
+{"word": "최선", "label": "最善", "en": "most · good"}
+{"word": "최악", "label": "最惡", "en": "most · bad", "vi": "nhất · xấu", "vi_type": "char_gloss"}
+{"word": "최애", "label": "最愛", "en": "most · love", "vi": "nhất · yêu", "vi_type": "char_gloss"}
+{"word": "최종", "label": "最終", "en": "most · end", "vi": "nhất · cuối", "vi_type": "char_gloss"}
+{"word": "최초", "label": "最初", "en": "most · first", "vi": "nhất · đầu", "vi_type": "char_gloss"}
+{"word": "최후", "label": "最後", "en": "most · after"}
+{"word": "추락", "label": "墜落", "en": "fall · drop"}
+{"word": "추악", "label": "醜惡", "en": "ugly · evil", "vi": "xú ác", "vi_type": "sino_vietnamese_reading"}
+{"word": "추억", "label": "追憶", "en": "chase · remember", "vi": "đuổi · nhớ", "vi_type": "char_gloss"}
+{"word": "추정", "label": "推定", "en": "push · settle", "vi": "suy ra · ấn định", "vi_type": "char_gloss"}
+{"word": "추진력", "label": "推進力", "en": "push · advance · power", "vi": "đẩy · tiến lên · sức", "vi_type": "char_gloss"}
+{"word": "추천", "label": "推薦", "en": "push · recommend", "vi": "đẩy · giới thiệu", "vi_type": "char_gloss"}
+{"word": "축복", "label": "祝福", "en": "pray · blessing", "vi": "chúc phúc", "vi_type": "sino_vietnamese_reading"}
+{"word": "축제", "label": "祝祭", "en": "pray · rite", "vi": "chúc · lễ", "vi_type": "char_gloss"}
+{"word": "출구", "label": "出口", "en": "out · mouth", "vi": "ra · cửa", "vi_type": "char_gloss"}
+{"word": "출근", "label": "出勤", "en": "out · work"}
+{"word": "출두", "label": "出頭", "en": "out · head", "vi": "ra · đầu", "vi_type": "char_gloss"}
+{"word": "출발", "label": "出發", "en": "out · launch", "vi": "xuất phát", "vi_type": "sino_vietnamese_reading"}
+{"word": "출발선", "label": "出發線", "en": "out · start · line", "vi": "ra · bắt đầu · vạch", "vi_type": "char_gloss"}
+{"word": "출발지", "label": "出發地", "en": "out · start · place", "vi": "ra · khởi đầu · nơi", "vi_type": "char_gloss"}
+{"word": "출신", "label": "出身", "en": "emerge · body", "vi": "xuất thân", "vi_type": "sino_vietnamese_reading"}
+{"word": "출입", "label": "出入", "en": "out · enter"}
+{"word": "출처", "label": "出處", "en": "out · place", "vi": "xuất xứ", "vi_type": "sino_vietnamese_reading"}
+{"word": "충격", "label": "衝擊", "en": "thrust · strike"}
+{"word": "충고", "label": "忠告", "en": "loyal · tell", "vi": "hết lòng · bảo", "vi_type": "char_gloss"}
+{"word": "충돌", "label": "衝突", "en": "thrust · dash", "vi": "xung đột", "vi_type": "sino_vietnamese_reading"}
+{"word": "충동", "label": "衝動", "en": "thrust · move"}
+{"word": "충분", "label": "充分", "en": "fill · portion", "vi": "đầy · phần", "vi_type": "char_gloss"}
+{"word": "충전", "label": "充電", "en": "fill · electricity", "vi": "nạp · điện", "vi_type": "char_gloss"}
+{"word": "충치", "label": "蟲齒", "en": "worm · tooth", "vi": "sâu · răng", "vi_type": "char_gloss"}
+{"word": "충혈", "label": "充血", "en": "fill · blood", "vi": "sung huyết", "vi_type": "sino_vietnamese_reading"}
+{"word": "취급", "label": "取扱", "en": "take · handle", "vi": "lấy · xử lý", "vi_type": "char_gloss"}
+{"word": "취미", "label": "趣味", "en": "interest · taste", "vi": "thú · vị", "vi_type": "char_gloss"}
+{"word": "취소", "label": "取消", "en": "take · erase", "vi": "lấy · mất", "vi_type": "char_gloss"}
+{"word": "취향", "label": "趣向", "en": "taste · toward", "vi": "thích · hướng", "vi_type": "char_gloss"}
+{"word": "측정", "label": "測定", "en": "measure · fix", "vi": "trắc định", "vi_type": "sino_vietnamese_reading"}
+{"word": "치과", "label": "齒科", "en": "tooth · branch", "vi": "răng · môn", "vi_type": "char_gloss"}
+{"word": "치기", "label": "稚氣", "en": "young · spirit"}
+{"word": "치료", "label": "治療", "en": "treat · cure", "vi": "trị liệu", "vi_type": "sino_vietnamese_reading"}
+{"word": "치명", "label": "致命", "en": "reach · life"}
+{"word": "친구", "label": "親舊", "en": "close · old", "vi": "gần gũi · cũ", "vi_type": "char_gloss"}
+{"word": "친목", "label": "親睦", "en": "close · harmony", "vi": "thân · hòa", "vi_type": "char_gloss"}
+{"word": "친절", "label": "親切", "en": "close · earnest"}
+{"word": "칠전팔기", "label": "七顚八起", "en": "seven · fall · eight · rise", "vi": "bảy · ngã · tám · dậy", "vi_type": "char_gloss"}
+{"word": "칠흑", "label": "漆黑", "en": "lacquer · black", "vi": "sơn · đen", "vi_type": "char_gloss"}
+{"word": "침대", "label": "寢臺", "en": "sleep · platform", "vi": "ngủ · bệ", "vi_type": "char_gloss"}
+{"word": "침묵", "label": "沈默", "en": "sink · silent", "vi": "trầm mặc", "vi_type": "sino_vietnamese_reading"}
+{"word": "칭찬", "label": "稱讚", "en": "call · praise", "vi": "khen · ngợi", "vi_type": "char_gloss"}
+{"word": "쾌감", "label": "快感", "en": "pleasant · feeling", "vi": "khoái cảm", "vi_type": "sino_vietnamese_reading"}
+{"word": "타락", "label": "墮落", "en": "fall · fall"}
+{"word": "타인", "label": "他人", "en": "other · person", "vi": "khác · người", "vi_type": "char_gloss"}
+{"word": "타파", "label": "打破", "en": "hit · break", "vi": "đả phá", "vi_type": "sino_vietnamese_reading"}
+{"word": "탄로", "label": "綻露", "en": "split · reveal"}
+{"word": "탄생", "label": "誕生", "en": "birth · born"}
+{"word": "탄식", "label": "歎息", "en": "sigh · breath", "vi": "thán tức", "vi_type": "sino_vietnamese_reading"}
+{"word": "탈옥", "label": "脫獄", "en": "escape · prison", "vi": "thoát ngục", "vi_type": "sino_vietnamese_reading"}
+{"word": "탈출", "label": "脫出", "en": "escape · out", "vi": "thoát · ra", "vi_type": "char_gloss"}
+{"word": "탈출구", "label": "脫出口", "en": "escape · out · opening"}
+{"word": "탐색", "label": "探索", "en": "search · seek", "vi": "dò · tìm", "vi_type": "char_gloss"}
+{"word": "탐욕", "label": "貪慾", "en": "greed · desire", "vi": "tham · ham muốn", "vi_type": "char_gloss"}
+{"word": "탐험", "label": "探險", "en": "seek · danger", "vi": "thám hiểm", "vi_type": "sino_vietnamese_reading"}
+{"word": "태도", "label": "態度", "en": "manner · degree", "vi": "thái độ", "vi_type": "sino_vietnamese_reading"}
+{"word": "태양", "label": "太陽", "en": "great · sun", "vi": "lớn · nắng", "vi_type": "char_gloss"}
+{"word": "태양계", "label": "太陽系", "en": "great · sun · system", "vi": "thái dương hệ", "vi_type": "sino_vietnamese_reading"}
+{"word": "태평양", "label": "太平洋", "en": "great · calm · ocean", "vi": "thái bình dương", "vi_type": "sino_vietnamese_reading"}
+{"word": "태풍", "label": "颱風", "en": "typhoon · wind", "vi": "bão · gió", "vi_type": "char_gloss"}
+{"word": "택배", "label": "宅配", "en": "house · deliver", "vi": "nhà · giao", "vi_type": "char_gloss"}
+{"word": "통제", "label": "統制", "en": "command · restrain", "vi": "thống · chế", "vi_type": "char_gloss"}
+{"word": "통증", "label": "痛症", "en": "pain · symptom", "vi": "đau · chứng", "vi_type": "char_gloss"}
+{"word": "퇴근", "label": "退勤", "en": "leave · work"}
+{"word": "퇴장", "label": "退場", "en": "withdraw · place", "vi": "lui · sân", "vi_type": "char_gloss"}
+{"word": "투명", "label": "透明", "en": "through · clear", "vi": "suốt · sáng", "vi_type": "char_gloss"}
+{"word": "특기", "label": "特技", "en": "special · skill", "vi": "riêng · tài", "vi_type": "char_gloss"}
+{"word": "특별", "label": "特別", "en": "special · separate", "vi": "đặc biệt", "vi_type": "sino_vietnamese_reading"}
+{"word": "특별시", "label": "特別市", "en": "special · separate · city", "vi": "riêng · khác · thành phố", "vi_type": "char_gloss"}
+{"word": "특수부대", "label": "特殊部隊", "vi": "đặc · khác · bộ · đội", "vi_type": "char_gloss"}
+{"word": "특실", "label": "特室", "en": "special · room", "vi": "đặc · phòng", "vi_type": "char_gloss"}
+{"word": "특이", "label": "特異", "en": "special · different", "vi": "riêng · lạ", "vi_type": "char_gloss"}
+{"word": "특이점", "label": "特異點", "en": "special · different · point", "vi": "đặc biệt · khác · điểm", "vi_type": "char_gloss"}
+{"word": "특징", "label": "特徵", "en": "special · sign", "vi": "đặc trưng", "vi_type": "sino_vietnamese_reading"}
+{"word": "특출", "label": "特出", "en": "special · out", "vi": "đặc · nổi", "vi_type": "char_gloss"}
+{"word": "파괴", "label": "破壞", "en": "break · collapse", "vi": "phá hoại", "vi_type": "sino_vietnamese_reading"}
+{"word": "파도", "label": "波濤", "en": "wave · billow", "vi": "sóng · sóng lớn", "vi_type": "char_gloss"}
+{"word": "파동", "label": "波動", "en": "wave · motion"}
+{"word": "파란", "label": "波瀾", "en": "wave · wave", "vi": "sóng · sóng lớn", "vi_type": "char_gloss"}
+{"word": "파장", "label": "波長", "en": "wave · length"}
+{"word": "파편", "label": "破片", "en": "broken · piece", "vi": "vỡ · mảnh", "vi_type": "char_gloss"}
+{"word": "판단", "label": "判斷", "en": "judge · cut", "vi": "phán đoán", "vi_type": "sino_vietnamese_reading"}
+{"word": "판단력", "label": "判斷力", "en": "judge · cut · power", "vi": "xét · quyết · sức", "vi_type": "char_gloss"}
+{"word": "판도", "label": "版圖", "en": "board · map"}
+{"word": "팔자", "label": "八字", "en": "eight · letter", "vi": "tám · chữ", "vi_type": "char_gloss"}
+{"word": "팔촌", "label": "八寸", "en": "eight · degree", "vi": "tám · bậc", "vi_type": "char_gloss"}
+{"word": "패기", "label": "霸氣", "en": "dominance · spirit", "vi": "chúa · hơi", "vi_type": "char_gloss"}
+{"word": "패배", "label": "敗北", "en": "lose · flee"}
+{"word": "패왕", "label": "霸王", "vi": "bá vương", "vi_type": "sino_vietnamese_reading"}
+{"word": "편견", "label": "偏見", "en": "biased · view", "vi": "thiên kiến", "vi_type": "sino_vietnamese_reading"}
+{"word": "편안", "label": "便安", "en": "easy · calm", "vi": "thoải mái · yên", "vi_type": "char_gloss"}
+{"word": "편집", "label": "編輯", "en": "weave · gather", "vi": "biên tập", "vi_type": "sino_vietnamese_reading"}
+{"word": "평가", "label": "評價", "en": "judge · value", "vi": "nhận xét · giá", "vi_type": "char_gloss"}
+{"word": "평면", "label": "平面", "en": "flat · surface", "vi": "bình diện", "vi_type": "sino_vietnamese_reading"}
+{"word": "평범", "label": "平凡", "vi": "bằng · thường", "vi_type": "char_gloss"}
+{"word": "평생", "label": "平生", "en": "constant · life", "vi": "thường · đời", "vi_type": "char_gloss"}
+{"word": "평소", "label": "平素", "en": "ordinary · plain", "vi": "thường · vốn", "vi_type": "char_gloss"}
+{"word": "평온", "label": "平穩", "en": "even · calm", "vi": "bình ổn", "vi_type": "sino_vietnamese_reading"}
+{"word": "평일", "label": "平日", "en": "ordinary · day", "vi": "thường · ngày", "vi_type": "char_gloss"}
+{"word": "평탄", "label": "平坦", "en": "flat · level", "vi": "bằng · phẳng", "vi_type": "char_gloss"}
+{"word": "평행", "label": "平行", "en": "level · run", "vi": "phẳng · đi", "vi_type": "char_gloss"}
+{"word": "평행선", "label": "平行線", "en": "level · run · line", "vi": "phẳng · đi · đường", "vi_type": "char_gloss"}
+{"word": "평형", "label": "平衡", "en": "level · balance"}
+{"word": "평화", "label": "平和", "en": "level · harmony", "vi": "bình hoà", "vi_type": "sino_vietnamese_reading"}
+{"word": "폐품", "label": "廢品", "en": "discard · item", "vi": "phế phẩm", "vi_type": "sino_vietnamese_reading"}
+{"word": "폐허", "label": "廢墟", "en": "abandoned · site", "vi": "bỏ hoang · nền cũ", "vi_type": "char_gloss"}
+{"word": "포기", "label": "抛棄", "en": "throw · discard", "vi": "ném · bỏ", "vi_type": "char_gloss"}
+{"word": "포로", "label": "捕虜", "en": "catch · captive"}
+{"word": "포물선", "label": "抛物線", "en": "throw · thing · line", "vi": "ném · đồ · đường", "vi_type": "char_gloss"}
+{"word": "포부", "label": "抱負", "en": "embrace · carry", "vi": "ôm · gánh", "vi_type": "char_gloss"}
+{"word": "포옹", "label": "抱擁", "en": "hug · embrace", "vi": "ôm · ôm", "vi_type": "char_gloss"}
+{"word": "포용", "label": "包容", "en": "wrap · contain", "vi": "bao dung", "vi_type": "sino_vietnamese_reading"}
+{"word": "포위", "label": "包圍", "en": "wrap · surround", "vi": "bọc · vây", "vi_type": "char_gloss"}
+{"word": "포착", "label": "捕捉", "en": "catch · grab"}
+{"word": "폭발", "label": "爆發", "en": "burst · release", "vi": "nổ · bùng", "vi_type": "char_gloss"}
+{"word": "폭설", "label": "暴雪", "en": "fierce · snow"}
+{"word": "폭우", "label": "暴雨", "vi": "dữ · mưa", "vi_type": "char_gloss"}
+{"word": "폭포", "label": "瀑布", "en": "waterfall · cloth", "vi": "thác · vải", "vi_type": "char_gloss"}
+{"word": "폭풍", "label": "暴風", "en": "violent · wind"}
+{"word": "표류", "label": "漂流", "vi": "trôi · chảy", "vi_type": "char_gloss"}
+{"word": "표식", "label": "標識", "en": "mark · sign"}
+{"word": "표적", "label": "標的", "en": "mark · target", "vi": "dấu · bia", "vi_type": "char_gloss"}
+{"word": "표정", "label": "表情", "en": "surface · feeling", "vi": "ngoài · lòng", "vi_type": "char_gloss"}
+{"word": "표현", "label": "表現", "en": "surface · appear", "vi": "biểu hiện", "vi_type": "sino_vietnamese_reading"}
+{"word": "품격", "label": "品格", "en": "quality · class", "vi": "phẩm cách", "vi_type": "sino_vietnamese_reading"}
+{"word": "품행", "label": "品行", "en": "character · conduct", "vi": "phẩm hạnh", "vi_type": "sino_vietnamese_reading"}
+{"word": "풍경", "label": "風景", "en": "wind · scene", "vi": "phong cảnh", "vi_type": "sino_vietnamese_reading"}
+{"word": "풍선", "label": "風船", "en": "wind · ship", "vi": "gió · thuyền", "vi_type": "char_gloss"}
+{"word": "풍수", "label": "風水", "en": "wind · water", "vi": "phong thủy", "vi_type": "sino_vietnamese_reading"}
+{"word": "풍수지리", "label": "風水地理", "en": "wind · water · earth · principle", "vi": "gió · nước · đất · lẽ", "vi_type": "char_gloss"}
+{"word": "풍파", "label": "風波", "en": "wind · wave", "vi": "phong ba", "vi_type": "sino_vietnamese_reading"}
+{"word": "피곤", "label": "疲困", "en": "weary · tired", "vi": "mệt · mỏi", "vi_type": "char_gloss"}
+{"word": "피차", "label": "彼此", "en": "that · this", "vi": "kia · này", "vi_type": "char_gloss"}
+{"word": "피해", "label": "被害", "en": "suffer · harm"}
+{"word": "필살기", "label": "必殺技", "en": "sure · kill · skill", "vi": "ắt · giết · ngón nghề", "vi_type": "char_gloss"}
+{"word": "필연", "label": "必然", "en": "must · so"}
+{"word": "필요", "label": "必要", "en": "must · need", "vi": "ắt · cần", "vi_type": "char_gloss"}
+{"word": "하강", "label": "下降", "en": "down · descend", "vi": "dưới · xuống", "vi_type": "char_gloss"}
+{"word": "하필", "label": "何必", "en": "why · must", "vi": "sao · ắt", "vi_type": "char_gloss"}
+{"word": "학교", "label": "學校", "en": "learn · school"}
+{"word": "학생", "label": "學生", "en": "learn · person", "vi": "học sinh", "vi_type": "sino_vietnamese_reading"}
+{"word": "한계", "label": "限界", "en": "limit · boundary", "vi": "mức · ranh", "vi_type": "char_gloss"}
+{"word": "한계선", "label": "限界線", "en": "limit · boundary · line", "vi": "mức · ranh · đường", "vi_type": "char_gloss"}
+{"word": "한계점", "label": "限界點", "en": "limit · boundary · point"}
+{"word": "한계치", "label": "限界値", "en": "limit · boundary · value"}
+{"word": "한도", "label": "限度", "en": "limit · degree"}
+{"word": "한심", "label": "寒心", "en": "cold · heart"}
+{"word": "한정", "label": "限定", "en": "limit · set", "vi": "hạn định", "vi_type": "sino_vietnamese_reading"}
+{"word": "한정판", "label": "限定版", "en": "limit · set · edition", "vi": "hạn · định · bản", "vi_type": "char_gloss"}
+{"word": "한정품", "label": "限定品", "en": "limit · set · item"}
+{"word": "함성", "label": "喊聲", "en": "shout · sound", "vi": "hét · tiếng", "vi_type": "char_gloss"}
+{"word": "함정", "label": "陷穽", "en": "fall · pit", "vi": "sa · bẫy", "vi_type": "char_gloss"}
+{"word": "합기도", "label": "合氣道", "en": "join · energy · way", "vi": "hợp khí đạo", "vi_type": "sino_vietnamese_reading"}
+{"word": "합창", "label": "合唱", "en": "join · sing", "vi": "hợp xướng", "vi_type": "sino_vietnamese_reading"}
+{"word": "항복", "label": "降伏", "en": "surrender · bow", "vi": "hàng phục", "vi_type": "sino_vietnamese_reading"}
+{"word": "항상", "label": "恒常", "en": "constant · always", "vi": "luôn · thường", "vi_type": "char_gloss"}
+{"word": "항해", "label": "航海", "en": "sail · sea", "vi": "hàng hải", "vi_type": "sino_vietnamese_reading"}
+{"word": "해결", "label": "解決", "en": "untie · decide", "vi": "giải quyết", "vi_type": "sino_vietnamese_reading"}
+{"word": "해골", "label": "骸骨", "en": "remains · bone", "vi": "xương · xương", "vi_type": "char_gloss"}
+{"word": "해답", "label": "解答", "en": "solve · answer", "vi": "giải đáp", "vi_type": "sino_vietnamese_reading"}
+{"word": "해독제", "label": "解毒劑", "en": "undo · poison · medicine"}
+{"word": "해방", "label": "解放", "en": "untie · release", "vi": "giải phóng", "vi_type": "sino_vietnamese_reading"}
+{"word": "해변", "label": "海邊", "en": "sea · edge", "vi": "biển · bờ", "vi_type": "char_gloss"}
+{"word": "해석", "label": "解釋", "en": "untie · explain", "vi": "giải thích", "vi_type": "sino_vietnamese_reading"}
+{"word": "해소", "label": "解消", "en": "untie · vanish"}
+{"word": "해안도로", "label": "海岸道路", "en": "sea · shore · road · path"}
+{"word": "해적", "label": "海賊", "en": "sea · thief", "vi": "hải tặc", "vi_type": "sino_vietnamese_reading"}
+{"word": "행동", "label": "行動", "en": "do · move", "vi": "hành động", "vi_type": "sino_vietnamese_reading"}
+{"word": "행방", "label": "行方", "en": "go · direction", "vi": "đi · hướng", "vi_type": "char_gloss"}
+{"word": "행방불명", "label": "行方不明", "en": "go · direction · not · clear", "vi": "đi · hướng · chẳng · rõ", "vi_type": "char_gloss"}
+{"word": "행보", "label": "行步", "en": "go · step"}
+{"word": "행복", "label": "幸福", "en": "luck · blessing", "vi": "hạnh phúc", "vi_type": "sino_vietnamese_reading"}
+{"word": "행운", "label": "幸運", "en": "lucky · fortune", "vi": "may · vận", "vi_type": "char_gloss"}
+{"word": "행운아", "label": "幸運兒", "en": "luck · fortune · child", "vi": "may · số · trẻ", "vi_type": "char_gloss"}
+{"word": "행인", "label": "行人", "en": "walk · person", "vi": "đi · người", "vi_type": "char_gloss"}
+{"word": "행진", "label": "行進", "en": "walk · advance"}
+{"word": "행진곡", "label": "行進曲", "en": "walk · advance · tune", "vi": "đi · tiến · bài", "vi_type": "char_gloss"}
+{"word": "향기", "label": "香氣", "en": "scent · air", "vi": "thơm · hơi", "vi_type": "char_gloss"}
+{"word": "향연", "label": "饗宴", "en": "feast · banquet", "vi": "đãi · tiệc", "vi_type": "char_gloss"}
+{"word": "허공", "label": "虛空", "en": "empty · sky", "vi": "hư không", "vi_type": "sino_vietnamese_reading"}
+{"word": "허무", "label": "虛無", "en": "empty · nothing", "vi": "hư vô", "vi_type": "sino_vietnamese_reading"}
+{"word": "허상", "label": "虛像", "en": "empty · image"}
+{"word": "허용", "label": "許容", "en": "allow · accept"}
+{"word": "허점", "label": "虛點", "en": "empty · point"}
+{"word": "허탈", "label": "虛脫", "en": "empty · shed", "vi": "trống · mất", "vi_type": "char_gloss"}
+{"word": "허풍", "label": "虛風", "en": "empty · wind", "vi": "rỗng · gió", "vi_type": "char_gloss"}
+{"word": "험난", "label": "險難", "en": "rough · difficult"}
+{"word": "혁명", "label": "革命", "en": "change · mandate"}
+{"word": "현대", "label": "現代", "en": "present · era", "vi": "hiện đại", "vi_type": "sino_vietnamese_reading"}
+{"word": "현대사회", "label": "現代社會", "en": "present · era · community · gather"}
+{"word": "현생", "label": "現生", "en": "present · life", "vi": "hiện tại · sống", "vi_type": "char_gloss"}
+{"word": "현실", "label": "現實", "en": "appear · real", "vi": "hiện thực", "vi_type": "sino_vietnamese_reading"}
+{"word": "현실화", "label": "現實化", "en": "appear · real · become", "vi": "hiện thực hóa", "vi_type": "sino_vietnamese_reading"}
+{"word": "현장", "label": "現場", "en": "present · site", "vi": "hiện trường", "vi_type": "sino_vietnamese_reading"}
+{"word": "현재", "label": "現在", "en": "present · exist", "vi": "hiện tại", "vi_type": "sino_vietnamese_reading"}
+{"word": "현혹", "label": "眩惑", "en": "dazzle · confuse", "vi": "hoa mắt · mê lầm", "vi_type": "char_gloss"}
+{"word": "혈관", "label": "血管", "en": "blood · tube", "vi": "huyết quản", "vi_type": "sino_vietnamese_reading"}
+{"word": "혈투", "label": "血鬪", "en": "blood · fight", "vi": "máu · đánh nhau", "vi_type": "char_gloss"}
+{"word": "협상", "label": "協商", "en": "cooperate · discuss", "vi": "hiệp thương", "vi_type": "sino_vietnamese_reading"}
+{"word": "형기", "label": "刑期", "en": "punishment · period", "vi": "hình phạt · thời hạn", "vi_type": "char_gloss"}
+{"word": "형벌", "label": "刑罰", "en": "penalty · punish", "vi": "hình phạt", "vi_type": "sino_vietnamese_reading"}
+{"word": "형태", "label": "形態", "en": "shape · form", "vi": "hình thái", "vi_type": "sino_vietnamese_reading"}
+{"word": "혜성", "label": "彗星", "en": "broom · star"}
+{"word": "호기심", "label": "好奇心", "en": "like · strange · heart", "vi": "thích · lạ · lòng", "vi_type": "char_gloss"}
+{"word": "호흡", "label": "呼吸", "en": "exhale · inhale", "vi": "hô hấp", "vi_type": "sino_vietnamese_reading"}
+{"word": "혹시", "label": "或是", "vi": "có thể · là", "vi_type": "char_gloss"}
+{"word": "혼돈", "label": "混沌", "en": "mixed · murky"}
+{"word": "혼란", "label": "混亂", "en": "mix · disorder", "vi": "hỗn loạn", "vi_type": "sino_vietnamese_reading"}
+{"word": "화려", "label": "華麗", "en": "splendid · lovely", "vi": "hoa lệ", "vi_type": "sino_vietnamese_reading"}
+{"word": "화면", "label": "畫面", "en": "picture · surface"}
+{"word": "화장", "label": "化粧", "en": "change · adorn", "vi": "biến · tô", "vi_type": "char_gloss"}
+{"word": "화장실", "label": "化粧室", "en": "change · adorn · room", "vi": "biến đổi · trang điểm · phòng", "vi_type": "char_gloss"}
+{"word": "화풍", "label": "畫風", "en": "painting · style"}
+{"word": "화해", "label": "和解", "en": "harmony · untie", "vi": "hoà giải", "vi_type": "sino_vietnamese_reading"}
+{"word": "확률", "label": "確率", "en": "certain · rate"}
+{"word": "확신", "label": "確信", "en": "firm · believe", "vi": "chắc · tin", "vi_type": "char_gloss"}
+{"word": "확실", "label": "確實", "en": "firm · real", "vi": "xác thực", "vi_type": "sino_vietnamese_reading"}
+{"word": "확인", "label": "確認", "en": "firm · recognize", "vi": "xác nhận", "vi_type": "sino_vietnamese_reading"}
+{"word": "환불", "label": "還拂", "en": "return · pay", "vi": "trả lại · trả", "vi_type": "char_gloss"}
+{"word": "환상", "label": "幻想", "en": "illusion · think"}
+{"word": "환생", "label": "還生", "en": "return · life", "vi": "trở lại · sinh ra", "vi_type": "char_gloss"}
+{"word": "환영", "label": "歡迎", "en": "joy · greet", "vi": "hoan nghênh", "vi_type": "sino_vietnamese_reading"}
+{"word": "환율", "label": "換率", "en": "exchange · rate", "vi": "đổi · tỷ lệ", "vi_type": "char_gloss"}
+{"word": "환장", "label": "換腸", "en": "change · gut", "vi": "đổi · ruột", "vi_type": "char_gloss"}
+{"word": "환호", "label": "歡呼", "en": "joy · shout", "vi": "hoan hô", "vi_type": "sino_vietnamese_reading"}
+{"word": "환희", "label": "歡喜", "en": "joy · delight"}
+{"word": "활약", "label": "活躍", "en": "alive · leap", "vi": "sống · nhảy", "vi_type": "char_gloss"}
+{"word": "황금", "label": "黃金", "en": "yellow · gold", "vi": "hoàng kim", "vi_type": "sino_vietnamese_reading"}
+{"word": "황혼", "label": "黃昏", "en": "yellow · dusk", "vi": "hoàng hôn", "vi_type": "sino_vietnamese_reading"}
+{"word": "회귀", "label": "回歸", "en": "turn · return", "vi": "quay · về", "vi_type": "char_gloss"}
+{"word": "회복", "label": "回復", "en": "turn · return"}
+{"word": "회색", "label": "灰色", "en": "ash · color", "vi": "tro · màu", "vi_type": "char_gloss"}
+{"word": "회전목마", "label": "回轉木馬", "en": "turn · spin · wood · horse"}
+{"word": "회피", "label": "回避", "en": "turn · avoid"}
+{"word": "효과", "label": "效果", "en": "effect · fruit", "vi": "hiệu quả", "vi_type": "sino_vietnamese_reading"}
+{"word": "후광", "label": "後光", "en": "behind · light"}
+{"word": "후렴", "label": "後斂", "en": "after · gather"}
+{"word": "후반부", "label": "後半部", "en": "back · half · part"}
+{"word": "후속작", "label": "後續作", "en": "after · continue · work", "vi": "sau · nối · làm", "vi_type": "char_gloss"}
+{"word": "후퇴", "label": "後退", "en": "back · retreat", "vi": "sau · lùi", "vi_type": "char_gloss"}
+{"word": "후회", "label": "後悔", "en": "after · regret", "vi": "sau · hối tiếc", "vi_type": "char_gloss"}
+{"word": "휴양지", "label": "休養地", "en": "rest · nurture · land"}
+{"word": "휴지", "label": "休紙", "en": "rest · paper"}
+{"word": "흑백", "label": "黑白", "en": "black · white", "vi": "đen · trắng", "vi_type": "char_gloss"}
+{"word": "흑색", "label": "黑色", "en": "black · color", "vi": "đen · màu", "vi_type": "char_gloss"}
+{"word": "흑심", "label": "黑心", "en": "black · heart"}
+{"word": "흔적", "label": "痕跡", "en": "scar · trace", "vi": "vết · dấu", "vi_type": "char_gloss"}
+{"word": "흡사", "label": "恰似", "en": "exactly · alike"}
+{"word": "흥미", "label": "興味", "en": "excite · taste", "vi": "hứng · thú", "vi_type": "char_gloss"}
+{"word": "흥분", "label": "興奮", "en": "rise · stir", "vi": "hưng phấn", "vi_type": "sino_vietnamese_reading"}
+{"word": "희망", "label": "希望", "en": "hope · wish", "vi": "hy vọng", "vi_type": "sino_vietnamese_reading"}
+{"word": "희미", "label": "稀微", "en": "sparse · faint", "vi": "thưa · nhỏ", "vi_type": "char_gloss"}
+{"word": "희비", "label": "喜悲", "en": "joy · sorrow"}
+{"word": "희열", "label": "喜悅", "en": "joy · delight", "vi": "mừng · vui", "vi_type": "char_gloss"}
+{"word": "희한", "label": "稀罕", "en": "rare · rare", "vi": "hiếm · hiếm", "vi_type": "char_gloss"}

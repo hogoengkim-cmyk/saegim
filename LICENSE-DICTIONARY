@@ -1,0 +1,64 @@
+새김자막 일반 사전(dictionary/) 라이선스
+
+이 저장소의 dictionary/ 폴더 데이터는 파일마다 아래 라이선스를 따른다(dictionary/README.md 표 참고).
+웹 페이지(index.html, privacy-policy.html)에는 적용되지 않는다.
+
+1. 새김자막이 만든 층 — CC BY-SA 4.0
+   전문: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+   표기 예: "새김자막(Saegim) 일반 사전, CC BY-SA 4.0"
+
+2. 국립국어원 우리말샘·한국어기초사전 파생 파일(words-urimalsaem.jsonl, word-gloss.jsonl) — CC BY-SA 2.0 KR
+   전문: https://creativecommons.org/licenses/by-sa/2.0/kr/legalcode
+   표기 예: "국립국어원 우리말샘·한국어기초사전, CC BY-SA 2.0 KR / 가공: 새김자막(Saegim)"
+
+3. 한국어·영어 위키낱말사전 파생 훈음 — CC BY-SA 4.0
+   표기 예: "위키낱말사전 기여자, CC BY-SA 4.0 / 가공: 새김자막(Saegim)"
+
+4. 국립국어원 「한국어 학습용 어휘 목록」 파생 표제어·등급 — 공공누리 제1유형(출처 표시)
+   표기 예: "출처: 국립국어원 「한국어 학습용 어휘 목록」"
+
+5. hanja-zht.jsonl — Unicode License V3 (Unicode, Inc. Unihan Database)
+   전문: https://www.unicode.org/license.txt
+   재배포할 때 아래 고지 전문을 함께 실어야 한다.
+
+동일조건변경허락(SA) 조건에 따라, 이 데이터를 고쳐 배포하는 경우 고친 데이터도 같은 라이선스로 공개해야 한다.
+
+UNICODE LICENSE V3
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright © 1991-2026 Unicode, Inc.
+
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the "Data Files") or
+software and any associated documentation (the "Software") to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.

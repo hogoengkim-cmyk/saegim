@@ -1,0 +1,2076 @@
+{"_meta": {"layer": "기본 사전(확장 내장)", "version": "v2026.12.09", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["국립국어원 「한국어 학습용 어휘 목록」(https://www.korean.go.kr), 공공누리 제1유형 — 표제어·원어·등급(level)", "새김자막(Saegim) — 뜻(gloss)·문맥 낱말(keywords)·고유명사 항목"], "description": "확장 content.js 의 DICTIONARY. label=원어(한자 또는 로마자), level=학습용 어휘 목록 등급(A/B/C, 목록 밖이면 없음).", "rows": 2075, "generated_from_commit": "ea10d158c7d93d7607429f52c89557ed8bb04921"}}
+{"word": "마케팅", "label": "MARKETING"}
+{"word": "얼리 어답터", "label": "EARLY ADOPTER"}
+{"word": "정원", "label": "庭園", "gloss": "뜰", "keywords": ["저택", "꽃", "나무", "뜰"], "level": "B"}
+{"word": "정원", "label": "定員", "gloss": "정해진 인원", "keywords": ["인원", "신청", "강좌", "초과"]}
+{"word": "방화", "label": "放火", "gloss": "불을 지름", "keywords": ["화재", "불", "수사", "인화"]}
+{"word": "방화", "label": "邦畵", "gloss": "국산 영화", "keywords": ["영화", "전성기", "스크린"]}
+{"word": "사기", "label": "士氣", "gloss": "기세", "keywords": ["떨어", "치솟", "팀", "선수"], "level": "C"}
+{"word": "사기", "label": "詐欺", "gloss": "속임수", "keywords": ["속", "투자", "혐의", "피해"]}
+{"word": "산포도", "label": "散布度", "gloss": "흩어진 정도(분산·표준편차)", "keywords": ["분산", "표준편차", "평균", "변동", "통계"]}
+{"word": "산포도", "label": "散布圖", "gloss": "산점도(그래프)", "keywords": ["그래프", "좌표", "점", "그림"]}
+{"word": "시장", "label": "市場", "gloss": "수요와 공급이 이루어지는 곳", "keywords": ["진입", "판매", "여건", "고객", "대중", "점유"], "level": "A"}
+{"word": "시장", "label": "市長", "gloss": "도시의 행정 책임자", "keywords": ["당선", "시청", "선거", "시의회"], "level": "C"}
+{"word": "주류", "label": "主流", "gloss": "사회의 다수 흐름", "keywords": ["혁신가", "수용자", "뒤처진", "확산", "대중"]}
+{"word": "주류", "label": "酒類", "gloss": "술의 종류", "keywords": ["음주", "알코올", "맥주", "소주", "수입"]}
+{"word": "결정", "label": "決定", "gloss": "무엇을 하기로 정함", "keywords": ["관장", "뇌", "판단", "선택", "내리"], "level": "B"}
+{"word": "결정", "label": "結晶", "gloss": "일정한 형태로 굳어진 알갱이", "keywords": ["소금", "설탕", "눈", "광물", "얼음"]}
+{"word": "가정", "label": "假定", "gloss": "임시로 그렇다고 정함", "keywords": ["거스르", "만약", "전제", "한다면"], "level": "C"}
+{"word": "가정", "label": "家庭", "gloss": "한 가족이 살림하는 집안", "keywords": ["가족", "부모", "자녀", "집안"], "level": "B"}
+{"word": "정의", "label": "定義", "gloss": "뜻을 명확히 정함", "keywords": ["용어", "뜻", "개념", "설명"]}
+{"word": "정의", "label": "正義", "gloss": "올바르고 공정한 도리", "keywords": ["공정", "불의", "도덕", "법"]}
+{"word": "혁신", "label": "革新", "gloss": "낡은 것을 바꾸어 새롭게 함"}
+{"word": "프로그램", "label": "PROGRAM", "level": "B"}
+{"word": "연사", "label": "演士", "gloss": "강연하는 사람"}
+{"word": "경쟁", "label": "競爭", "gloss": "서로 겨루어 다툼", "level": "C"}
+{"word": "대행사", "label": "代行社", "gloss": "남을 대신해 업무를 처리하는 회사"}
+{"word": "자문", "label": "諮問", "gloss": "전문가에게 의견을 물음"}
+{"word": "언론", "label": "言論", "gloss": "매체를 통한 의견 발표", "level": "C"}
+{"word": "동력", "label": "動力", "gloss": "움직이는 힘"}
+{"word": "발견", "label": "發見", "gloss": "미처 몰랐던 것을 찾아냄", "level": "B"}
+{"word": "관점", "label": "觀點", "gloss": "사물을 보는 태도", "level": "C"}
+{"word": "방식", "label": "方式", "gloss": "일정한 방법이나 형식", "level": "C"}
+{"word": "단체", "label": "團體", "gloss": "같은 목적의 모임", "level": "B"}
+{"word": "특허", "label": "特許", "gloss": "독점적으로 허가된 권리"}
+{"word": "목적", "label": "目的", "gloss": "이루려는 목표", "level": "B"}
+{"word": "명분", "label": "名分", "gloss": "행동의 정당한 이유"}
+{"word": "지도자", "label": "指導者", "gloss": "이끄는 사람", "level": "C"}
+{"word": "분야", "label": "分野", "gloss": "나누어진 전문 영역", "level": "C"}
+{"word": "구호", "label": "口號", "gloss": "주장을 나타내는 짧은 말"}
+{"word": "판매", "label": "販賣", "gloss": "물건을 팖", "level": "B"}
+{"word": "행동", "label": "行動", "gloss": "몸을 움직여 행하는 짓", "level": "B"}
+{"word": "변호사", "label": "辯護士", "gloss": "법률 대리인", "level": "B"}
+{"word": "의뢰인", "label": "依賴人", "gloss": "일을 맡긴 사람"}
+{"word": "서비스", "label": "SERVICE", "level": "B"}
+{"word": "소통", "label": "疏通", "gloss": "막힘없이 통함"}
+{"word": "디자인", "label": "DESIGN", "level": "B"}
+{"word": "컴퓨터", "label": "COMPUTER", "level": "A"}
+{"word": "구조", "label": "構造", "gloss": "짜임새", "level": "C"}
+{"word": "자질", "label": "資質", "gloss": "타고난 성품과 바탕"}
+{"word": "생물학", "label": "生物學", "gloss": "생명체를 연구하는 학문"}
+{"word": "심리학", "label": "心理學", "gloss": "마음의 작용을 연구하는 학문"}
+{"word": "신피질", "label": "新皮質", "gloss": "대뇌의 겉부분(이성적 사고 담당)"}
+{"word": "분석", "label": "分析", "gloss": "요소로 나누어 밝힘", "level": "C"}
+{"word": "변연", "label": "邊緣", "gloss": "가장자리(대뇌 변연계·변연 피질)"}
+{"word": "감정", "label": "感情", "gloss": "느끼어 일어나는 마음", "level": "B"}
+{"word": "충성심", "label": "忠誠心", "gloss": "진심으로 대하는 마음"}
+{"word": "복잡", "label": "複雜", "gloss": "여러 가지가 얽혀 있음"}
+{"word": "특색", "label": "特色", "gloss": "다른 것과 구별되는 특징"}
+{"word": "고용", "label": "雇傭", "gloss": "삯을 주고 일을 시킴"}
+{"word": "자본", "label": "資本", "gloss": "사업의 밑천이 되는 돈"}
+{"word": "국방성", "label": "國防省", "gloss": "국방을 담당하는 정부 부처"}
+{"word": "결과", "label": "結果", "gloss": "어떤 일로 인해 생긴 것", "level": "B"}
+{"word": "혼신", "label": "渾身", "gloss": "온몸(모든 힘)"}
+{"word": "월급", "label": "月給", "gloss": "다달이 받는 급여", "level": "B"}
+{"word": "수용자", "label": "受容者", "gloss": "받아들이는 사람"}
+{"word": "임계점", "label": "臨界點", "gloss": "상태가 바뀌는 경계점"}
+{"word": "확산", "label": "擴散", "gloss": "널리 퍼짐"}
+{"word": "직관", "label": "直觀", "gloss": "추리 없이 곧바로 느껴 앎"}
+{"word": "구매", "label": "購買", "gloss": "물건을 사들임"}
+{"word": "일화", "label": "逸話", "gloss": "알려지지 않은 흥미로운 이야기"}
+{"word": "상업", "label": "商業", "gloss": "물건을 사고파는 일", "level": "C"}
+{"word": "방정식", "label": "方程式", "gloss": "미지수를 포함한 등식"}
+{"word": "여건", "label": "與件", "gloss": "주어진 조건", "level": "C"}
+{"word": "상장", "label": "上場", "gloss": "주식이 시장에서 거래되도록 등록됨"}
+{"word": "주가", "label": "株價", "gloss": "주식의 가격"}
+{"word": "광고", "label": "廣告", "gloss": "널리 알림", "level": "B"}
+{"word": "냉소", "label": "冷笑", "gloss": "차갑게 비웃음"}
+{"word": "대중", "label": "大衆", "gloss": "많은 사람들", "level": "B"}
+{"word": "연설", "label": "演說", "gloss": "여러 사람 앞에서 하는 말", "level": "C"}
+{"word": "청중", "label": "聽衆", "gloss": "강연을 듣는 사람들"}
+{"word": "권위", "label": "權威", "gloss": "남을 따르게 하는 힘", "level": "C"}
+{"word": "정치", "label": "政治", "gloss": "나라를 다스리는 일", "level": "B"}
+{"word": "사회", "label": "社會", "level": "B"}
+{"word": "문제", "label": "問題", "level": "A"}
+{"word": "경우", "label": "境遇", "level": "B"}
+{"word": "자신", "label": "自身", "keywords": ["자신의", "자신을", "자신에", "자신도", "자신만", "자기 자신", "스스로", "그 자신", "우리 자신", "나 자신"], "level": "B"}
+{"word": "자신", "label": "自信", "keywords": ["자신감", "자신 있", "자신있", "자신이 있", "자신만만", "자신 없", "자신없", "자신이 없", "자신했", "자신하", "자신 넘"], "level": "B"}
+{"word": "문화", "label": "文化", "level": "B"}
+{"word": "정도", "label": "程度", "level": "B"}
+{"word": "시간", "label": "時間", "level": "A"}
+{"word": "인간", "label": "人間", "level": "B"}
+{"word": "시대", "label": "時代", "level": "B"}
+{"word": "세계", "label": "世界", "level": "B"}
+{"word": "운동", "label": "運動", "level": "A"}
+{"word": "학교", "label": "學校", "level": "A"}
+{"word": "자기", "label": "自己", "level": "B"}
+{"word": "대통령", "label": "大統領", "level": "B"}
+{"word": "국가", "label": "國家", "level": "B"}
+{"word": "친구", "label": "親舊", "level": "A"}
+{"word": "관계", "label": "關係", "level": "B"}
+{"word": "남자", "label": "男子", "level": "A"}
+{"word": "지역", "label": "地域", "level": "B"}
+{"word": "생활", "label": "生活", "level": "A"}
+{"word": "지금", "label": "只今", "level": "A"}
+{"word": "방법", "label": "方法", "level": "B"}
+{"word": "이상", "label": "以上", "keywords": ["명 이상", "원 이상", "세 이상", "번 이상", "개 이상", "살 이상", "시간 이상", "분 이상", "퍼센트 이상", "% 이상", "이상 걸", "이상 필요", "이상 되"], "level": "B"}
+{"word": "이상", "label": "異常", "keywords": ["이상하", "이상한", "이상해", "이상함", "이상 징후", "이상 증상", "이상 없", "이상 소견", "이상 반응"], "level": "B"}
+{"word": "이상", "label": "理想", "keywords": ["이상적", "이상형", "이상향", "이상주의", "이상과 현실", "이상을 좇"], "level": "B"}
+{"word": "교육", "label": "敎育", "level": "B"}
+{"word": "경제", "label": "經濟", "level": "B"}
+{"word": "예술", "label": "藝術", "level": "B"}
+{"word": "내용", "label": "內容", "level": "B"}
+{"word": "물론", "label": "勿論", "level": "A"}
+{"word": "당신", "label": "當身", "level": "B"}
+{"word": "의미", "label": "意味", "level": "B"}
+{"word": "국민", "label": "國民", "level": "B"}
+{"word": "학생", "label": "學生", "level": "A"}
+{"word": "연구", "label": "硏究", "level": "B"}
+{"word": "이유", "label": "理由", "level": "B"}
+{"word": "남편", "label": "男便", "level": "A"}
+{"word": "세상", "label": "世上", "level": "B"}
+{"word": "대학", "label": "大學", "level": "A"}
+{"word": "이후", "label": "以後", "level": "B"}
+{"word": "문학", "label": "文學", "level": "B"}
+{"word": "지방", "label": "地方", "keywords": ["수도권", "지역", "시골", "도시", "서울", "지방자치", "농촌", "출신", "사투리", "지방선거", "시·도", "내려가다", "올라오다", "이전", "거주"], "level": "B"}
+{"word": "지방", "label": "脂肪", "keywords": ["체지방", "빼다", "태우다", "쌓이다", "다이어트", "칼로리", "근육", "탄수화물", "단백질", "운동", "복부", "피하지방", "내장지방"], "level": "C"}
+{"word": "최근", "label": "最近", "level": "B"}
+{"word": "환경", "label": "環境", "level": "B"}
+{"word": "자체", "label": "自體", "level": "B"}
+{"word": "부분", "label": "部分", "level": "B"}
+{"word": "변화", "label": "變化", "level": "B"}
+{"word": "중심", "label": "中心", "level": "B"}
+{"word": "활동", "label": "活動", "level": "B"}
+{"word": "관심", "label": "關心", "level": "B"}
+{"word": "역시", "label": "亦是", "level": "B"}
+{"word": "정신", "label": "精神", "level": "B"}
+{"word": "기술", "label": "技術", "level": "B"}
+{"word": "전체", "label": "全體", "level": "B"}
+{"word": "민족", "label": "民族", "level": "B"}
+{"word": "조사", "label": "調査", "level": "B"}
+{"word": "필요", "label": "必要", "level": "A"}
+{"word": "년대", "label": "年代", "level": "B"}
+{"word": "과학", "label": "科學", "level": "B"}
+{"word": "자연", "label": "自然", "level": "B"}
+{"word": "결국", "label": "結局", "level": "B"}
+{"word": "교수", "label": "敎授", "level": "A"}
+{"word": "전화", "label": "電話", "level": "A"}
+{"word": "회사", "label": "會社", "level": "A"}
+{"word": "대부분", "label": "大部分", "level": "B"}
+{"word": "음식", "label": "飮食", "level": "A"}
+{"word": "표정", "label": "表情", "level": "B"}
+{"word": "일부", "label": "一部", "level": "B"}
+{"word": "계획", "label": "計劃", "level": "A"}
+{"word": "성격", "label": "性格", "level": "B"}
+{"word": "계속", "label": "繼續", "level": "A"}
+{"word": "세기", "label": "世紀", "level": "B"}
+{"word": "가족", "label": "家族", "level": "A"}
+{"word": "현재", "label": "現在", "level": "B"}
+{"word": "발전", "label": "發展", "keywords": ["경제 발전", "기술 발전", "산업 발전", "사회 발전", "국가 발전", "발전 가능성", "발전을 이루다", "발전이 없다", "발전시키다", "발전하다", "눈부신 발전", "꾸준히 발전"], "level": "B"}
+{"word": "발전", "label": "發電", "keywords": ["발전소", "발전기", "원자력 발전", "수력 발전", "화력 발전", "태양광 발전", "풍력 발전", "발전량", "발전 설비", "전력", "송전", "한전"], "level": "C"}
+{"word": "관련", "label": "關聯", "level": "B"}
+{"word": "도시", "label": "都市", "level": "A"}
+{"word": "우선", "label": "于先", "level": "B"}
+{"word": "정보", "label": "情報", "level": "B"}
+{"word": "역할", "label": "役割", "level": "B"}
+{"word": "국내", "label": "國內", "level": "B"}
+{"word": "모양", "label": "模樣", "level": "B"}
+{"word": "조건", "label": "條件", "level": "B"}
+{"word": "대표", "label": "代表", "level": "B"}
+{"word": "가능성", "label": "可能性", "level": "B"}
+{"word": "방향", "label": "方向", "level": "B"}
+{"word": "대회", "label": "大會", "level": "B"}
+{"word": "공부", "label": "工夫", "level": "A"}
+{"word": "노력", "label": "努力", "level": "B"}
+{"word": "능력", "label": "能力", "level": "B"}
+{"word": "자식", "label": "子息", "level": "B"}
+{"word": "자료", "label": "資料", "level": "B"}
+{"word": "학년", "label": "學年", "level": "A"}
+{"word": "신문", "label": "新聞", "level": "A"}
+{"word": "제품", "label": "製品", "level": "B"}
+{"word": "선생", "label": "先生", "level": "A"}
+{"word": "표현", "label": "表現", "level": "B"}
+{"word": "기분", "label": "氣分", "level": "A"}
+{"word": "동시", "label": "同時", "level": "B"}
+{"word": "순간", "label": "瞬間", "level": "B"}
+{"word": "전쟁", "label": "戰爭", "level": "B"}
+{"word": "회의", "label": "會議", "keywords": ["참석", "소집", "열리다", "진행", "안건", "주재", "개최", "시작", "끝나다", "임시", "정기", "긴급"], "level": "A"}
+{"word": "회의", "label": "懷疑", "keywords": ["느끼다", "들다", "품다", "빠지다", "주의"], "level": "C"}
+{"word": "방송", "label": "放送", "level": "B"}
+{"word": "과거", "label": "過去", "keywords": ["현재", "미래", "추억", "옛날", "예전", "잊다", "돌아보다", "되돌리다", "그때", "시절", "회상", "역사"], "level": "B"}
+{"word": "과거", "label": "科擧", "keywords": ["급제", "장원", "응시", "합격", "과거시험", "양반", "선비", "한량", "조선", "사또", "벼슬"], "level": "C"}
+{"word": "현대", "label": "現代", "level": "B"}
+{"word": "차이", "label": "差異", "level": "B"}
+{"word": "시절", "label": "時節", "level": "B"}
+{"word": "물건", "label": "物件", "level": "A"}
+{"word": "직접", "label": "直接", "level": "B"}
+{"word": "개인", "label": "個人", "level": "B"}
+{"word": "작가", "label": "作家", "level": "B"}
+{"word": "효과", "label": "效果", "level": "B"}
+{"word": "불교", "label": "佛敎", "level": "B"}
+{"word": "경험", "label": "經驗", "level": "B"}
+{"word": "음악", "label": "音樂", "level": "A"}
+{"word": "최고", "label": "最高", "level": "B"}
+{"word": "고향", "label": "故鄕", "level": "A"}
+{"word": "은행", "label": "銀行", "level": "A"}
+{"word": "결혼", "label": "結婚", "level": "A"}
+{"word": "소설", "label": "小說", "level": "B"}
+{"word": "오후", "label": "午後", "level": "A"}
+{"word": "질서", "label": "秩序", "level": "B"}
+{"word": "시민", "label": "市民", "level": "B"}
+{"word": "회장", "label": "會長", "level": "B"}
+{"word": "공간", "label": "空間", "level": "B"}
+{"word": "병원", "label": "病院", "level": "A"}
+{"word": "경찰", "label": "警察", "level": "A"}
+{"word": "기자", "label": "記者", "level": "B"}
+{"word": "시험", "label": "試驗", "level": "A"}
+{"word": "통일", "label": "統一", "level": "B"}
+{"word": "건강", "label": "健康", "level": "A"}
+{"word": "건물", "label": "建物", "level": "A"}
+{"word": "시설", "label": "施設", "level": "B"}
+{"word": "외국", "label": "外國", "level": "A"}
+{"word": "주변", "label": "周邊", "level": "B"}
+{"word": "대신", "label": "代身", "level": "B"}
+{"word": "차례", "label": "次例", "level": "B"}
+{"word": "부모", "label": "父母", "level": "A"}
+{"word": "약간", "label": "若干", "level": "B"}
+{"word": "기간", "label": "期間", "level": "B"}
+{"word": "공장", "label": "工場", "level": "B"}
+{"word": "환자", "label": "患者", "level": "A"}
+{"word": "일반", "label": "一般", "level": "B"}
+{"word": "대화", "label": "對話", "level": "A"}
+{"word": "전국", "label": "全國", "level": "B"}
+{"word": "잠시", "label": "暫時", "level": "A"}
+{"word": "농업", "label": "農業", "level": "B"}
+{"word": "의견", "label": "意見", "level": "B"}
+{"word": "사진", "label": "寫眞", "level": "A"}
+{"word": "제일", "label": "第一", "level": "A"}
+{"word": "경기", "label": "競技", "keywords": ["축구", "야구", "농구", "경기장", "올림픽", "금메달", "경기에서 이", "경기에서 지", "경기를 하", "선수", "스포츠", "우승", "시합", "종목", "구장"], "level": "B"}
+{"word": "경기", "label": "景氣", "keywords": ["경기가 좋", "경기가 나쁘", "경기 회복", "경기 침체", "경기 부양", "불황", "경기 전망", "경기 둔화", "경기 호황", "경기 지표", "내수 경기"], "level": "C"}
+{"word": "태도", "label": "態度", "level": "B"}
+{"word": "남성", "label": "男性", "level": "B"}
+{"word": "주위", "label": "周圍", "level": "B"}
+{"word": "재료", "label": "材料", "level": "B"}
+{"word": "각각", "label": "各各", "level": "B"}
+{"word": "항상", "label": "恒常", "level": "A"}
+{"word": "자유", "label": "自由", "level": "B"}
+{"word": "책임", "label": "責任", "level": "B"}
+{"word": "기회", "label": "機會", "level": "B"}
+{"word": "지구", "label": "地球", "keywords": ["태양", "화성", "행성", "우주", "인류", "환경", "온난화", "멸망", "지키다", "구하다", "돌다", "자전", "공전"], "level": "B"}
+{"word": "지구", "label": "地區", "keywords": ["동네", "일대", "주민", "상권", "개발", "거주", "번화가", "외곽", "아파트", "학군", "이 지구", "그 지구"], "level": "B"}
+{"word": "소비자", "label": "消費者", "level": "B"}
+{"word": "기준", "label": "基準", "level": "B"}
+{"word": "노동자", "label": "勞動者", "level": "B"}
+{"word": "자동차", "label": "自動車", "level": "A"}
+{"word": "개월", "label": "個月", "level": "A"}
+{"word": "각종", "label": "各種", "level": "B"}
+{"word": "주인", "label": "主人", "level": "A"}
+{"word": "특징", "label": "特徵", "level": "B"}
+{"word": "선수", "label": "選手", "level": "B"}
+{"word": "주제", "label": "主題", "level": "B"}
+{"word": "기본", "label": "基本", "level": "B"}
+{"word": "기억", "label": "記憶", "level": "B"}
+{"word": "인기", "label": "人氣", "level": "B"}
+{"word": "관리", "label": "管理", "keywords": ["철저히", "제대로", "시스템", "계정", "파일", "데이터", "비밀번호", "보안", "자산", "시설", "회원", "건강", "체중", "스케줄", "시간", "재산", "사무소", "부서", "담당", "하다", "되다", "못하다", "안되다", "필요", "중요"], "level": "B"}
+{"word": "관리", "label": "官吏", "keywords": ["조선", "고려", "시대", "왕조", "양반", "사대부", "벼슬", "임명", "파견", "지방", "탐관오리", "부패한", "청렴한", "역사", "드라마"], "level": "C"}
+{"word": "이전", "label": "以前", "level": "B"}
+{"word": "국제", "label": "國際", "level": "B"}
+{"word": "인생", "label": "人生", "level": "B"}
+{"word": "전통", "label": "傳統", "level": "B"}
+{"word": "시인", "label": "詩人", "level": "B"}
+{"word": "위치", "label": "位置", "level": "B"}
+{"word": "가격", "label": "價格", "level": "B"}
+{"word": "통신", "label": "通信", "level": "B"}
+{"word": "기계", "label": "機械", "level": "B"}
+{"word": "수업", "label": "授業", "keywords": ["듣다", "받다", "끝나다", "시작하다", "시간", "선생님", "교수님", "학생", "교실", "과목", "강의", "참석"], "level": "A"}
+{"word": "수업", "label": "修業", "keywords": ["마치다", "끝내다", "졸업", "기간", "과정", "연한"], "level": "C"}
+{"word": "종교", "label": "宗敎", "level": "B"}
+{"word": "보호", "label": "保護", "level": "B"}
+{"word": "편지", "label": "便紙", "level": "A"}
+{"word": "공동", "label": "共同", "level": "B"}
+{"word": "소녀", "label": "少女", "level": "B"}
+{"word": "상품", "label": "商品", "level": "B"}
+{"word": "설명", "label": "說明", "level": "A"}
+{"word": "종류", "label": "種類", "level": "B"}
+{"word": "부부", "label": "夫婦", "level": "A"}
+{"word": "고통", "label": "苦痛", "level": "B"}
+{"word": "오월", "label": "五月", "level": "A"}
+{"word": "예정", "label": "豫定", "level": "B"}
+{"word": "사월", "label": "四月", "level": "A"}
+{"word": "전문", "label": "專門", "level": "B"}
+{"word": "사용", "label": "使用", "level": "B"}
+{"word": "경영", "label": "經營", "level": "B"}
+{"word": "목표", "label": "目標", "level": "B"}
+{"word": "작년", "label": "昨年", "level": "A"}
+{"word": "직장", "label": "職場", "level": "B"}
+{"word": "서양", "label": "西洋", "level": "B"}
+{"word": "주요", "label": "主要", "level": "B"}
+{"word": "공연", "label": "公演", "level": "B"}
+{"word": "남녀", "label": "男女", "level": "A"}
+{"word": "속도", "label": "速度", "level": "B"}
+{"word": "준비", "label": "準備", "level": "A"}
+{"word": "구월", "label": "九月", "level": "A"}
+{"word": "소년", "label": "少年", "level": "B"}
+{"word": "소식", "label": "消息", "level": "B"}
+{"word": "노인", "label": "老人", "level": "B"}
+{"word": "업무", "label": "業務", "level": "B"}
+{"word": "청소년", "label": "靑少年", "level": "B"}
+{"word": "사장", "label": "社長", "level": "A"}
+{"word": "삼월", "label": "三月", "level": "A"}
+{"word": "선배", "label": "先輩", "level": "B"}
+{"word": "만약", "label": "萬若", "level": "B"}
+{"word": "점점", "label": "漸漸", "level": "B"}
+{"word": "질문", "label": "質問", "level": "A"}
+{"word": "특별", "label": "特別", "level": "B"}
+{"word": "판단", "label": "判斷", "level": "B"}
+{"word": "근처", "label": "近處", "level": "A"}
+{"word": "수출", "label": "輸出", "level": "B"}
+{"word": "비용", "label": "費用", "level": "B"}
+{"word": "비행기", "label": "飛行機", "level": "A"}
+{"word": "원래", "label": "元來", "level": "B"}
+{"word": "최초", "label": "最初", "level": "B"}
+{"word": "수입", "label": "輸入", "keywords": ["수입하", "수입했", "수입품", "수입 금지", "에서 수입", "수입 중단", "해외", "외국산", "수입산", "밀가루", "커피", "수입차", "중고차", "농산물 수입", "석유 수입"], "level": "B"}
+{"word": "수입", "label": "收入", "keywords": ["수입이", "수입을 올리", "수입원", "수입이 적", "수입이 많", "월 수입", "연 수입", "수입이 늘", "수입이 줄", "생활비", "수입과 지출"], "level": "B"}
+{"word": "직원", "label": "職員", "level": "B"}
+{"word": "상대", "label": "相對", "level": "B"}
+{"word": "오전", "label": "午前", "level": "A"}
+{"word": "장군", "label": "將軍", "level": "B"}
+{"word": "무역", "label": "貿易", "level": "B"}
+{"word": "약속", "label": "約束", "level": "A"}
+{"word": "신체", "label": "身體", "level": "B"}
+{"word": "배경", "label": "背景", "level": "B"}
+{"word": "반대", "label": "反對", "level": "B"}
+{"word": "발표", "label": "發表", "level": "B"}
+{"word": "기초", "label": "基礎", "level": "B"}
+{"word": "교통", "label": "交通", "level": "A"}
+{"word": "과제", "label": "課題", "level": "B"}
+{"word": "매일", "label": "每日", "level": "A"}
+{"word": "점차", "label": "漸次", "level": "B"}
+{"word": "동물", "label": "動物", "level": "A"}
+{"word": "미래", "label": "未來", "level": "B"}
+{"word": "인구", "label": "人口", "level": "B"}
+{"word": "주인공", "label": "主人公", "level": "B"}
+{"word": "당장", "label": "當場", "level": "B"}
+{"word": "장소", "label": "場所", "level": "A"}
+{"word": "고등학교", "label": "高等學校", "level": "A"}
+{"word": "교실", "label": "敎室", "level": "A"}
+{"word": "발달", "label": "發達", "level": "B"}
+{"word": "평화", "label": "平和", "level": "B"}
+{"word": "박사", "label": "博士", "level": "B"}
+{"word": "전문가", "label": "專門家", "level": "B"}
+{"word": "단지", "label": "但只", "keywords": ["그냥", "조금", "원했을 뿐", "뿐이야", "뿐인데", "싶었을 뿐", "말하고 싶었던 건", "그것뿐", "바랄 뿐", "아무것도 아니야"], "level": "B"}
+{"word": "단지", "label": "團地", "keywords": ["아파트", "입구", "주민", "경비원", "놀이터", "이사", "관리비", "거주"], "level": "B"}
+{"word": "해외", "label": "海外", "level": "B"}
+{"word": "미소", "label": "微笑", "level": "B"}
+{"word": "보통", "label": "普通", "level": "A"}
+{"word": "식당", "label": "食堂", "level": "A"}
+{"word": "체육", "label": "體育", "level": "B"}
+{"word": "칠월", "label": "七月", "level": "A"}
+{"word": "십이월", "label": "十二月", "level": "A"}
+{"word": "이익", "label": "利益", "level": "B"}
+{"word": "논문", "label": "論文", "level": "B"}
+{"word": "공기", "label": "空氣", "keywords": ["호흡", "바람", "맑다", "신선하다", "오염", "냄새", "환기", "산소", "분위기", "느껴지다", "답답하다"], "level": "B"}
+{"word": "공기", "label": "空器", "keywords": ["그릇", "식판", "반납", "치우다", "설거지", "내놓다", "비우다", "식당", "뚜껑"], "level": "C"}
+{"word": "이외", "label": "以外", "level": "B"}
+{"word": "기대", "label": "期待", "level": "B"}
+{"word": "식물", "label": "植物", "level": "B"}
+{"word": "대답", "label": "對答", "level": "A"}
+{"word": "시작", "label": "始作", "level": "A"}
+{"word": "최대", "label": "最大", "level": "B"}
+{"word": "평소", "label": "平素", "level": "B"}
+{"word": "인사", "label": "人士", "keywords": ["각계", "유명 인사", "인사들", "재계", "정계", "저명", "주요 인사", "정치 인사"], "level": "A"}
+{"word": "인사", "label": "人事", "keywords": ["인사하", "인사를", "인사했", "인사드", "인사말", "인사해", "인사가", "안녕", "고개 숙", "인사이동", "인사 발령", "인사팀"], "level": "A"}
+{"word": "농촌", "label": "農村", "level": "B"}
+{"word": "시월", "label": "十月", "level": "A"}
+{"word": "검사", "label": "檢査", "keywords": ["받다", "결과", "정밀", "건강", "병원", "의사", "진단", "이상", "통과", "합격", "불합격", "혈액", "소변", "MRI", "CT", "엑스레이"], "level": "B"}
+{"word": "검사", "label": "檢事", "keywords": ["기소", "수사", "조사", "기소하다", "불기소", "영장", "구속", "피의자", "기소되다", "검찰", "총장", "지검", "특검"], "level": "C"}
+{"word": "박물관", "label": "博物館", "level": "A"}
+{"word": "소문", "label": "所聞", "level": "B"}
+{"word": "제목", "label": "題目", "level": "B"}
+{"word": "팔월", "label": "八月", "level": "A"}
+{"word": "희망", "label": "希望", "level": "B"}
+{"word": "군대", "label": "軍隊", "level": "B"}
+{"word": "상대방", "label": "相對方", "level": "B"}
+{"word": "실수", "label": "失手", "level": "B"}
+{"word": "식구", "label": "食口", "level": "B"}
+{"word": "직업", "label": "職業", "level": "B"}
+{"word": "방학", "label": "放學", "level": "A"}
+{"word": "조상", "label": "祖上", "level": "B"}
+{"word": "문제점", "label": "問題點", "level": "B"}
+{"word": "충격", "label": "衝擊", "level": "B"}
+{"word": "금방", "label": "今方", "level": "B"}
+{"word": "미술", "label": "美術", "level": "B"}
+{"word": "외국인", "label": "外國人", "level": "A"}
+{"word": "부인", "label": "夫人", "keywords": ["남편", "사모님", "아내", "결혼", "집사람", "신랑", "우리", "회장", "사장", "선생님"], "level": "A"}
+{"word": "부인", "label": "婦人", "keywords": ["부인과", "병원", "환자", "산부인과", "노인", "여성"], "level": "C"}
+{"word": "숙제", "label": "宿題", "level": "A"}
+{"word": "책상", "label": "冊床", "level": "A"}
+{"word": "상상", "label": "想像", "level": "B"}
+{"word": "침대", "label": "寢臺", "level": "A"}
+{"word": "시계", "label": "時計", "level": "A"}
+{"word": "중간", "label": "中間", "level": "B"}
+{"word": "예술가", "label": "藝術家", "level": "B"}
+{"word": "교회", "label": "敎會", "level": "A"}
+{"word": "고객", "label": "顧客", "level": "B"}
+{"word": "과학자", "label": "科學者", "level": "B"}
+{"word": "관광", "label": "觀光", "level": "B"}
+{"word": "수술", "label": "手術", "level": "B"}
+{"word": "식품", "label": "食品", "level": "B"}
+{"word": "연기", "label": "演技", "keywords": ["연기하", "연기했", "연기를 보", "배우", "감독", "연기자", "역할", "출연", "주연", "조연"], "level": "B"}
+{"word": "연기", "label": "煙氣", "keywords": ["연기가 나", "연기가 피", "엔진", "뭉게뭉게", "연기를 뿜", "연기에 질식", "화재", "굴뚝", "매캐"], "level": "B"}
+{"word": "연기", "label": "延期", "keywords": ["출발", "비행편", "기상악화", "연기되", "연기 되", "연기됨", "연기되었", "연기될", "연기 결정", "경기 연기", "일정이 연기"], "level": "C"}
+{"word": "일월", "label": "一月", "level": "A"}
+{"word": "회원", "label": "會員", "level": "B"}
+{"word": "도서관", "label": "圖書館", "level": "A"}
+{"word": "습관", "label": "習慣", "level": "B"}
+{"word": "위험", "label": "危險", "level": "A"}
+{"word": "지하", "label": "地下", "level": "A"}
+{"word": "상처", "label": "傷處", "level": "B"}
+{"word": "지하철", "label": "地下鐵", "level": "A"}
+{"word": "만일", "label": "萬一", "level": "B"}
+{"word": "주부", "label": "主婦", "level": "B"}
+{"word": "태양", "label": "太陽", "level": "B"}
+{"word": "도로", "label": "道路", "level": "B"}
+{"word": "부족", "label": "部族", "keywords": ["전사", "추장", "원주민", "샤먼", "영토", "전쟁", "족장", "씨족", "부락", "인디언", "아프리카", "문명"], "level": "B"}
+{"word": "부족", "label": "不足", "keywords": ["수면", "영양", "자금", "시간", "경험", "연습", "준비", "역량", "인력", "공급", "느껴", "심각한"], "level": "B"}
+{"word": "이월", "label": "二月", "level": "A"}
+{"word": "총장", "label": "總長", "level": "B"}
+{"word": "방문", "label": "訪問", "keywords": ["방문하", "방문했", "방문해", "방문을 하", "방문 일정", "방문객", "방문 예정", "에 방문", "을 방문", "를 방문", "공식 방문", "해외 방문", "가정 방문", "방문 목적"], "level": "B"}
+{"word": "방문", "label": "房門", "keywords": ["방문을 열", "방문을 닫", "방문이 열", "방문을 두드", "방문 앞", "방문을 밀", "방문에 기대", "방문을 노크"], "level": "B"}
+{"word": "실제", "label": "實際", "level": "B"}
+{"word": "관객", "label": "觀客", "level": "B"}
+{"word": "숫자", "label": "數字", "level": "B"}
+{"word": "계산", "label": "計算", "level": "B"}
+{"word": "전기", "label": "電氣", "keywords": ["켜다", "끄다", "나가다", "충전", "콘센트", "배터리", "요금", "합선", "전선", "발전", "절약"], "level": "B"}
+{"word": "전기", "label": "前期", "keywords": ["후기", "중기", "말기", "초기", "시대", "조선", "역사", "작품", "활동"], "level": "C"}
+{"word": "전기", "label": "傳記", "keywords": ["영화", "읽다", "쓰다", "출판", "작가", "인물", "일대기"], "level": "C"}
+{"word": "고모", "label": "姑母", "level": "B"}
+{"word": "잡지", "label": "雜誌", "level": "A"}
+{"word": "공무원", "label": "公務員", "level": "B"}
+{"word": "지도", "label": "地圖", "keywords": ["지도 위", "지도를 보", "지도에서", "지도를 펴", "지도 상", "지도상", "척도", "지도를 그리", "경로", "세계 지도", "지도책", "지도를 들여다", "지도에 표시", "위치가 지도", "구글 지도"], "level": "A"}
+{"word": "지도", "label": "指導", "keywords": ["지도하", "지도했", "지도자", "지도를 받", "지도 교수", "지도 선생", "지도해", "지도 아래", "지도 편달", "지도 방침", "사사받", "지도력", "지도 체계", "선후배 지도"], "level": "C"}
+{"word": "화장실", "label": "化粧室", "level": "A"}
+{"word": "토론", "label": "討論", "level": "B"}
+{"word": "고급", "label": "高級", "level": "B"}
+{"word": "고생", "label": "苦生", "level": "B"}
+{"word": "정상", "label": "頂上", "keywords": ["산 정상", "등산", "등반", "꼭대기", "오르", "올랐", "올라", "정상회담", "정상 회담", "정상급"], "level": "B"}
+{"word": "정상", "label": "正常", "keywords": ["정상적", "정상 범위", "정상입", "정상 작동", "정상화", "정상 수치", "정상으로", "정상 체중", "정상 상태"], "level": "C"}
+{"word": "화장품", "label": "化粧品", "level": "B"}
+{"word": "내년", "label": "來年", "level": "A"}
+{"word": "대학생", "label": "大學生", "level": "A"}
+{"word": "순서", "label": "順序", "level": "B"}
+{"word": "연구소", "label": "硏究所", "level": "B"}
+{"word": "생일", "label": "生日", "level": "A"}
+{"word": "이하", "label": "以下", "level": "B"}
+{"word": "해결", "label": "解決", "level": "B"}
+{"word": "행복", "label": "幸福", "level": "B"}
+{"word": "근로자", "label": "勤勞者", "level": "B"}
+{"word": "백화점", "label": "百貨店", "level": "A"}
+{"word": "여유", "label": "餘裕", "level": "B"}
+{"word": "중학교", "label": "中學校", "level": "A"}
+{"word": "가수", "label": "歌手", "level": "A"}
+{"word": "방송국", "label": "放送局", "level": "B"}
+{"word": "입학", "label": "入學", "level": "B"}
+{"word": "창문", "label": "窓門", "level": "A"}
+{"word": "우유", "label": "牛乳", "level": "A"}
+{"word": "십일월", "label": "十一月", "level": "A"}
+{"word": "형제", "label": "兄弟", "level": "B"}
+{"word": "안전", "label": "安全", "level": "B"}
+{"word": "규칙", "label": "規則", "level": "B"}
+{"word": "본래", "label": "本來", "level": "B"}
+{"word": "입구", "label": "入口", "level": "B"}
+{"word": "적극", "label": "積極", "level": "B"}
+{"word": "최소한", "label": "最小限", "level": "B"}
+{"word": "위반", "label": "違反", "level": "B"}
+{"word": "평생", "label": "平生", "level": "B"}
+{"word": "단어", "label": "單語", "level": "A"}
+{"word": "자격", "label": "資格", "level": "B"}
+{"word": "계단", "label": "階段", "level": "B"}
+{"word": "제한", "label": "制限", "level": "B"}
+{"word": "동기", "label": "動機", "keywords": ["범행", "살인", "이유", "충동", "욕망", "결심", "행동", "부여", "불순한", "숨겨진", "의심"], "level": "B"}
+{"word": "동기", "label": "同期", "keywords": ["입사", "졸업", "데뷔", "같은 해", "회사", "학교", "친구", "배우", "연습생", "라이벌"], "level": "C"}
+{"word": "설탕", "label": "雪糖", "level": "A"}
+{"word": "집중", "label": "集中", "level": "B"}
+{"word": "점심", "label": "點心", "level": "A"}
+{"word": "청년", "label": "靑年", "level": "B"}
+{"word": "신용", "label": "信用", "level": "B"}
+{"word": "증상", "label": "症狀", "level": "B"}
+{"word": "신부", "label": "新婦", "keywords": ["신랑", "웨딩", "결혼식", "드레스", "부케", "입장", "화관", "피로연", "베일", "예식"], "level": "B"}
+{"word": "신부", "label": "神父", "keywords": ["성당", "고해", "미사", "기도", "교회", "수녀", "십자가", "고백", "축복", "사제"], "level": "C"}
+{"word": "음료", "label": "飮料", "level": "B"}
+{"word": "전자", "label": "電子", "level": "B"}
+{"word": "명령", "label": "命令", "level": "B"}
+{"word": "무조건", "label": "無條件", "level": "B"}
+{"word": "반장", "label": "班長", "level": "B"}
+{"word": "부근", "label": "附近", "level": "B"}
+{"word": "선택", "label": "選擇", "level": "B"}
+{"word": "연구자", "label": "硏究者", "level": "B"}
+{"word": "정리", "label": "整理", "level": "B"}
+{"word": "경찰관", "label": "警察官", "level": "A"}
+{"word": "극장", "label": "劇場", "level": "A"}
+{"word": "대문", "label": "大門", "level": "B"}
+{"word": "시내", "label": "市內", "level": "B"}
+{"word": "실내", "label": "室內", "level": "B"}
+{"word": "외교", "label": "外交", "level": "B"}
+{"word": "계약", "label": "契約", "level": "B"}
+{"word": "과장", "label": "課長", "level": "B"}
+{"word": "성공", "label": "成功", "level": "B"}
+{"word": "신청", "label": "申請", "level": "B"}
+{"word": "이동", "label": "移動", "level": "B"}
+{"word": "기온", "label": "氣溫", "level": "B"}
+{"word": "절반", "label": "折半", "level": "B"}
+{"word": "풍경", "label": "風景", "level": "B"}
+{"word": "교류", "label": "交流", "level": "B"}
+{"word": "대기업", "label": "大企業", "level": "B"}
+{"word": "도구", "label": "道具", "level": "B"}
+{"word": "보험", "label": "保險", "level": "B"}
+{"word": "부장", "label": "部長", "level": "B"}
+{"word": "심리", "label": "心理", "level": "B"}
+{"word": "감동", "label": "感動", "level": "B"}
+{"word": "공항", "label": "空港", "level": "A"}
+{"word": "군인", "label": "軍人", "level": "A"}
+{"word": "대중문화", "label": "大衆文化", "level": "B"}
+{"word": "성적", "label": "成績", "keywords": ["성적표", "성적이 오르다", "성적이 떨어지다", "수학", "국어", "영어", "시험", "공부", "학교", "등수", "내신", "수능"], "level": "B"}
+{"word": "인상", "label": "印象", "keywords": ["첫인상", "인상이 좋", "인상이 나쁘", "인상적", "인상 깊", "인상을 남", "로맨틱한 인상", "인상을 받", "인상이 바뀌", "좋은 인상", "강렬한 인상", "인상을 심"], "level": "B"}
+{"word": "인상", "label": "人相", "keywords": ["인상이 험", "인상이 사납", "험상궂", "관상"], "level": "B"}
+{"word": "인상", "label": "引上", "keywords": ["인상되", "인상됨", "인상을 결정", "가격 인상", "요금 인상", "임금 인상", "세금 인상", "공공 요금", "인상률", "원가 인상", "인상 폭", "인상 발표"], "level": "C"}
+{"word": "친척", "label": "親戚", "level": "B"}
+{"word": "긴장", "label": "緊張", "level": "B"}
+{"word": "부처", "label": "部處", "level": "B"}
+{"word": "온도", "label": "溫度", "level": "B"}
+{"word": "청소", "label": "淸掃", "level": "A"}
+{"word": "시청자", "label": "視聽者", "level": "B"}
+{"word": "종업원", "label": "從業員", "level": "B"}
+{"word": "학기", "label": "學期", "level": "B"}
+{"word": "계절", "label": "季節", "level": "A"}
+{"word": "운동장", "label": "運動場", "level": "A"}
+{"word": "후배", "label": "後輩", "level": "B"}
+{"word": "휴가", "label": "休暇", "level": "B"}
+{"word": "국회의원", "label": "國會議員", "level": "B"}
+{"word": "축제", "label": "祝祭", "level": "B"}
+{"word": "학습", "label": "學習", "level": "B"}
+{"word": "복도", "label": "複道", "level": "B"}
+{"word": "수상", "label": "首相", "level": "B"}
+{"word": "금지", "label": "禁止", "level": "B"}
+{"word": "내지", "label": "乃至", "keywords": ["내지는", "내지 최대", "내지 이", "내지 삼", "내지 사"], "level": "B"}
+{"word": "비교", "label": "比較", "level": "B"}
+{"word": "정식", "label": "正式", "level": "B"}
+{"word": "즉시", "label": "卽時", "level": "B"}
+{"word": "최선", "label": "最善", "level": "B"}
+{"word": "건축", "label": "建築", "level": "B"}
+{"word": "보고서", "label": "報告書", "level": "B"}
+{"word": "식용유", "label": "食用油", "level": "B"}
+{"word": "한자", "label": "漢字", "level": "A"}
+{"word": "석유", "label": "石油", "level": "B"}
+{"word": "안경", "label": "眼鏡", "level": "A"}
+{"word": "책임자", "label": "責任者", "level": "B"}
+{"word": "취미", "label": "趣味", "level": "A"}
+{"word": "거실", "label": "居室", "level": "B"}
+{"word": "부작용", "label": "副作用", "level": "B"}
+{"word": "신고", "label": "申告", "keywords": ["경찰", "접수", "세금", "소방", "범죄", "고발", "제보", "민원", "112", "119", "신고해", "신고했", "신고하", "신고할", "신고합", "신고를", "신고가", "신고된", "신고서"], "level": "B"}
+{"word": "야구", "label": "野球", "level": "A"}
+{"word": "예상", "label": "豫想", "level": "B"}
+{"word": "과목", "label": "科目", "level": "B"}
+{"word": "근무", "label": "勤務", "level": "B"}
+{"word": "유교", "label": "儒敎", "level": "B"}
+{"word": "일상", "label": "日常", "level": "B"}
+{"word": "자동", "label": "自動", "level": "B"}
+{"word": "장래", "label": "將來", "level": "B"}
+{"word": "중요성", "label": "重要性", "level": "B"}
+{"word": "분명", "label": "分明", "level": "B"}
+{"word": "추억", "label": "追憶", "level": "B"}
+{"word": "향기", "label": "香氣", "level": "B"}
+{"word": "현지", "label": "現地", "level": "B"}
+{"word": "매년", "label": "每年", "level": "B"}
+{"word": "발생", "label": "發生", "level": "B"}
+{"word": "소주", "label": "燒酒", "level": "B"}
+{"word": "승용차", "label": "乘用車", "level": "B"}
+{"word": "장점", "label": "長點", "level": "B"}
+{"word": "진출", "label": "進出", "level": "B"}
+{"word": "확인", "label": "確認", "level": "B"}
+{"word": "방금", "label": "方今", "level": "B"}
+{"word": "생선", "label": "生鮮", "level": "A"}
+{"word": "동화", "label": "童話", "level": "B"}
+{"word": "졸업", "label": "卒業", "level": "A"}
+{"word": "농담", "label": "弄談", "level": "B"}
+{"word": "담임", "label": "擔任", "level": "B"}
+{"word": "도중", "label": "途中", "level": "B"}
+{"word": "맥주", "label": "麥酒", "level": "A"}
+{"word": "신호", "label": "信號", "level": "B"}
+{"word": "출발", "label": "出發", "level": "B"}
+{"word": "각국", "label": "各國", "level": "B"}
+{"word": "교과서", "label": "敎科書", "level": "A"}
+{"word": "년도", "label": "年度", "level": "B"}
+{"word": "다수", "label": "多數", "level": "B"}
+{"word": "덕분", "label": "德分", "level": "B"}
+{"word": "수영", "label": "水泳", "level": "A"}
+{"word": "해석", "label": "解釋", "keywords": ["가사", "대사", "행동", "표정", "태도", "마음대로", "자기", "달리", "틀리다", "오해", "이해"], "level": "B"}
+{"word": "해석", "label": "解析", "keywords": ["데이터", "코드", "신호", "파일", "패턴", "구조", "알고리즘", "분석", "결과", "시스템"], "level": "C"}
+{"word": "사용자", "label": "使用者", "level": "B"}
+{"word": "식탁", "label": "食卓", "level": "A"}
+{"word": "칭찬", "label": "稱讚", "level": "B"}
+{"word": "공원", "label": "公園", "level": "A"}
+{"word": "사원", "label": "社員", "level": "B"}
+{"word": "욕심", "label": "欲心", "level": "B"}
+{"word": "우승", "label": "優勝", "level": "B"}
+{"word": "서류", "label": "書類", "level": "B"}
+{"word": "요청", "label": "要請", "level": "B"}
+{"word": "일상생활", "label": "日常生活", "level": "B"}
+{"word": "흥미", "label": "興味", "level": "B"}
+{"word": "채소", "label": "菜蔬", "level": "B"}
+{"word": "수표", "label": "手票", "level": "B"}
+{"word": "일정", "label": "日程", "level": "B"}
+{"word": "교환", "label": "交換", "level": "B"}
+{"word": "국어", "label": "國語", "level": "B"}
+{"word": "동양", "label": "東洋", "level": "B"}
+{"word": "악기", "label": "樂器", "level": "B"}
+{"word": "피로", "label": "疲勞", "level": "B"}
+{"word": "박수", "label": "拍手", "level": "B"}
+{"word": "부자", "label": "富者", "level": "B"}
+{"word": "손자", "label": "孫子", "level": "B"}
+{"word": "신랑", "label": "新郞", "level": "B"}
+{"word": "실력", "label": "實力", "level": "B"}
+{"word": "야채", "label": "野菜", "level": "B"}
+{"word": "전부", "label": "全部", "level": "B"}
+{"word": "경찰서", "label": "警察署", "level": "A"}
+{"word": "사과", "label": "沙果", "keywords": ["깎", "먹", "과일", "새콤", "달콤", "과수원", "주스", "파이"], "level": "A"}
+{"word": "사과", "label": "謝過", "keywords": ["말씀", "드리", "드립", "죄송", "미안", "용서", "유감", "사과문", "사과했", "사과하", "사과를 받", "공식 사과"], "level": "C"}
+{"word": "강도", "label": "强盜", "keywords": ["강도가 들", "강도를 당", "강도 사건", "강도 피해", "강도 수사", "은행 강도", "무장 강도", "강도를 만", "강도 살인", "강도죄", "강도를 체포"], "level": "C"}
+{"word": "강도", "label": "强度", "keywords": ["강도가 세", "강도가 약", "강도 조절", "강도 높", "훈련 강도", "운동 강도", "강도 측정", "신호 강도", "강도 테스트", "강도 분석", "고강도", "저강도", "중강도"], "level": "C"}
+{"word": "실패", "label": "失敗", "level": "B"}
+{"word": "형부", "label": "兄夫", "level": "B"}
+{"word": "금년", "label": "今年", "level": "B"}
+{"word": "대학원", "label": "大學院", "level": "B"}
+{"word": "등록", "label": "登錄", "level": "B"}
+{"word": "문장", "label": "文章", "level": "B"}
+{"word": "지점", "label": "地點", "keywords": ["여기", "저기", "거기", "어디", "위치", "장소", "근처", "도착", "출발"], "level": "B"}
+{"word": "지점", "label": "支店", "keywords": ["은행", "지점장", "본점", "영업", "개설", "ATM", "창구", "점포", "신청", "대출"], "level": "C"}
+{"word": "냉장고", "label": "冷藏庫", "level": "A"}
+{"word": "감기", "label": "感氣", "level": "A"}
+{"word": "결혼식", "label": "結婚式", "level": "A"}
+{"word": "계산기", "label": "計算器", "level": "B"}
+{"word": "수화기", "label": "受話器", "level": "B"}
+{"word": "애인", "label": "愛人", "level": "B"}
+{"word": "일기", "label": "日記", "keywords": ["일기를 쓰", "일기장", "일기를 썼", "일기 쓰", "일기장에", "꾸준히 일기", "매일 일기", "일기를 적", "비밀 일기", "어릴 적 일기", "일기를 꺼내"], "level": "B"}
+{"word": "일기", "label": "日氣", "keywords": ["일기예보", "일기도", "기상 상태", "일기 변화", "일기 불순", "청명한 일기"], "level": "B"}
+{"word": "창고", "label": "倉庫", "level": "B"}
+{"word": "학원", "label": "學院", "level": "B"}
+{"word": "전공", "label": "專攻", "level": "B"}
+{"word": "종일", "label": "終日", "level": "B"}
+{"word": "각자", "label": "各自", "level": "B"}
+{"word": "점수", "label": "點數", "level": "B"}
+{"word": "통장", "label": "通帳", "level": "B"}
+{"word": "경기장", "label": "競技場", "level": "B"}
+{"word": "고장", "label": "故障", "level": "B"}
+{"word": "연필", "label": "鉛筆", "level": "A"}
+{"word": "운전", "label": "運轉", "level": "A"}
+{"word": "관광객", "label": "觀光客", "level": "B"}
+{"word": "미술관", "label": "美術館", "level": "B"}
+{"word": "수학", "label": "數學", "keywords": ["문제", "시험", "공부", "점수", "시간", "과목", "과학", "영어", "국어", "교과서", "선생님", "공식", "계산", "도형", "함수"], "level": "B"}
+{"word": "수학", "label": "修學", "keywords": ["여행", "가다", "다녀오다", "제주도", "경주", "버스", "떠나다"], "level": "B"}
+{"word": "전화번호", "label": "電話番號", "level": "A"}
+{"word": "사촌", "label": "四寸", "level": "B"}
+{"word": "명절", "label": "名節", "level": "B"}
+{"word": "준비물", "label": "準備物", "level": "B"}
+{"word": "출입", "label": "出入", "level": "B"}
+{"word": "고교", "label": "高校", "level": "B"}
+{"word": "성인", "label": "成人", "level": "B"}
+{"word": "저축", "label": "貯蓄", "level": "B"}
+{"word": "증세", "label": "症勢", "level": "B"}
+{"word": "대도시", "label": "大都市", "level": "B"}
+{"word": "신입생", "label": "新入生", "level": "B"}
+{"word": "장남", "label": "長男", "level": "B"}
+{"word": "독서", "label": "讀書", "level": "B"}
+{"word": "체중", "label": "體重", "level": "B"}
+{"word": "포장", "label": "包裝", "level": "B"}
+{"word": "현관", "label": "玄關", "level": "B"}
+{"word": "호수", "label": "湖水", "level": "B"}
+{"word": "녹색", "label": "綠色", "level": "B"}
+{"word": "번호", "label": "番號", "level": "A"}
+{"word": "인원", "label": "人員", "level": "B"}
+{"word": "정문", "label": "正門", "level": "B"}
+{"word": "단점", "label": "短點", "level": "B"}
+{"word": "향수", "label": "香水", "level": "B"}
+{"word": "대학교", "label": "大學校", "level": "A"}
+{"word": "소설가", "label": "小說家", "level": "B"}
+{"word": "유학", "label": "儒學", "keywords": ["공자", "맹자", "성리학", "조선", "사대부", "선비", "경전", "인의예지", "양반", "서원"], "level": "B"}
+{"word": "유학", "label": "留學", "keywords": ["미국", "영국", "일본", "캐나다", "해외", "비자", "어학연수", "유학생", "파견", "떠나다"], "level": "B"}
+{"word": "좌석", "label": "座席", "level": "B"}
+{"word": "출근", "label": "出勤", "level": "B"}
+{"word": "동전", "label": "銅錢", "level": "B"}
+{"word": "양복", "label": "洋服", "level": "A"}
+{"word": "남매", "label": "男妹", "level": "B"}
+{"word": "인형", "label": "人形", "level": "B"}
+{"word": "전철", "label": "電鐵", "level": "B"}
+{"word": "운전자", "label": "運轉者", "level": "B"}
+{"word": "기사", "label": "技士", "keywords": ["택시", "운전", "버스", "기사님", "트럭", "배송", "기사분", "기사 아저씨"], "level": "B"}
+{"word": "기사", "label": "記事", "keywords": ["뉴스", "신문", "보도", "기자", "기사에", "기사화", "언론", "댓글", "헤드라인", "인터넷 기사", "기사 제목", "기사 내용"], "level": "B"}
+{"word": "산책", "label": "散策", "level": "A"}
+{"word": "주소", "label": "住所", "level": "A"}
+{"word": "취직", "label": "就職", "level": "B"}
+{"word": "유명", "label": "有名", "level": "B"}
+{"word": "등산", "label": "登山", "level": "A"}
+{"word": "외교관", "label": "外交官", "level": "B"}
+{"word": "외국어", "label": "外國語", "level": "A"}
+{"word": "중학생", "label": "中學生", "level": "A"}
+{"word": "휴일", "label": "休日", "level": "A"}
+{"word": "삼촌", "label": "三寸", "level": "B"}
+{"word": "신문지", "label": "新聞紙", "level": "B"}
+{"word": "고속도로", "label": "高速道路", "level": "B"}
+{"word": "공책", "label": "空冊", "level": "A"}
+{"word": "서점", "label": "書店", "level": "A"}
+{"word": "외출", "label": "外出", "level": "B"}
+{"word": "자가용", "label": "自家用", "level": "B"}
+{"word": "낙엽", "label": "落葉", "level": "B"}
+{"word": "동창", "label": "同窓", "level": "B"}
+{"word": "경치", "label": "景致", "level": "A"}
+{"word": "발음", "label": "發音", "level": "A"}
+{"word": "봉지", "label": "封紙", "level": "B"}
+{"word": "신문사", "label": "新聞社", "level": "B"}
+{"word": "남학생", "label": "男學生", "level": "A"}
+{"word": "두부", "label": "豆腐", "level": "B"}
+{"word": "시청", "label": "市廳", "level": "B"}
+{"word": "저자", "label": "著者", "level": "B"}
+{"word": "출장", "label": "出張", "level": "B"}
+{"word": "퇴근", "label": "退勤", "level": "B"}
+{"word": "귀국", "label": "歸國", "level": "B"}
+{"word": "우체국", "label": "郵遞局", "level": "A"}
+{"word": "금연", "label": "禁煙", "level": "B"}
+{"word": "대사관", "label": "大使館", "level": "A"}
+{"word": "정류장", "label": "停留場", "level": "A"}
+{"word": "중요", "label": "重要", "level": "B"}
+{"word": "축하", "label": "祝賀", "level": "B"}
+{"word": "취소", "label": "取消", "level": "B"}
+{"word": "미인", "label": "美人", "level": "B"}
+{"word": "반지", "label": "半指", "level": "B"}
+{"word": "야외", "label": "野外", "level": "B"}
+{"word": "점심시간", "label": "點心時間", "level": "A"}
+{"word": "출구", "label": "出口", "level": "B"}
+{"word": "출입문", "label": "出入門", "level": "B"}
+{"word": "휴지", "label": "休紙", "level": "A"}
+{"word": "고속", "label": "高速", "level": "B"}
+{"word": "신호등", "label": "信號燈", "level": "B"}
+{"word": "입원", "label": "入院", "level": "B"}
+{"word": "졸업생", "label": "卒業生", "level": "B"}
+{"word": "친절", "label": "親切", "level": "B"}
+{"word": "침실", "label": "寢室", "level": "B"}
+{"word": "두통", "label": "頭痛", "level": "B"}
+{"word": "수년", "label": "數年", "level": "B"}
+{"word": "숙소", "label": "宿所", "level": "B"}
+{"word": "감상", "label": "鑑賞", "level": "B"}
+{"word": "세수", "label": "洗手", "level": "A"}
+{"word": "합격", "label": "合格", "level": "B"}
+{"word": "생활환경", "label": "生活環境", "level": "B"}
+{"word": "계란", "label": "鷄卵", "level": "A"}
+{"word": "교문", "label": "校門", "level": "B"}
+{"word": "권투", "label": "拳鬪", "level": "B"}
+{"word": "외삼촌", "label": "外三寸", "level": "B"}
+{"word": "음료수", "label": "飮料水", "level": "B"}
+{"word": "초대", "label": "招待", "keywords": ["받다", "받았어", "해줬어", "왔어", "오다", "가다", "파티", "행사", "결혼식", "생일", "자리", "손님", "보내다", "편지"], "level": "A"}
+{"word": "초대", "label": "初代", "keywords": ["회장", "대통령", "멤버", "리더", "모델", "출시", "역사", "창립", "설립", "당시", "시절", "이후"], "level": "C"}
+{"word": "관광지", "label": "觀光地", "level": "B"}
+{"word": "배달", "label": "配達", "level": "B"}
+{"word": "번역", "label": "飜譯", "level": "B"}
+{"word": "사전", "label": "辭典", "keywords": ["단어", "찾다", "검색하다", "어휘", "국어", "영어", "발음", "뜻풀이", "한자"], "level": "A"}
+{"word": "사전", "label": "事前", "keywords": ["준비", "협의", "동의", "허락", "공지", "계획", "예약", "신청", "조율", "확인", "통보", "약속"], "level": "C"}
+{"word": "실례", "label": "失禮", "level": "A"}
+{"word": "안녕", "label": "安寧", "level": "A"}
+{"word": "약국", "label": "藥局", "level": "A"}
+{"word": "이혼", "label": "離婚", "level": "B"}
+{"word": "일회용", "label": "一回用", "level": "B"}
+{"word": "전화기", "label": "電話機", "level": "B"}
+{"word": "차남", "label": "次男", "level": "B"}
+{"word": "가구", "label": "家具", "keywords": ["소파", "침대", "책상", "의자", "장롱", "서랍", "인테리어", "원목", "조립", "이케아", "배치", "거실"], "level": "B"}
+{"word": "가구", "label": "家口", "keywords": ["세대", "가구당", "1인", "독거", "통계", "조사", "거주", "인구", "증가", "비율", "평균"], "level": "C"}
+{"word": "고등학생", "label": "高等學生", "level": "A"}
+{"word": "대학교수", "label": "大學敎授", "level": "B"}
+{"word": "엽서", "label": "葉書", "level": "B"}
+{"word": "욕실", "label": "浴室", "level": "B"}
+{"word": "운전기사", "label": "運轉技士", "level": "B"}
+{"word": "치약", "label": "齒藥", "level": "A"}
+{"word": "정답", "label": "正答", "level": "B"}
+{"word": "할인", "label": "割引", "level": "B"}
+{"word": "국기", "label": "國旗", "level": "B"}
+{"word": "복사", "label": "複寫", "level": "B"}
+{"word": "성별", "label": "性別", "level": "B"}
+{"word": "세탁", "label": "洗濯", "level": "B"}
+{"word": "일등", "label": "一等", "level": "B"}
+{"word": "환영", "label": "歡迎", "level": "B"}
+{"word": "간식", "label": "間食", "level": "B"}
+{"word": "등산로", "label": "登山路", "level": "B"}
+{"word": "사계절", "label": "四季節", "level": "B"}
+{"word": "음악가", "label": "音樂家", "level": "B"}
+{"word": "점원", "label": "店員", "level": "B"}
+{"word": "횡단보도", "label": "橫斷步道", "level": "B"}
+{"word": "강당", "label": "講堂", "level": "B"}
+{"word": "고모부", "label": "姑母夫", "level": "B"}
+{"word": "공중전화", "label": "公衆電話", "level": "A"}
+{"word": "녹음", "label": "錄音", "level": "B"}
+{"word": "세탁기", "label": "洗濯機", "level": "A"}
+{"word": "신혼부부", "label": "新婚夫婦", "level": "B"}
+{"word": "자판기", "label": "自販機", "level": "B"}
+{"word": "치과", "label": "齒科", "level": "B"}
+{"word": "도착", "label": "到着", "level": "A"}
+{"word": "사진기", "label": "寫眞機", "level": "B"}
+{"word": "섭씨", "label": "攝氏", "level": "B"}
+{"word": "시외", "label": "市外", "level": "B"}
+{"word": "여고생", "label": "女高生", "level": "B"}
+{"word": "예약", "label": "豫約", "level": "B"}
+{"word": "일회용품", "label": "一回用品", "level": "B"}
+{"word": "초등학교", "label": "初等學校", "level": "A"}
+{"word": "초보", "label": "初步", "level": "B"}
+{"word": "공휴일", "label": "公休日", "level": "A"}
+{"word": "대중교통", "label": "大衆交通", "level": "B"}
+{"word": "이발소", "label": "理髮所", "level": "B"}
+{"word": "재작년", "label": "再昨年", "level": "B"}
+{"word": "정거장", "label": "停車場", "level": "B"}
+{"word": "초보자", "label": "初步者", "level": "B"}
+{"word": "국립", "label": "國立", "level": "B"}
+{"word": "배구", "label": "排球", "level": "B"}
+{"word": "평일", "label": "平日", "level": "B"}
+{"word": "책방", "label": "冊房", "level": "B"}
+{"word": "칠판", "label": "漆板", "level": "A"}
+{"word": "지하도", "label": "地下道", "level": "B"}
+{"word": "소포", "label": "小包", "level": "B"}
+{"word": "손녀", "label": "孫女", "level": "B"}
+{"word": "수영장", "label": "水泳場", "level": "A"}
+{"word": "동물원", "label": "動物園", "level": "B"}
+{"word": "우표", "label": "郵票", "level": "B"}
+{"word": "사십", "label": "四十", "level": "A"}
+{"word": "초록색", "label": "草綠色", "level": "B"}
+{"word": "복습", "label": "復習", "level": "B"}
+{"word": "삼십", "label": "三十", "level": "A"}
+{"word": "세탁소", "label": "洗濯所", "level": "B"}
+{"word": "오십", "label": "五十", "level": "A"}
+{"word": "운동복", "label": "運動服", "level": "B"}
+{"word": "청소기", "label": "淸掃機", "level": "B"}
+{"word": "칠십", "label": "七十", "level": "A"}
+{"word": "학생증", "label": "學生證", "level": "B"}
+{"word": "사탕", "label": "沙糖", "level": "A"}
+{"word": "팔십", "label": "八十", "level": "A"}
+{"word": "이십", "label": "二十", "level": "A"}
+{"word": "구십", "label": "九十", "level": "A"}
+{"word": "사실", "label": "事實", "level": "B"}
+{"word": "정부", "label": "政府", "level": "C"}
+{"word": "과정", "label": "過程", "keywords": ["진행", "거치다", "단계", "겪다", "지나다", "만들어지는", "변화", "발전", "성장", "제작", "준비"], "level": "C"}
+{"word": "과정", "label": "課程", "keywords": ["수업", "강의", "학습", "교육", "이수", "커리큘럼", "수강", "듣다", "배우다", "가르치다"], "level": "C"}
+{"word": "생명", "label": "生命", "level": "C"}
+{"word": "사건", "label": "事件", "level": "C"}
+{"word": "작품", "label": "作品", "level": "C"}
+{"word": "상황", "label": "狀況", "level": "C"}
+{"word": "상태", "label": "狀態", "level": "C"}
+{"word": "당시", "label": "當時", "level": "C"}
+{"word": "현실", "label": "現實", "level": "C"}
+{"word": "기업", "label": "企業", "level": "C"}
+{"word": "선거", "label": "選擧", "level": "C"}
+{"word": "현상", "label": "現象", "level": "C"}
+{"word": "의식", "label": "意識", "keywords": ["잃다", "잃었", "되찾", "돌아오", "혼미", "무의식", "의식불명", "자아", "정신", "깨어나", "흐려지", "선명", "의식하다", "의식적으로"], "level": "C"}
+{"word": "의식", "label": "儀式", "keywords": ["치르", "거행", "전통", "제사", "결혼", "종교", "성대", "엄숙", "절차", "제단", "성스러운", "행사", "예식", "통과의례"], "level": "C"}
+{"word": "형태", "label": "形態", "level": "C"}
+{"word": "작업", "label": "作業", "level": "C"}
+{"word": "기관", "label": "機關", "level": "C"}
+{"word": "입장", "label": "立場", "level": "C"}
+{"word": "영향", "label": "影響", "level": "C"}
+{"word": "단계", "label": "段階", "level": "C"}
+{"word": "교사", "label": "敎師", "level": "C"}
+{"word": "의원", "label": "議員", "level": "C"}
+{"word": "주민", "label": "住民", "level": "C"}
+{"word": "존재", "label": "存在", "level": "C"}
+{"word": "사업", "label": "事業", "level": "B"}
+{"word": "행위", "label": "行爲", "level": "C"}
+{"word": "수준", "label": "水準", "level": "C"}
+{"word": "기능", "label": "機能", "keywords": ["추가", "새로운", "업데이트", "탑재", "지원", "활성화", "설정", "사용", "제공", "있다", "없다", "향상", "개선"], "level": "C"}
+{"word": "기능", "label": "技能", "keywords": ["배우다", "익히다", "숙달", "연습", "훈련", "향상", "발휘", "습득", "장인", "기술자"], "level": "C"}
+{"word": "연극", "label": "演劇", "level": "C"}
+{"word": "노동", "label": "勞動", "level": "C"}
+{"word": "가치", "label": "價値", "level": "C"}
+{"word": "집단", "label": "集團", "level": "C"}
+{"word": "장관", "label": "長官", "level": "C"}
+{"word": "우주", "label": "宇宙", "level": "C"}
+{"word": "시기", "label": "時機", "keywords": ["놓치다", "잡다", "적절한", "알맞은", "타이밍", "기회", "때를", "좋은", "나쁜", "절호의", "최적의", "지금이"], "level": "C"}
+{"word": "시기", "label": "時期", "keywords": ["초기", "중기", "말기", "요즘", "그때", "당시", "기간", "동안", "지나다", "겪다", "힘든", "어려운"], "level": "C"}
+{"word": "농민", "label": "農民", "level": "C"}
+{"word": "자세", "label": "姿勢", "level": "C"}
+{"word": "원인", "label": "原因", "level": "C"}
+{"word": "언어", "label": "言語", "level": "C"}
+{"word": "감독", "label": "監督", "level": "C"}
+{"word": "일단", "label": "一旦", "level": "C"}
+{"word": "조직", "label": "組織", "level": "C"}
+{"word": "사고", "label": "事故", "keywords": ["났어", "났다", "나서", "당했", "크게", "교통", "다쳤", "죽었", "부상", "현장", "신고"], "level": "B"}
+{"word": "사고", "label": "思考", "keywords": ["능력", "방식", "깊은", "논리적", "창의적", "전환", "과정", "체계", "비판적", "하는"], "level": "C"}
+{"word": "인물", "label": "人物", "level": "C"}
+{"word": "무대", "label": "舞臺", "level": "C"}
+{"word": "주장", "label": "主張", "level": "C"}
+{"word": "대책", "label": "對策", "level": "C"}
+{"word": "규모", "label": "規模", "level": "C"}
+{"word": "현장", "label": "現場", "level": "C"}
+{"word": "건설", "label": "建設", "level": "C"}
+{"word": "지식", "label": "知識", "level": "C"}
+{"word": "인류", "label": "人類", "level": "C"}
+{"word": "형식", "label": "形式", "level": "C"}
+{"word": "구성", "label": "構成", "level": "C"}
+{"word": "과연", "label": "果然", "level": "C"}
+{"word": "중앙", "label": "中央", "level": "C"}
+{"word": "평가", "label": "評價", "level": "C"}
+{"word": "삼국", "label": "三國", "level": "C"}
+{"word": "물질", "label": "物質", "level": "C"}
+{"word": "식사", "label": "食事", "level": "A"}
+{"word": "실천", "label": "實踐", "level": "C"}
+{"word": "방안", "label": "方案", "level": "C"}
+{"word": "관계자", "label": "關係者", "level": "C"}
+{"word": "요구", "label": "要求", "level": "C"}
+{"word": "한계", "label": "限界", "level": "C"}
+{"word": "의지", "label": "意志", "level": "C"}
+{"word": "초기", "label": "初期", "level": "C"}
+{"word": "신경", "label": "神經", "level": "C"}
+{"word": "시선", "label": "視線", "level": "C"}
+{"word": "투자", "label": "投資", "level": "C"}
+{"word": "지원", "label": "支援", "level": "C"}
+{"word": "성장", "label": "成長", "level": "C"}
+{"word": "피해", "label": "被害", "level": "C"}
+{"word": "작용", "label": "作用", "level": "C"}
+{"word": "공업", "label": "工業", "level": "C"}
+{"word": "출신", "label": "出身", "level": "C"}
+{"word": "경향", "label": "傾向", "level": "C"}
+{"word": "기록", "label": "記錄", "level": "C"}
+{"word": "반면", "label": "反面", "level": "C"}
+{"word": "특성", "label": "特性", "level": "C"}
+{"word": "교장", "label": "校長", "level": "C"}
+{"word": "입시", "label": "入試", "level": "C"}
+{"word": "업체", "label": "業體", "level": "C"}
+{"word": "국회", "label": "國會", "level": "C"}
+{"word": "세월", "label": "歲月", "level": "C"}
+{"word": "행사", "label": "行事", "keywords": ["개최", "진행", "참석", "참가", "열리다", "기념", "축하", "공식", "행사장", "이벤트", "무대", "초대"], "level": "B"}
+{"word": "행사", "label": "行使", "keywords": ["권리", "권한", "투표", "거부권", "선택권", "발언권", "자유", "의무"], "level": "C"}
+{"word": "거리", "label": "距離", "level": "C"}
+{"word": "부정", "label": "不正", "level": "C"}
+{"word": "사정", "label": "事情", "level": "C"}
+{"word": "도대체", "label": "都大體", "level": "C"}
+{"word": "처리", "label": "處理", "level": "C"}
+{"word": "내부", "label": "內部", "level": "C"}
+{"word": "다소", "label": "多少", "level": "C"}
+{"word": "부담", "label": "負擔", "level": "C"}
+{"word": "위원", "label": "委員", "level": "C"}
+{"word": "법칙", "label": "法則", "level": "C"}
+{"word": "오염", "label": "汚染", "level": "C"}
+{"word": "범죄", "label": "犯罪", "level": "C"}
+{"word": "감각", "label": "感覺", "level": "C"}
+{"word": "기구", "label": "機構", "keywords": ["국제", "유엔", "UN", "정부", "공공", "산하", "소속", "운영", "조직", "체계", "구조", "설립"], "level": "C"}
+{"word": "기구", "label": "器具", "keywords": ["운동", "헬스", "체육", "주방", "조리", "사용", "필요한", "도구", "장비", "용품", "기계", "설치"], "level": "C"}
+{"word": "후보", "label": "候補", "level": "C"}
+{"word": "근거", "label": "根據", "level": "C"}
+{"word": "시각", "label": "視角", "keywords": ["시각으로", "시각에서", "시각적", "의 시각", "시각의 차이", "시각을 달리", "나의 시각", "우리의 시각", "그들의 시각", "다른 시각", "비판적 시각", "새로운 시각"], "level": "C"}
+{"word": "시각", "label": "時刻", "keywords": ["늦은 시각", "이른 시각", "시각까지", "그 시각", "현재 시각", "밤 시각", "자정 시각", "약속 시각", "출발 시각", "도착 시각", "시각을 알리", "시각 표시", "정각", "마감 시각"], "level": "C"}
+{"word": "수단", "label": "手段", "level": "C"}
+{"word": "형성", "label": "形成", "level": "C"}
+{"word": "장면", "label": "場面", "level": "C"}
+{"word": "의사", "label": "醫師", "keywords": ["병원", "환자", "진료", "치료", "선생님", "처방", "수술", "진단", "간호사", "응급실", "외과", "내과"], "level": "A"}
+{"word": "의사", "label": "意思", "keywords": ["표현", "밝히다", "전달", "존중", "확인", "묻다", "없다", "있다", "결정", "반영", "물어보다", "여쭙다"], "level": "C"}
+{"word": "개방", "label": "開放", "level": "C"}
+{"word": "반응", "label": "反應", "level": "C"}
+{"word": "비판", "label": "批判", "level": "C"}
+{"word": "세대", "label": "世代", "level": "C"}
+{"word": "사물", "label": "事物", "level": "B"}
+{"word": "공개", "label": "公開", "level": "C"}
+{"word": "매체", "label": "媒體", "level": "C"}
+{"word": "체험", "label": "體驗", "level": "C"}
+{"word": "구속", "label": "拘束", "level": "C"}
+{"word": "이념", "label": "理念", "level": "C"}
+{"word": "공사", "label": "工事", "level": "B"}
+{"word": "문화재", "label": "文化財", "level": "C"}
+{"word": "이래", "label": "以來", "level": "C"}
+{"word": "사례", "label": "事例", "level": "C"}
+{"word": "평균", "label": "平均", "level": "C"}
+{"word": "훈련", "label": "訓鍊", "level": "C"}
+{"word": "위기", "label": "危機", "level": "C"}
+{"word": "정당", "label": "政黨", "level": "C"}
+{"word": "폭력", "label": "暴力", "level": "C"}
+{"word": "혹시", "label": "或是", "level": "C"}
+{"word": "절차", "label": "節次", "level": "C"}
+{"word": "권리", "label": "權利", "level": "C"}
+{"word": "자원", "label": "資源", "level": "C"}
+{"word": "물체", "label": "物體", "level": "C"}
+{"word": "시위", "label": "示威", "level": "C"}
+{"word": "견해", "label": "見解", "level": "C"}
+{"word": "농사", "label": "農事", "level": "B"}
+{"word": "안정", "label": "安定", "level": "C"}
+{"word": "소재", "label": "素材", "level": "C"}
+{"word": "전망", "label": "展望", "level": "C"}
+{"word": "결론", "label": "結論", "level": "C"}
+{"word": "자녀", "label": "子女", "level": "C"}
+{"word": "판결", "label": "判決", "level": "C"}
+{"word": "소유", "label": "所有", "level": "C"}
+{"word": "부문", "label": "部門", "level": "C"}
+{"word": "규정", "label": "規定", "level": "C"}
+{"word": "개선", "label": "改善", "level": "C"}
+{"word": "신화", "label": "神話", "level": "C"}
+{"word": "범위", "label": "範圍", "level": "C"}
+{"word": "철학", "label": "哲學", "level": "C"}
+{"word": "백성", "label": "百姓", "level": "C"}
+{"word": "군사", "label": "軍事", "keywords": ["작전", "전략", "훈련", "기밀", "동맹", "분계선", "협력", "정보", "시설", "전문가", "개입"], "level": "C"}
+{"word": "군사", "label": "軍士", "keywords": ["병사", "이끌고", "거느리고", "파견", "모집", "배치", "수천"], "level": "C"}
+{"word": "지적", "label": "指摘", "keywords": ["지적을 받", "지적받", "지적을 당", "지적 사항", "지적한 바", "문제점을 지적", "지적했", "지적되", "잘못을 지적", "오류를 지적", "지적을 하", "날카로운 지적"], "level": "C"}
+{"word": "예산", "label": "豫算", "level": "C"}
+{"word": "우려", "label": "憂慮", "level": "C"}
+{"word": "참여", "label": "參與", "level": "C"}
+{"word": "단위", "label": "單位", "level": "C"}
+{"word": "소득", "label": "所得", "level": "C"}
+{"word": "수도", "label": "首都", "level": "C"}
+{"word": "수요", "label": "需要", "level": "C"}
+{"word": "위원장", "label": "委員長", "level": "C"}
+{"word": "의도", "label": "意圖", "level": "C"}
+{"word": "대개", "label": "大槪", "level": "C"}
+{"word": "외부", "label": "外部", "level": "C"}
+{"word": "조미료", "label": "調味料", "level": "C"}
+{"word": "법률", "label": "法律", "level": "C"}
+{"word": "진리", "label": "眞理", "level": "C"}
+{"word": "공급", "label": "供給", "level": "C"}
+{"word": "동료", "label": "同僚", "level": "C"}
+{"word": "균형", "label": "均衡", "level": "C"}
+{"word": "사무실", "label": "事務室", "level": "A"}
+{"word": "접근", "label": "接近", "level": "C"}
+{"word": "개성", "label": "個性", "level": "C"}
+{"word": "핵심", "label": "核心", "level": "C"}
+{"word": "후반", "label": "後半", "level": "C"}
+{"word": "동작", "label": "動作", "level": "C"}
+{"word": "중세", "label": "中世", "level": "C"}
+{"word": "통합", "label": "統合", "level": "C"}
+{"word": "양식", "label": "樣式", "keywords": ["서식", "형식", "포맷", "작성", "제출", "신청", "문서", "표준", "방식", "디자인", "패턴"], "level": "C"}
+{"word": "양식", "label": "洋食", "keywords": ["한식", "중식", "일식", "음식", "레스토랑", "메뉴", "요리", "코스", "스테이크", "파스타", "맛집"], "level": "C"}
+{"word": "주식", "label": "株式", "level": "C"}
+{"word": "상식", "label": "常識", "level": "C"}
+{"word": "상표", "label": "商標", "level": "C"}
+{"word": "민주화", "label": "民主化", "level": "C"}
+{"word": "보도", "label": "報道", "level": "C"}
+{"word": "실시", "label": "實施", "level": "C"}
+{"word": "운명", "label": "運命", "level": "C"}
+{"word": "재정", "label": "財政", "level": "C"}
+{"word": "학자", "label": "學者", "level": "C"}
+{"word": "대규모", "label": "大規模", "level": "C"}
+{"word": "민간", "label": "民間", "level": "C"}
+{"word": "법원", "label": "法院", "level": "C"}
+{"word": "사실상", "label": "事實上", "level": "C"}
+{"word": "지대", "label": "地帶", "level": "C"}
+{"word": "용어", "label": "用語", "level": "C"}
+{"word": "지위", "label": "地位", "level": "C"}
+{"word": "식량", "label": "食糧", "level": "C"}
+{"word": "실험", "label": "實驗", "level": "C"}
+{"word": "용기", "label": "勇氣", "keywords": ["내다", "내서", "내어", "없어", "부족", "필요", "있어", "갖고", "가지고", "내야", "잃지", "잃어"], "level": "C"}
+{"word": "용기", "label": "容器", "keywords": ["플라스틱", "유리", "밀폐", "재활용", "담다", "담아", "뚜껑", "그릇", "보관", "일회용"], "level": "C"}
+{"word": "수석", "label": "首席", "level": "C"}
+{"word": "제사", "label": "祭祀", "level": "C"}
+{"word": "지혜", "label": "智慧", "level": "C"}
+{"word": "가령", "label": "假令", "level": "C"}
+{"word": "토대", "label": "土臺", "level": "C"}
+{"word": "여론", "label": "輿論", "level": "C"}
+{"word": "의복", "label": "衣服", "level": "C"}
+{"word": "체조", "label": "體操", "level": "C"}
+{"word": "화제", "label": "話題", "level": "C"}
+{"word": "공격", "label": "攻擊", "level": "C"}
+{"word": "물가", "label": "物價", "level": "C"}
+{"word": "민주주의", "label": "民主主義", "level": "C"}
+{"word": "의문", "label": "疑問", "level": "C"}
+{"word": "압력", "label": "壓力", "level": "C"}
+{"word": "증권", "label": "證券", "level": "C"}
+{"word": "직후", "label": "直後", "level": "C"}
+{"word": "선진국", "label": "先進國", "level": "C"}
+{"word": "재판", "label": "裁判", "level": "C"}
+{"word": "제자", "label": "弟子", "level": "C"}
+{"word": "회복", "label": "回復", "level": "C"}
+{"word": "구역", "label": "區域", "level": "C"}
+{"word": "대응", "label": "對應", "level": "C"}
+{"word": "소비", "label": "消費", "level": "C"}
+{"word": "심장", "label": "心臟", "level": "C"}
+{"word": "중소기업", "label": "中小企業", "level": "C"}
+{"word": "진실", "label": "眞實", "level": "C"}
+{"word": "필자", "label": "筆者", "level": "C"}
+{"word": "협력", "label": "協力", "level": "C"}
+{"word": "계층", "label": "階層", "level": "C"}
+{"word": "담당", "label": "擔當", "level": "C"}
+{"word": "민주", "label": "民主", "level": "C"}
+{"word": "필요성", "label": "必要性", "level": "C"}
+{"word": "부위", "label": "部位", "level": "C"}
+{"word": "지시", "label": "指示", "level": "C"}
+{"word": "무기", "label": "武器", "level": "C"}
+{"word": "일종", "label": "一種", "level": "C"}
+{"word": "처지", "label": "處地", "level": "C"}
+{"word": "형편", "label": "形便", "level": "C"}
+{"word": "본질", "label": "本質", "level": "C"}
+{"word": "신분", "label": "身分", "level": "C"}
+{"word": "증거", "label": "證據", "level": "C"}
+{"word": "실정", "label": "實情", "level": "C"}
+{"word": "영양", "label": "營養", "level": "C"}
+{"word": "육체", "label": "肉體", "level": "C"}
+{"word": "대기", "label": "大氣", "level": "C"}
+{"word": "독립", "label": "獨立", "level": "C"}
+{"word": "간부", "label": "幹部", "level": "C"}
+{"word": "관념", "label": "觀念", "level": "C"}
+{"word": "도입", "label": "導入", "level": "C"}
+{"word": "통제", "label": "統制", "level": "C"}
+{"word": "소속", "label": "所屬", "level": "C"}
+{"word": "제작", "label": "製作", "level": "C"}
+{"word": "추진", "label": "推進", "level": "C"}
+{"word": "선장", "label": "船長", "level": "C"}
+{"word": "시점", "label": "時點", "level": "C"}
+{"word": "세계관", "label": "世界觀", "level": "C"}
+{"word": "경쟁력", "label": "競爭力", "level": "C"}
+{"word": "문자", "label": "文字", "level": "C"}
+{"word": "위주", "label": "爲主", "level": "C"}
+{"word": "전환", "label": "轉換", "level": "C"}
+{"word": "지경", "label": "地境", "level": "C"}
+{"word": "진행", "label": "進行", "level": "C"}
+{"word": "통증", "label": "痛症", "level": "C"}
+{"word": "하천", "label": "河川", "level": "C"}
+{"word": "화학", "label": "化學", "level": "C"}
+{"word": "남부", "label": "南部", "level": "C"}
+{"word": "연기자", "label": "演技者", "level": "C"}
+{"word": "별도", "label": "別途", "level": "C"}
+{"word": "비극", "label": "悲劇", "level": "C"}
+{"word": "다방", "label": "茶房", "level": "C"}
+{"word": "인연", "label": "因緣", "level": "C"}
+{"word": "일행", "label": "一行", "level": "C"}
+{"word": "지식인", "label": "知識人", "level": "C"}
+{"word": "호흡", "label": "呼吸", "level": "C"}
+{"word": "근본", "label": "根本", "level": "C"}
+{"word": "기후", "label": "氣候", "level": "C"}
+{"word": "심정", "label": "心情", "level": "C"}
+{"word": "형사", "label": "刑事", "level": "C"}
+{"word": "경계", "label": "境界", "level": "C"}
+{"word": "공식", "label": "公式", "level": "C"}
+{"word": "명예", "label": "名譽", "level": "C"}
+{"word": "침묵", "label": "沈默", "level": "C"}
+{"word": "표면", "label": "表面", "level": "C"}
+{"word": "부대", "label": "部隊", "level": "C"}
+{"word": "실체", "label": "實體", "level": "C"}
+{"word": "증가", "label": "增加", "level": "C"}
+{"word": "출연", "label": "出演", "level": "C"}
+{"word": "후기", "label": "後期", "level": "C"}
+{"word": "목사", "label": "牧師", "level": "B"}
+{"word": "비중", "label": "比重", "level": "C"}
+{"word": "전개", "label": "展開", "level": "C"}
+{"word": "접촉", "label": "接觸", "level": "C"}
+{"word": "계곡", "label": "溪谷", "level": "C"}
+{"word": "정치권", "label": "政治權", "level": "C"}
+{"word": "처녀", "label": "處女", "level": "C"}
+{"word": "영상", "label": "映像", "keywords": ["보다", "찍다", "촬영", "화면", "영상미", "영상 편집", "영상 제작", "뮤직비디오", "티저", "유튜브", "업로드", "공개", "화질", "영상 속", "영상으로", "영상을", "영상이", "4K", "HD"], "level": "C"}
+{"word": "영상", "label": "零上", "keywords": ["온도", "기온", "영하", "섭씨", "날씨", "추위", "영상으로", "영상권", "영상 몇 도"], "level": "B"}
+{"word": "운전사", "label": "運轉士", "level": "C"}
+{"word": "차별", "label": "差別", "level": "C"}
+{"word": "구분", "label": "區分", "level": "C"}
+{"word": "분노", "label": "憤怒", "level": "C"}
+{"word": "소위", "label": "所謂", "level": "C"}
+{"word": "의무", "label": "義務", "level": "C"}
+{"word": "설치", "label": "設置", "level": "C"}
+{"word": "업종", "label": "業種", "level": "C"}
+{"word": "연출", "label": "演出", "level": "C"}
+{"word": "국제화", "label": "國際化", "level": "C"}
+{"word": "인격", "label": "人格", "level": "C"}
+{"word": "품목", "label": "品目", "level": "C"}
+{"word": "비난", "label": "非難", "level": "C"}
+{"word": "위협", "label": "威脅", "level": "C"}
+{"word": "지지", "label": "支持", "keywords": ["응원", "후보", "정책", "정당", "성원", "여론", "지지율", "지지자", "지지해", "지지했", "지지하", "지지를", "지지합", "지지받", "지지세"], "level": "C"}
+{"word": "경고", "label": "警告", "level": "C"}
+{"word": "성명", "label": "聲明", "level": "C"}
+{"word": "수십", "label": "數十", "level": "C"}
+{"word": "품질", "label": "品質", "level": "C"}
+{"word": "회견", "label": "會見", "level": "C"}
+{"word": "고전", "label": "古典", "level": "C"}
+{"word": "사설", "label": "社說", "level": "C"}
+{"word": "승리", "label": "勝利", "level": "C"}
+{"word": "좌우", "label": "左右", "level": "C"}
+{"word": "의학", "label": "醫學", "level": "C"}
+{"word": "창조", "label": "創造", "level": "C"}
+{"word": "홍보", "label": "弘報", "level": "C"}
+{"word": "대량", "label": "大量", "level": "C"}
+{"word": "동행", "label": "同行", "level": "C"}
+{"word": "특수", "label": "特殊", "level": "C"}
+{"word": "호기심", "label": "好奇心", "level": "C"}
+{"word": "기획", "label": "企劃", "level": "C"}
+{"word": "본성", "label": "本性", "level": "C"}
+{"word": "장비", "label": "裝備", "level": "C"}
+{"word": "정치인", "label": "政治人", "level": "C"}
+{"word": "처벌", "label": "處罰", "level": "C"}
+{"word": "검토", "label": "檢討", "level": "C"}
+{"word": "기법", "label": "技法", "level": "C"}
+{"word": "살인", "label": "殺人", "level": "C"}
+{"word": "성질", "label": "性質", "level": "C"}
+{"word": "자판", "label": "字板", "level": "C"}
+{"word": "적용", "label": "適用", "level": "C"}
+{"word": "중반", "label": "中盤", "level": "C"}
+{"word": "무리", "label": "無理", "level": "C"}
+{"word": "정면", "label": "正面", "level": "C"}
+{"word": "개국", "label": "個國", "level": "C"}
+{"word": "근원", "label": "根源", "level": "C"}
+{"word": "사회주의", "label": "社會主義", "level": "C"}
+{"word": "총리", "label": "總理", "level": "C"}
+{"word": "대출", "label": "貸出", "level": "C"}
+{"word": "소유자", "label": "所有者", "level": "C"}
+{"word": "액수", "label": "額數", "level": "C"}
+{"word": "직전", "label": "直前", "level": "C"}
+{"word": "대륙", "label": "大陸", "level": "C"}
+{"word": "범인", "label": "犯人", "level": "C"}
+{"word": "변동", "label": "變動", "level": "C"}
+{"word": "손해", "label": "損害", "level": "C"}
+{"word": "자존심", "label": "自尊心", "level": "C"}
+{"word": "증권사", "label": "證券社", "level": "C"}
+{"word": "초원", "label": "草原", "level": "C"}
+{"word": "최종", "label": "最終", "level": "C"}
+{"word": "등장", "label": "登場", "level": "C"}
+{"word": "생물", "label": "生物", "level": "C"}
+{"word": "소음", "label": "騷音", "level": "C"}
+{"word": "중부", "label": "中部", "level": "C"}
+{"word": "항의", "label": "抗議", "level": "C"}
+{"word": "해당", "label": "該當", "level": "C"}
+{"word": "확보", "label": "確保", "level": "C"}
+{"word": "환경오염", "label": "環境汚染", "level": "C"}
+{"word": "가치관", "label": "價値觀", "level": "C"}
+{"word": "기원전", "label": "紀元前", "level": "C"}
+{"word": "기타", "label": "其他", "keywords": ["기타 등등", "기타 사항", "기타 비용", "기타 문의", "그 외", "포함", "항목", "참고", "비고", "기타 의견", "나머지"], "level": "C"}
+{"word": "기타", "label": "GUITAR", "level": "B"}
+{"word": "긴급", "label": "緊急", "level": "C"}
+{"word": "무려", "label": "無慮", "level": "C"}
+{"word": "실태", "label": "實態", "level": "C"}
+{"word": "애정", "label": "愛情", "level": "C"}
+{"word": "정성", "label": "精誠", "level": "C"}
+{"word": "제약", "label": "制約", "level": "C"}
+{"word": "추가", "label": "追加", "level": "C"}
+{"word": "강의", "label": "講義", "level": "C"}
+{"word": "동포", "label": "同胞", "level": "C"}
+{"word": "원고", "label": "原稿", "level": "C"}
+{"word": "지출", "label": "支出", "level": "C"}
+{"word": "계좌", "label": "計座", "level": "C"}
+{"word": "말기", "label": "末期", "level": "C"}
+{"word": "문서", "label": "文書", "level": "C"}
+{"word": "실습", "label": "實習", "level": "C"}
+{"word": "자율", "label": "自律", "level": "C"}
+{"word": "천장", "label": "天障", "level": "C"}
+{"word": "향상", "label": "向上", "level": "C"}
+{"word": "대합실", "label": "待合室", "level": "C"}
+{"word": "매장", "label": "賣場", "level": "C"}
+{"word": "명칭", "label": "名稱", "level": "C"}
+{"word": "인체", "label": "人體", "level": "C"}
+{"word": "질병", "label": "疾病", "level": "C"}
+{"word": "체력", "label": "體力", "level": "C"}
+{"word": "각기", "label": "各其", "level": "C"}
+{"word": "관찰", "label": "觀察", "level": "C"}
+{"word": "귀신", "label": "鬼神", "level": "C"}
+{"word": "대가", "label": "代價", "level": "C"}
+{"word": "완전", "label": "完全", "level": "C"}
+{"word": "최대한", "label": "最大限", "level": "C"}
+{"word": "휴식", "label": "休息", "level": "C"}
+{"word": "기기", "label": "機器", "level": "C"}
+{"word": "농부", "label": "農夫", "level": "C"}
+{"word": "상상력", "label": "想像力", "level": "C"}
+{"word": "영업", "label": "營業", "level": "C"}
+{"word": "예방", "label": "豫防", "level": "C"}
+{"word": "완성", "label": "完成", "level": "C"}
+{"word": "자연환경", "label": "自然環境", "level": "C"}
+{"word": "학부모", "label": "學父母", "level": "C"}
+{"word": "원장", "label": "院長", "level": "C"}
+{"word": "유물", "label": "遺物", "level": "C"}
+{"word": "정비", "label": "整備", "level": "C"}
+{"word": "주의", "label": "注意", "level": "C"}
+{"word": "통계", "label": "統計", "level": "C"}
+{"word": "피해자", "label": "被害者", "level": "C"}
+{"word": "학용품", "label": "學用品", "level": "C"}
+{"word": "등등", "label": "等等", "level": "C"}
+{"word": "방지", "label": "防止", "level": "C"}
+{"word": "보장", "label": "保障", "level": "C"}
+{"word": "음성", "label": "音聲", "level": "C"}
+{"word": "장식", "label": "裝飾", "level": "C"}
+{"word": "풍습", "label": "風習", "level": "C"}
+{"word": "감옥", "label": "監獄", "level": "C"}
+{"word": "광장", "label": "廣場", "level": "C"}
+{"word": "두뇌", "label": "頭腦", "level": "C"}
+{"word": "물리학", "label": "物理學", "level": "C"}
+{"word": "북부", "label": "北部", "level": "C"}
+{"word": "분리", "label": "分離", "level": "C"}
+{"word": "상당", "label": "相當", "level": "C"}
+{"word": "오해", "label": "誤解", "level": "C"}
+{"word": "청춘", "label": "靑春", "level": "C"}
+{"word": "초반", "label": "初盤", "level": "C"}
+{"word": "학번", "label": "學番", "level": "C"}
+{"word": "허가", "label": "許可", "level": "C"}
+{"word": "가장", "label": "家長", "level": "C"}
+{"word": "곡식", "label": "穀食", "level": "C"}
+{"word": "부품", "label": "部品", "level": "C"}
+{"word": "상담", "label": "相談", "level": "C"}
+{"word": "서부", "label": "西部", "level": "C"}
+{"word": "속담", "label": "俗談", "level": "C"}
+{"word": "시중", "label": "市中", "level": "C"}
+{"word": "심사", "label": "審査", "level": "C"}
+{"word": "의욕", "label": "意欲", "level": "C"}
+{"word": "일반인", "label": "一般人", "level": "C"}
+{"word": "정기", "label": "定期", "level": "C"}
+{"word": "제의", "label": "提議", "level": "C"}
+{"word": "화장", "label": "化粧", "level": "C"}
+{"word": "교통사고", "label": "交通事故", "level": "B"}
+{"word": "사방", "label": "四方", "level": "C"}
+{"word": "실현", "label": "實現", "level": "C"}
+{"word": "연예인", "label": "演藝人", "level": "C"}
+{"word": "투표", "label": "投票", "level": "C"}
+{"word": "관습", "label": "慣習", "level": "C"}
+{"word": "광경", "label": "光景", "level": "C"}
+{"word": "명의", "label": "名義", "level": "C"}
+{"word": "분량", "label": "分量", "level": "C"}
+{"word": "승진", "label": "昇進", "level": "C"}
+{"word": "해안", "label": "海岸", "level": "C"}
+{"word": "흑인", "label": "黑人", "level": "C"}
+{"word": "근로", "label": "勤勞", "level": "C"}
+{"word": "부회장", "label": "副會長", "level": "C"}
+{"word": "경력", "label": "經歷", "level": "C"}
+{"word": "공중", "label": "空中", "level": "C"}
+{"word": "공해", "label": "公害", "level": "C"}
+{"word": "대다수", "label": "大多數", "level": "C"}
+{"word": "무료", "label": "無料", "level": "C"}
+{"word": "일자", "label": "日子", "level": "C"}
+{"word": "다행", "label": "多幸", "level": "C"}
+{"word": "동의", "label": "同意", "level": "C"}
+{"word": "비명", "label": "悲鳴", "level": "C"}
+{"word": "임무", "label": "任務", "level": "C"}
+{"word": "전용", "label": "專用", "level": "C"}
+{"word": "확정", "label": "確定", "level": "C"}
+{"word": "가상", "label": "假想", "level": "C"}
+{"word": "간혹", "label": "間或", "level": "C"}
+{"word": "면적", "label": "面積", "level": "C"}
+{"word": "반성", "label": "反省", "level": "C"}
+{"word": "보상", "label": "補償", "level": "C"}
+{"word": "서민", "label": "庶民", "level": "C"}
+{"word": "소수", "label": "少數", "level": "C"}
+{"word": "용도", "label": "用途", "level": "C"}
+{"word": "의심", "label": "疑心", "level": "C"}
+{"word": "조정", "label": "調整", "level": "C"}
+{"word": "확장", "label": "擴張", "level": "C"}
+{"word": "건조", "label": "乾燥", "level": "C"}
+{"word": "도덕", "label": "道德", "level": "C"}
+{"word": "동부", "label": "東部", "level": "C"}
+{"word": "사무소", "label": "事務所", "level": "C"}
+{"word": "상인", "label": "商人", "level": "C"}
+{"word": "소원", "label": "所願", "level": "C"}
+{"word": "유적", "label": "遺跡", "level": "C"}
+{"word": "일생", "label": "一生", "level": "C"}
+{"word": "정보화", "label": "情報化", "level": "C"}
+{"word": "창작", "label": "創作", "level": "C"}
+{"word": "축소", "label": "縮小", "level": "C"}
+{"word": "취향", "label": "趣向", "level": "C"}
+{"word": "학급", "label": "學級", "level": "C"}
+{"word": "해군", "label": "海軍", "level": "C"}
+{"word": "간판", "label": "看板", "level": "C"}
+{"word": "비행", "label": "飛行", "keywords": ["비행기", "하늘", "비행사", "조종사", "이륙", "착륙", "비행장", "항공", "날개", "비행운", "우주", "고도"], "level": "C"}
+{"word": "비행", "label": "非行", "keywords": ["청소년", "학생", "저지르다", "일탈", "탈선", "소년", "가출", "범죄", "선도", "비행을 저지르다", "불량", "방황"], "level": "C"}
+{"word": "수명", "label": "壽命", "level": "C"}
+{"word": "예감", "label": "豫感", "level": "C"}
+{"word": "음식물", "label": "飮食物", "level": "C"}
+{"word": "자신감", "label": "自信感", "level": "C"}
+{"word": "죄인", "label": "罪人", "level": "C"}
+{"word": "쾌감", "label": "快感", "level": "C"}
+{"word": "탄생", "label": "誕生", "level": "C"}
+{"word": "하필", "label": "何必", "level": "C"}
+{"word": "활용", "label": "活用", "level": "C"}
+{"word": "거액", "label": "巨額", "level": "C"}
+{"word": "교훈", "label": "敎訓", "level": "C"}
+{"word": "단편", "label": "短篇", "level": "C"}
+{"word": "선진", "label": "先進", "level": "C"}
+{"word": "신규", "label": "新規", "level": "C"}
+{"word": "심판", "label": "審判", "level": "C"}
+{"word": "이사장", "label": "理事長", "level": "C"}
+{"word": "제안", "label": "提案", "level": "C"}
+{"word": "진급", "label": "進級", "level": "C"}
+{"word": "표준", "label": "標準", "level": "C"}
+{"word": "항구", "label": "港口", "level": "C"}
+{"word": "허용", "label": "許容", "level": "C"}
+{"word": "공군", "label": "空軍", "level": "C"}
+{"word": "기술자", "label": "技術者", "level": "C"}
+{"word": "도전", "label": "挑戰", "level": "C"}
+{"word": "보조", "label": "補助", "level": "C"}
+{"word": "수면", "label": "睡眠", "level": "C"}
+{"word": "수천", "label": "數千", "level": "C"}
+{"word": "승부", "label": "勝負", "level": "C"}
+{"word": "신념", "label": "信念", "level": "C"}
+{"word": "여간", "label": "如干", "level": "C"}
+{"word": "영향력", "label": "影響力", "level": "C"}
+{"word": "이내", "label": "以內", "level": "C"}
+{"word": "재능", "label": "才能", "level": "C"}
+{"word": "파출소", "label": "派出所", "level": "C"}
+{"word": "한문", "label": "漢文", "level": "C"}
+{"word": "결승", "label": "決勝", "level": "C"}
+{"word": "공공", "label": "公共", "level": "C"}
+{"word": "교양", "label": "敎養", "level": "C"}
+{"word": "국왕", "label": "國王", "level": "C"}
+{"word": "극복", "label": "克服", "level": "C"}
+{"word": "냉동", "label": "冷凍", "level": "C"}
+{"word": "승객", "label": "乘客", "level": "C"}
+{"word": "외모", "label": "外貌", "level": "C"}
+{"word": "인공", "label": "人工", "level": "C"}
+{"word": "전반", "label": "全般", "level": "C"}
+{"word": "학술", "label": "學術", "level": "C"}
+{"word": "화재", "label": "火災", "level": "C"}
+{"word": "간격", "label": "間隔", "level": "C"}
+{"word": "노선", "label": "路線", "level": "C"}
+{"word": "대사", "label": "臺詞", "keywords": ["연기", "배우", "촬영", "리허설", "NG", "촬영장", "드라마", "영화", "대본", "암기", "까먹다", "외우다", "넘기다", "치다"], "level": "C"}
+{"word": "대사", "label": "大使", "keywords": ["홍보", "브랜드", "임명", "위촉", "외교", "대사관", "주한", "주미", "특명전권", "명예", "한류", "글로벌", "앰버서더"], "level": "C"}
+{"word": "봉사", "label": "奉仕", "level": "C"}
+{"word": "부서", "label": "部署", "level": "C"}
+{"word": "신인", "label": "新人", "level": "C"}
+{"word": "악몽", "label": "惡夢", "level": "C"}
+{"word": "안내", "label": "案內", "level": "C"}
+{"word": "열정", "label": "熱情", "level": "C"}
+{"word": "제공", "label": "提供", "level": "C"}
+{"word": "참가", "label": "參加", "level": "C"}
+{"word": "충돌", "label": "衝突", "level": "C"}
+{"word": "통로", "label": "通路", "level": "C"}
+{"word": "해소", "label": "解消", "level": "C"}
+{"word": "현대인", "label": "現代人", "level": "C"}
+{"word": "혜택", "label": "惠澤", "level": "C"}
+{"word": "등록증", "label": "登錄證", "level": "C"}
+{"word": "방해", "label": "妨害", "level": "C"}
+{"word": "본인", "label": "本人", "level": "C"}
+{"word": "상점", "label": "商店", "level": "C"}
+{"word": "수백", "label": "數百", "level": "C"}
+{"word": "실장", "label": "室長", "level": "C"}
+{"word": "이중", "label": "二重", "level": "C"}
+{"word": "착각", "label": "錯覺", "level": "C"}
+{"word": "친정", "label": "親庭", "level": "C"}
+{"word": "개별", "label": "個別", "level": "C"}
+{"word": "기독교", "label": "基督敎", "level": "C"}
+{"word": "목록", "label": "目錄", "level": "C"}
+{"word": "별명", "label": "別名", "level": "C"}
+{"word": "보전", "label": "保全", "level": "C"}
+{"word": "우정", "label": "友情", "level": "C"}
+{"word": "음식점", "label": "飮食店", "level": "C"}
+{"word": "참조", "label": "參照", "level": "C"}
+{"word": "가입", "label": "加入", "level": "C"}
+{"word": "교체", "label": "交替", "level": "C"}
+{"word": "상대성", "label": "相對性", "level": "C"}
+{"word": "설문", "label": "設問", "level": "C"}
+{"word": "인하", "label": "引下", "level": "C"}
+{"word": "작성", "label": "作成", "level": "C"}
+{"word": "전달", "label": "傳達", "level": "C"}
+{"word": "전시회", "label": "展示會", "level": "C"}
+{"word": "정치학", "label": "政治學", "level": "C"}
+{"word": "주문", "label": "注文", "keywords": ["배달", "메뉴", "시키다", "음식", "커피", "치킨", "피자", "결제", "카드", "계산", "주세요", "할게요"], "level": "C"}
+{"word": "주문", "label": "呪文", "keywords": ["마법", "외우다", "걸다", "마녀", "마법사", "저주", "해제", "주술", "마력", "영창"], "level": "C"}
+{"word": "가사", "label": "歌詞", "level": "C"}
+{"word": "가입자", "label": "加入者", "level": "C"}
+{"word": "구별", "label": "區別", "level": "C"}
+{"word": "본부", "label": "本部", "level": "C"}
+{"word": "소용", "label": "所用", "level": "C"}
+{"word": "순식간", "label": "瞬息間", "level": "C"}
+{"word": "시도", "label": "試圖", "level": "C"}
+{"word": "시집", "label": "詩集", "keywords": ["시인", "시를 쓰", "시 한 편", "출간", "출판사", "서점", "책장", "표지", "서문", "헌정", "낭독", "시집을 내", "한 권"], "level": "C"}
+{"word": "시집", "label": "媤-", "level": "B"}
+{"word": "약점", "label": "弱點", "level": "C"}
+{"word": "예비", "label": "豫備", "level": "C"}
+{"word": "이력서", "label": "履歷書", "level": "C"}
+{"word": "주년", "label": "周年", "level": "C"}
+{"word": "중심지", "label": "中心地", "level": "C"}
+{"word": "초청", "label": "招請", "level": "C"}
+{"word": "출판사", "label": "出版社", "level": "C"}
+{"word": "탁자", "label": "卓子", "level": "C"}
+{"word": "풍속", "label": "風俗", "level": "C"}
+{"word": "행운", "label": "幸運", "level": "C"}
+{"word": "간섭", "label": "干涉", "level": "C"}
+{"word": "갈증", "label": "渴症", "level": "C"}
+{"word": "기원", "label": "起源", "level": "C"}
+{"word": "난리", "label": "亂離", "level": "C"}
+{"word": "보존", "label": "保存", "level": "C"}
+{"word": "상관", "label": "相關", "level": "C"}
+{"word": "열기", "label": "熱氣", "level": "C"}
+{"word": "일치", "label": "一致", "level": "C"}
+{"word": "재생", "label": "再生", "level": "C"}
+{"word": "철학자", "label": "哲學者", "level": "C"}
+{"word": "통화", "label": "通話", "keywords": ["전화", "통화중", "통화 연결", "통화 종료", "통화 중", "통화하다", "통화 품질", "영상통화", "음성통화", "국제통화", "통화 내역", "통화 시간"], "level": "C"}
+{"word": "통화", "label": "通貨", "keywords": ["달러", "유로", "환율", "기축통화", "외환", "통화정책", "통화량", "통화 가치", "통화 단위", "통화 스왑"], "level": "C"}
+{"word": "기념", "label": "記念", "level": "C"}
+{"word": "민속", "label": "民俗", "level": "C"}
+{"word": "입대", "label": "入隊", "level": "C"}
+{"word": "적성", "label": "適性", "level": "C"}
+{"word": "차이점", "label": "差異點", "level": "C"}
+{"word": "철도", "label": "鐵道", "level": "C"}
+{"word": "총각", "label": "總角", "level": "C"}
+{"word": "홍수", "label": "洪水", "level": "C"}
+{"word": "간접", "label": "間接", "level": "C"}
+{"word": "결심", "label": "決心", "level": "C"}
+{"word": "교직", "label": "敎職", "level": "C"}
+{"word": "기숙사", "label": "寄宿舍", "level": "A"}
+{"word": "단독", "label": "單獨", "level": "C"}
+{"word": "생기", "label": "生氣", "level": "C"}
+{"word": "서적", "label": "書籍", "level": "C"}
+{"word": "소화", "label": "消化", "level": "C"}
+{"word": "수험생", "label": "受驗生", "level": "C"}
+{"word": "신세대", "label": "新世代", "level": "C"}
+{"word": "연구원", "label": "硏究員", "level": "C"}
+{"word": "위성", "label": "衛星", "level": "C"}
+{"word": "자살", "label": "自殺", "level": "C"}
+{"word": "제시", "label": "提示", "level": "C"}
+{"word": "타락", "label": "墮落", "level": "C"}
+{"word": "회관", "label": "會館", "level": "C"}
+{"word": "공연장", "label": "公演場", "level": "C"}
+{"word": "국적", "label": "國籍", "level": "C"}
+{"word": "근래", "label": "近來", "level": "C"}
+{"word": "망원경", "label": "望遠鏡", "level": "C"}
+{"word": "모범", "label": "模範", "level": "C"}
+{"word": "상류", "label": "上流", "level": "C"}
+{"word": "소규모", "label": "小規模", "level": "C"}
+{"word": "시야", "label": "視野", "level": "C"}
+{"word": "왕자", "label": "王子", "level": "C"}
+{"word": "전후", "label": "前後", "level": "C"}
+{"word": "치아", "label": "齒牙", "level": "C"}
+{"word": "편의", "label": "便宜", "level": "C"}
+{"word": "폐지", "label": "廢止", "level": "C"}
+{"word": "해설", "label": "解說", "level": "C"}
+{"word": "흑백", "label": "黑白", "level": "C"}
+{"word": "경비", "label": "經費", "level": "C"}
+{"word": "경제력", "label": "經濟力", "level": "C"}
+{"word": "담당자", "label": "擔當者", "level": "C"}
+{"word": "답변", "label": "答辯", "level": "C"}
+{"word": "대비", "label": "對備", "level": "C"}
+{"word": "대체", "label": "大體", "level": "C"}
+{"word": "도심", "label": "都心", "level": "C"}
+{"word": "만족", "label": "滿足", "level": "C"}
+{"word": "미혼", "label": "未婚", "level": "C"}
+{"word": "방송사", "label": "放送社", "level": "C"}
+{"word": "사표", "label": "辭表", "level": "C"}
+{"word": "생방송", "label": "生放送", "level": "C"}
+{"word": "자정", "label": "子正", "level": "C"}
+{"word": "최후", "label": "最後", "level": "C"}
+{"word": "취재", "label": "取材", "level": "C"}
+{"word": "토론회", "label": "討論會", "level": "C"}
+{"word": "변경", "label": "變更", "level": "C"}
+{"word": "상당수", "label": "相當數", "level": "C"}
+{"word": "손실", "label": "損失", "level": "C"}
+{"word": "운행", "label": "運行", "level": "C"}
+{"word": "인간성", "label": "人間性", "level": "C"}
+{"word": "전시", "label": "展示", "level": "C"}
+{"word": "중년", "label": "中年", "level": "C"}
+{"word": "포함", "label": "包含", "level": "C"}
+{"word": "감소", "label": "減少", "level": "C"}
+{"word": "기여", "label": "寄與", "level": "C"}
+{"word": "기호", "label": "記號", "level": "C"}
+{"word": "낭비", "label": "浪費", "level": "C"}
+{"word": "대략", "label": "大略", "level": "C"}
+{"word": "보관", "label": "保管", "level": "C"}
+{"word": "사상", "label": "史上", "level": "C"}
+{"word": "사춘기", "label": "思春期", "level": "C"}
+{"word": "상반기", "label": "上半期", "level": "C"}
+{"word": "선전", "label": "宣傳", "level": "C"}
+{"word": "수필", "label": "隨筆", "level": "C"}
+{"word": "신설", "label": "新設", "level": "C"}
+{"word": "실감", "label": "實感", "level": "C"}
+{"word": "실망", "label": "失望", "level": "C"}
+{"word": "점검", "label": "點檢", "level": "C"}
+{"word": "조기", "label": "早期", "level": "C"}
+{"word": "중순", "label": "中旬", "level": "C"}
+{"word": "지각", "label": "知覺", "level": "C"}
+{"word": "직선", "label": "直線", "level": "C"}
+{"word": "학위", "label": "學位", "level": "C"}
+{"word": "가로등", "label": "街路燈", "level": "C"}
+{"word": "개개인", "label": "個個人", "level": "C"}
+{"word": "고집", "label": "固執", "level": "C"}
+{"word": "대접", "label": "待接", "level": "C"}
+{"word": "변명", "label": "辨明", "level": "C"}
+{"word": "부상", "label": "負傷", "level": "C"}
+{"word": "선원", "label": "船員", "level": "C"}
+{"word": "설사", "label": "設使", "level": "C"}
+{"word": "영웅", "label": "英雄", "level": "C"}
+{"word": "전설", "label": "傳說", "level": "C"}
+{"word": "주사", "label": "注射", "level": "B"}
+{"word": "취업", "label": "就業", "level": "C"}
+{"word": "표시", "label": "表示", "keywords": ["감사", "감사함", "우정", "마음을 표시", "의사 표시", "사랑을 표시", "고마움", "표시를 하", "감정을 표시", "표시했", "의사를 표시", "존경을 표시", "성의 표시"], "level": "C"}
+{"word": "표시", "label": "標示", "keywords": ["화면에 표시", "표시되", "표시됨", "표시판", "표시등", "표시가 되", "가격 표시", "금지 표시", "방향 표시", "경고 표시", "위치 표시", "지도에 표시", "도로 표시"], "level": "C"}
+{"word": "하반기", "label": "下半期", "level": "C"}
+{"word": "해답", "label": "解答", "level": "C"}
+{"word": "흥분", "label": "興奮", "level": "C"}
+{"word": "감수성", "label": "感受性", "level": "C"}
+{"word": "단순", "label": "單純", "level": "C"}
+{"word": "면담", "label": "面談", "level": "C"}
+{"word": "모집", "label": "募集", "level": "C"}
+{"word": "비상", "label": "非常", "level": "C"}
+{"word": "사업자", "label": "事業者", "level": "C"}
+{"word": "상대편", "label": "相對便", "level": "C"}
+{"word": "소망", "label": "所望", "level": "C"}
+{"word": "연장", "label": "延長", "level": "C"}
+{"word": "예선", "label": "豫選", "level": "C"}
+{"word": "자부심", "label": "自負心", "level": "C"}
+{"word": "장차", "label": "將次", "level": "C"}
+{"word": "정신과", "label": "精神科", "level": "C"}
+{"word": "조절", "label": "調節", "level": "C"}
+{"word": "주거", "label": "住居", "level": "C"}
+{"word": "편견", "label": "偏見", "level": "C"}
+{"word": "활기", "label": "活氣", "level": "C"}
+{"word": "강사", "label": "講師", "level": "C"}
+{"word": "강수량", "label": "降水量", "level": "C"}
+{"word": "교대", "label": "交代", "level": "C"}
+{"word": "구청", "label": "區廳", "level": "C"}
+{"word": "국내외", "label": "國內外", "level": "C"}
+{"word": "기성", "label": "旣成", "level": "C"}
+{"word": "농장", "label": "農場", "level": "C"}
+{"word": "부재", "label": "不在", "level": "C"}
+{"word": "사망", "label": "死亡", "level": "C"}
+{"word": "성경", "label": "聖經", "level": "C"}
+{"word": "야간", "label": "夜間", "level": "C"}
+{"word": "인간관계", "label": "人間關係", "level": "C"}
+{"word": "장기간", "label": "長期間", "level": "C"}
+{"word": "전선", "label": "戰線", "level": "C"}
+{"word": "정지", "label": "停止", "level": "C"}
+{"word": "조명", "label": "照明", "level": "C"}
+{"word": "중단", "label": "中斷", "level": "C"}
+{"word": "차선", "label": "車線", "level": "C"}
+{"word": "특수성", "label": "特殊性", "level": "C"}
+{"word": "항공기", "label": "航空機", "level": "C"}
+{"word": "각오", "label": "覺悟", "level": "C"}
+{"word": "경제학", "label": "經濟學", "level": "C"}
+{"word": "관심사", "label": "關心事", "level": "C"}
+{"word": "국사", "label": "國史", "level": "C"}
+{"word": "극작가", "label": "劇作家", "level": "C"}
+{"word": "기적", "label": "奇跡", "level": "C"}
+{"word": "동서", "label": "東西", "level": "C"}
+{"word": "명령어", "label": "命令語", "level": "C"}
+{"word": "변신", "label": "變身", "level": "C"}
+{"word": "부친", "label": "父親", "level": "C"}
+{"word": "사무", "label": "事務", "level": "B"}
+{"word": "순위", "label": "順位", "level": "C"}
+{"word": "암시", "label": "暗示", "level": "C"}
+{"word": "연주", "label": "演奏", "level": "C"}
+{"word": "음주", "label": "飮酒", "level": "C"}
+{"word": "이별", "label": "離別", "level": "C"}
+{"word": "인재", "label": "人材", "level": "C"}
+{"word": "인종", "label": "人種", "level": "C"}
+{"word": "중계방송", "label": "中繼放送", "level": "C"}
+{"word": "중독", "label": "中毒", "level": "C"}
+{"word": "지급", "label": "支給", "level": "C"}
+{"word": "차창", "label": "車窓", "level": "C"}
+{"word": "출발점", "label": "出發點", "level": "C"}
+{"word": "출판", "label": "出版", "level": "C"}
+{"word": "판사", "label": "判事", "level": "C"}
+{"word": "확신", "label": "確信", "level": "C"}
+{"word": "기성세대", "label": "旣成世代", "level": "C"}
+{"word": "남북", "label": "南北", "level": "C"}
+{"word": "만점", "label": "滿點", "level": "C"}
+{"word": "보수", "label": "保守", "keywords": ["진보", "성향", "정치", "세력", "우파", "좌파", "이념", "진영", "정당", "태도", "전통", "가치관"], "level": "C"}
+{"word": "보수", "label": "補修", "keywords": ["공사", "수리", "작업", "비용", "시설", "건물", "도로", "하자", "보강", "공사비", "예산"], "level": "C"}
+{"word": "보안", "label": "保安", "level": "C"}
+{"word": "시일", "label": "時日", "level": "C"}
+{"word": "시합", "label": "試合", "level": "C"}
+{"word": "신제품", "label": "新製品", "level": "C"}
+{"word": "이해관계", "label": "利害關係", "level": "C"}
+{"word": "일대", "label": "一大", "level": "C"}
+{"word": "입력", "label": "入力", "level": "C"}
+{"word": "자연현상", "label": "自然現象", "level": "C"}
+{"word": "최신", "label": "最新", "level": "C"}
+{"word": "현관문", "label": "玄關門", "level": "C"}
+{"word": "당분간", "label": "當分間", "level": "C"}
+{"word": "배치", "label": "配置", "level": "C"}
+{"word": "백인", "label": "白人", "level": "C"}
+{"word": "본사", "label": "本社", "level": "C"}
+{"word": "서양인", "label": "西洋人", "level": "C"}
+{"word": "소지품", "label": "所持品", "level": "C"}
+{"word": "여가", "label": "餘暇", "level": "C"}
+{"word": "이해", "label": "利害", "keywords": ["이해관계", "이해득실", "이해충돌", "이해 충돌", "이해상충", "이해당사자", "이해 당사자", "이해타산"], "level": "C"}
+{"word": "이해", "label": "理解", "keywords": ["이해가", "이해를", "이해하", "이해해", "이해했", "이해할", "이해되", "이해돼", "이해도", "이해력", "이해시", "이해심", "이해 못", "이해 안"], "level": "B"}
+{"word": "진로", "label": "進路", "level": "C"}
+{"word": "진행자", "label": "進行者", "level": "C"}
+{"word": "책임감", "label": "責任感", "level": "C"}
+{"word": "체온", "label": "體溫", "level": "C"}
+{"word": "통과", "label": "通過", "level": "C"}
+{"word": "포장마차", "label": "布帳馬車", "level": "C"}
+{"word": "항공", "label": "航空", "level": "C"}
+{"word": "회전", "label": "回轉", "level": "C"}
+{"word": "명단", "label": "名單", "level": "C"}
+{"word": "문구", "label": "文句", "level": "C"}
+{"word": "미만", "label": "未滿", "level": "C"}
+{"word": "백색", "label": "白色", "level": "C"}
+{"word": "사무직", "label": "事務職", "level": "C"}
+{"word": "소질", "label": "素質", "level": "C"}
+{"word": "식생활", "label": "食生活", "level": "C"}
+{"word": "연구실", "label": "硏究室", "level": "C"}
+{"word": "의류", "label": "衣類", "level": "C"}
+{"word": "적응", "label": "適應", "level": "C"}
+{"word": "가정교사", "label": "家庭敎師", "level": "C"}
+{"word": "감사", "label": "感謝", "level": "A"}
+{"word": "교육자", "label": "敎育者", "level": "C"}
+{"word": "교재", "label": "敎材", "level": "C"}
+{"word": "무궁화", "label": "無窮花", "level": "C"}
+{"word": "사회생활", "label": "社會生活", "level": "C"}
+{"word": "위로", "label": "慰勞", "level": "C"}
+{"word": "자격증", "label": "資格證", "level": "C"}
+{"word": "화장지", "label": "化粧紙", "level": "C"}
+{"word": "도망", "label": "逃亡", "level": "C"}
+{"word": "방면", "label": "方面", "level": "C"}
+{"word": "사회학", "label": "社會學", "level": "C"}
+{"word": "재활용품", "label": "再活用品", "level": "C"}
+{"word": "정반대", "label": "正反對", "level": "C"}
+{"word": "진동", "label": "振動", "level": "C"}
+{"word": "추천", "label": "推薦", "level": "C"}
+{"word": "학점", "label": "學點", "level": "C"}
+{"word": "대강", "label": "大綱", "level": "C"}
+{"word": "서명", "label": "署名", "level": "C"}
+{"word": "원서", "label": "願書", "level": "C"}
+{"word": "장례", "label": "葬禮", "level": "C"}
+{"word": "지진", "label": "地震", "level": "C"}
+{"word": "참석자", "label": "參席者", "level": "C"}
+{"word": "창구", "label": "窓口", "level": "C"}
+{"word": "최저", "label": "最低", "level": "C"}
+{"word": "필수", "label": "必須", "level": "C"}
+{"word": "횟수", "label": "回數", "level": "C"}
+{"word": "가능", "label": "可能", "level": "C"}
+{"word": "긴장감", "label": "緊張感", "level": "C"}
+{"word": "인쇄", "label": "印刷", "level": "C"}
+{"word": "교복", "label": "校服", "level": "C"}
+{"word": "무관심", "label": "無關心", "level": "C"}
+{"word": "위법", "label": "違法", "level": "C"}
+{"word": "음력", "label": "陰曆", "level": "C"}
+{"word": "전문직", "label": "專門職", "level": "C"}
+{"word": "제출", "label": "提出", "level": "C"}
+{"word": "채점", "label": "採點", "level": "C"}
+{"word": "타자기", "label": "打字機", "level": "C"}
+{"word": "효도", "label": "孝道", "level": "C"}
+{"word": "간호사", "label": "看護師", "level": "A"}
+{"word": "관람객", "label": "觀覽客", "level": "C"}
+{"word": "귀가", "label": "歸家", "level": "C"}
+{"word": "병실", "label": "病室", "level": "C"}
+{"word": "비행장", "label": "飛行場", "level": "C"}
+{"word": "습기", "label": "濕氣", "level": "C"}
+{"word": "예보", "label": "豫報", "level": "C"}
+{"word": "위험성", "label": "危險性", "level": "C"}
+{"word": "재학", "label": "在學", "level": "C"}
+{"word": "직장인", "label": "職場人", "level": "C"}
+{"word": "진심", "label": "眞心", "level": "C"}
+{"word": "천국", "label": "天國", "level": "C"}
+{"word": "학과", "label": "學科", "level": "C"}
+{"word": "후회", "label": "後悔", "level": "C"}
+{"word": "공통점", "label": "共通點", "level": "C"}
+{"word": "과외", "label": "課外", "level": "C"}
+{"word": "교내", "label": "校內", "level": "C"}
+{"word": "불법", "label": "佛法", "keywords": ["수행", "깨달음", "중생", "부처님", "승려", "스님", "사찰", "공양", "참선", "염불", "법문"], "level": "C"}
+{"word": "불법", "label": "不法", "keywords": ["행위", "단속", "적발", "체포", "처벌", "금지", "신고", "벌금", "위반", "수사", "경찰", "범죄"], "level": "C"}
+{"word": "사업가", "label": "事業家", "level": "C"}
+{"word": "신청서", "label": "申請書", "level": "C"}
+{"word": "옥상", "label": "屋上", "level": "C"}
+{"word": "전시장", "label": "展示場", "level": "C"}
+{"word": "절약", "label": "節約", "level": "C"}
+{"word": "정오", "label": "正午", "level": "C"}
+{"word": "즉석", "label": "卽席", "level": "C"}
+{"word": "차차", "label": "次次", "level": "C"}
+{"word": "추측", "label": "推測", "level": "C"}
+{"word": "충고", "label": "忠告", "level": "C"}
+{"word": "간호", "label": "看護", "level": "C"}
+{"word": "대입", "label": "大入", "level": "C"}
+{"word": "동화책", "label": "童話冊", "level": "C"}
+{"word": "배우자", "label": "配偶者", "level": "C"}
+{"word": "수만", "label": "數萬", "level": "C"}
+{"word": "수입품", "label": "輸入品", "level": "C"}
+{"word": "식기", "label": "食器", "level": "C"}
+{"word": "안부", "label": "安否", "level": "C"}
+{"word": "양주", "label": "洋酒", "level": "C"}
+{"word": "용서", "label": "容恕", "level": "C"}
+{"word": "우편", "label": "郵便", "level": "C"}
+{"word": "정장", "label": "正裝", "level": "C"}
+{"word": "진통", "label": "陣痛", "level": "C"}
+{"word": "참석", "label": "參席", "level": "C"}
+{"word": "최고급", "label": "最高級", "level": "C"}
+{"word": "최상", "label": "最上", "level": "C"}
+{"word": "최악", "label": "最惡", "level": "C"}
+{"word": "출국", "label": "出國", "level": "C"}
+{"word": "가로수", "label": "街路樹", "level": "C"}
+{"word": "공주", "label": "公主", "level": "C"}
+{"word": "식욕", "label": "食慾", "level": "C"}
+{"word": "유적지", "label": "遺跡地", "level": "C"}
+{"word": "입사", "label": "入社", "level": "C"}
+{"word": "재활용", "label": "再活用", "level": "C"}
+{"word": "학력", "label": "學歷", "level": "C"}
+{"word": "공통", "label": "共通", "level": "C"}
+{"word": "근교", "label": "近郊", "level": "C"}
+{"word": "다양성", "label": "多樣性", "level": "C"}
+{"word": "대상자", "label": "對象者", "level": "C"}
+{"word": "비만", "label": "肥滿", "level": "C"}
+{"word": "사회자", "label": "司會者", "level": "C"}
+{"word": "왕비", "label": "王妃", "level": "C"}
+{"word": "지폐", "label": "紙幣", "level": "C"}
+{"word": "출퇴근", "label": "出退勤", "level": "C"}
+{"word": "통역", "label": "通譯", "level": "C"}
+{"word": "기업인", "label": "企業人", "level": "C"}
+{"word": "반대편", "label": "反對便", "level": "C"}
+{"word": "약수", "label": "藥水", "level": "C"}
+{"word": "약품", "label": "藥品", "level": "C"}
+{"word": "양보", "label": "讓步", "level": "C"}
+{"word": "천재", "label": "天才", "level": "C"}
+{"word": "피곤", "label": "疲困", "level": "C"}
+{"word": "학비", "label": "學費", "level": "C"}
+{"word": "효자", "label": "孝子", "level": "C"}
+{"word": "강변", "label": "江邊", "level": "C"}
+{"word": "교시", "label": "校時", "level": "C"}
+{"word": "만세", "label": "萬歲", "level": "C"}
+{"word": "면접", "label": "面接", "level": "C"}
+{"word": "번지", "label": "番地", "level": "C"}
+{"word": "사립", "label": "私立", "level": "C"}
+{"word": "사생활", "label": "私生活", "level": "C"}
+{"word": "생활수준", "label": "生活水準", "level": "C"}
+{"word": "성당", "label": "聖堂", "level": "C"}
+{"word": "숙녀", "label": "淑女", "level": "C"}
+{"word": "외제", "label": "外製", "level": "C"}
+{"word": "음반", "label": "音盤", "level": "C"}
+{"word": "장례식", "label": "葬禮式", "level": "C"}
+{"word": "재수", "label": "財數", "level": "C"}
+{"word": "전구", "label": "電球", "level": "C"}
+{"word": "전문점", "label": "專門店", "level": "C"}
+{"word": "전통문화", "label": "傳統文化", "level": "C"}
+{"word": "찬성", "label": "贊成", "level": "C"}
+{"word": "토론자", "label": "討論者", "level": "C"}
+{"word": "평상시", "label": "平常時", "level": "C"}
+{"word": "학교생활", "label": "學校生活", "level": "C"}
+{"word": "해물", "label": "海物", "level": "C"}
+{"word": "관람", "label": "觀覽", "level": "C"}
+{"word": "교외", "label": "郊外", "level": "C"}
+{"word": "교육비", "label": "敎育費", "level": "C"}
+{"word": "난방", "label": "暖房", "level": "C"}
+{"word": "내용물", "label": "內容物", "level": "C"}
+{"word": "매번", "label": "每番", "level": "C"}
+{"word": "생활용품", "label": "生活用品", "level": "C"}
+{"word": "식료품", "label": "食料品", "level": "C"}
+{"word": "이민", "label": "移民", "level": "C"}
+{"word": "이성", "label": "異性", "keywords": ["친구", "사귀", "만나", "호감", "매력", "끌리", "남자", "여자", "연애", "데이트", "소개팅", "외모"], "level": "C"}
+{"word": "이성", "label": "理性", "keywords": ["감정", "잃다", "찾다", "지키다", "판단", "이성적", "냉정", "생각", "분별", "억제"], "level": "B"}
+{"word": "지능", "label": "知能", "level": "C"}
+{"word": "특급", "label": "特級", "level": "C"}
+{"word": "해수욕장", "label": "海水浴場", "level": "C"}
+{"word": "호실", "label": "號室", "level": "C"}
+{"word": "내과", "label": "內科", "level": "C"}
+{"word": "문법", "label": "文法", "level": "C"}
+{"word": "생활비", "label": "生活費", "level": "C"}
+{"word": "탁구", "label": "卓球", "level": "C"}
+{"word": "장모", "label": "丈母", "level": "C"}
+{"word": "고궁", "label": "古宮", "level": "C"}
+{"word": "분홍색", "label": "粉紅色", "level": "C"}
+{"word": "초순", "label": "初旬", "level": "C"}
+{"word": "하순", "label": "下旬", "level": "C"}
+{"word": "기혼", "label": "旣婚", "level": "C"}
+{"word": "도장", "label": "圖章", "level": "C"}
+{"word": "퇴원", "label": "退院", "level": "C"}
+{"word": "기념품", "label": "記念品", "level": "C"}
+{"word": "장인", "label": "丈人", "level": "C"}
+{"word": "동서남북", "label": "東西南北", "level": "C"}
+{"word": "입국", "label": "入國", "level": "C"}
+{"word": "체육관", "label": "體育館", "level": "C"}
+{"word": "최소", "label": "最小", "level": "C"}
+{"word": "국제선", "label": "國際線", "level": "C"}
+{"word": "동양인", "label": "東洋人", "level": "C"}
+{"word": "안과", "label": "眼科", "level": "C"}
+{"word": "결석", "label": "缺席", "level": "C"}
+{"word": "독감", "label": "毒感", "level": "C"}
+{"word": "연두색", "label": "軟豆色", "level": "C"}
+{"word": "온돌", "label": "溫突", "level": "C"}
+{"word": "출입국", "label": "出入國", "level": "C"}
+{"word": "국내선", "label": "國內線", "level": "C"}
+{"word": "야구장", "label": "野球場", "level": "C"}
+{"word": "냉방", "label": "冷房", "level": "C"}
+{"word": "색연필", "label": "色鉛筆", "level": "C"}
+{"word": "소아과", "label": "小兒科", "level": "C"}
+{"word": "양력", "label": "陽曆", "level": "C"}
+{"word": "복사기", "label": "複寫機", "level": "C"}
+{"word": "기념일", "label": "記念日", "level": "C"}
+{"word": "식품점", "label": "食品店", "level": "C"}
+{"word": "약혼녀", "label": "約婚女", "level": "C"}
+{"word": "예습", "label": "豫習", "level": "C"}
+{"word": "분필", "label": "粉筆", "level": "C"}
+{"word": "약혼자", "label": "約婚者", "level": "C"}
+{"word": "외과", "label": "外科", "level": "C"}
+{"word": "편의점", "label": "便宜店", "level": "C"}
+{"word": "미용실", "label": "美容室", "level": "C"}
+{"word": "초등학생", "label": "初等學生", "level": "C"}
+{"word": "퍼센트", "label": "PERCENT", "level": "A"}
+{"word": "커피", "label": "COFFEE", "level": "A"}
+{"word": "버스", "label": "BUS", "level": "A"}
+{"word": "달러", "label": "DOLLAR", "level": "A"}
+{"word": "미터", "label": "METER", "level": "A"}
+{"word": "아파트", "label": "APARTMENT", "level": "A"}
+{"word": "게임", "label": "GAME", "level": "A"}
+{"word": "그룹", "label": "GROUP", "level": "B"}
+{"word": "아나운서", "label": "ANNOUNCER", "level": "B"}
+{"word": "뉴스", "label": "NEWS", "level": "A"}
+{"word": "텔레비전", "label": "TELEVISION", "level": "A"}
+{"word": "센티미터", "label": "CENTIMETER", "level": "A"}
+{"word": "티브이", "label": "TV", "level": "A"}
+{"word": "이미지", "label": "IMAGE", "level": "B"}
+{"word": "에너지", "label": "ENERGY", "level": "B"}
+{"word": "드라마", "label": "DRAMA", "level": "B"}
+{"word": "소프트웨어", "label": "SOFTWARE", "level": "C"}
+{"word": "스트레스", "label": "STRESS", "level": "A"}
+{"word": "시리즈", "label": "SERIES", "level": "B"}
+{"word": "그램", "label": "GRAM", "level": "B"}
+{"word": "라디오", "label": "RADIO", "level": "A"}
+{"word": "시스템", "label": "SYSTEM", "level": "C"}
+{"word": "스타", "label": "STAR", "level": "B"}
+{"word": "스포츠", "label": "SPORTS", "level": "A"}
+{"word": "프로", "label": "PROFESSIONAL", "level": "B"}
+{"word": "프로", "label": "PROGRAM", "level": "B"}
+{"word": "밀리미터", "label": "MILLIMETER", "level": "B"}
+{"word": "택시", "label": "TAXI", "level": "A"}
+{"word": "모델", "label": "MODEL", "level": "B"}
+{"word": "비디오", "label": "VIDEO", "level": "A"}
+{"word": "킬로미터", "label": "KILOMETER", "level": "B"}
+{"word": "치즈", "label": "CHEESE", "level": "B"}
+{"word": "가스", "label": "GAS", "level": "B"}
+{"word": "카드", "label": "CARD", "level": "A"}
+{"word": "스타일", "label": "STYLE", "level": "B"}
+{"word": "코드", "label": "CODE", "level": "C"}
+{"word": "카메라", "label": "CAMERA", "level": "A"}
+{"word": "코너", "label": "CORNER", "level": "B"}
+{"word": "인터넷", "label": "INTERNET", "level": "B"}
+{"word": "호텔", "label": "HOTEL", "level": "A"}
+{"word": "텍스트", "label": "TEXT", "level": "C"}
+{"word": "서클", "label": "CIRCLE", "level": "C"}
+{"word": "아이디어", "label": "IDEA", "level": "C"}
+{"word": "미디어", "label": "MEDIA", "level": "B"}
+{"word": "테이블", "label": "TABLE", "level": "A"}
+{"word": "소스", "label": "SAUCE", "level": "B"}
+{"word": "탤런트", "label": "TALENT", "level": "B"}
+{"word": "킬로그램", "label": "KILOGRAM", "level": "B"}
+{"word": "콤플렉스", "label": "COMPLEX", "level": "B"}
+{"word": "피시", "label": "PC", "level": "B"}
+{"word": "리듬", "label": "RHYTHM", "level": "B"}
+{"word": "모니터", "label": "MONITOR", "level": "B"}
+{"word": "샌드위치", "label": "SANDWICH", "level": "A"}
+{"word": "비닐", "label": "VINYL", "level": "B"}
+{"word": "테이프", "label": "TAPE", "level": "B"}
+{"word": "디스크", "label": "DISK", "level": "C"}
+{"word": "코스", "label": "COURSE", "level": "C"}
+{"word": "파일", "label": "FILE", "level": "B"}
+{"word": "트럭", "label": "TRUCK", "level": "C"}
+{"word": "버터", "label": "BUTTER", "level": "B"}
+{"word": "토마토", "label": "TOMATO", "level": "B"}
+{"word": "하드웨어", "label": "HARDWARE", "level": "C"}
+{"word": "메시지", "label": "MESSAGE", "level": "B"}
+{"word": "스튜디오", "label": "STUDIO", "level": "C"}
+{"word": "리그", "label": "LEAGUE", "level": "C"}
+{"word": "마이크", "label": "MIKE", "level": "C"}
+{"word": "바이올린", "label": "VIOLIN", "level": "B"}
+{"word": "시즌", "label": "SEASON", "level": "C"}
+{"word": "시멘트", "label": "CEMENT", "level": "C"}
+{"word": "소파", "label": "SOFA", "level": "A"}
+{"word": "센터", "label": "CENTER", "level": "B"}
+{"word": "오렌지", "label": "ORANGE", "level": "A"}
+{"word": "오페라", "label": "OPERA", "level": "C"}
+{"word": "재즈", "label": "JAZZ", "level": "C"}
+{"word": "인터뷰", "label": "INTERVIEW", "level": "B"}
+{"word": "타입", "label": "TYPE", "level": "C"}
+{"word": "스위치", "label": "SWITCH", "level": "C"}
+{"word": "미스", "label": "MISS", "level": "C"}
+{"word": "크림", "label": "CREAM", "level": "C"}
+{"word": "피아노", "label": "PIANO", "level": "A"}
+{"word": "미사일", "label": "MISSILE", "level": "C"}
+{"word": "컬러", "label": "COLOR", "level": "C"}
+{"word": "매너", "label": "MANNER", "level": "C"}
+{"word": "캠페인", "label": "CAMPAIGN", "level": "C"}
+{"word": "미팅", "label": "MEETING", "level": "B"}
+{"word": "보너스", "label": "BONUS", "level": "C"}
+{"word": "엘리베이터", "label": "ELEVATOR", "level": "B"}
+{"word": "파티", "label": "PARTY", "level": "A"}
+{"word": "마크", "label": "MARK", "level": "C"}
+{"word": "메뉴", "label": "MENU", "level": "A"}
+{"word": "테러", "label": "TERROR", "level": "C"}
+{"word": "시나리오", "label": "SCENARIO", "level": "C"}
+{"word": "엔진", "label": "ENGINE", "level": "C"}
+{"word": "테니스", "label": "TENNIS", "level": "A"}
+{"word": "포스터", "label": "POSTER", "level": "B"}
+{"word": "가이드", "label": "GUIDE", "level": "B"}
+{"word": "라인", "label": "LINE", "level": "C"}
+{"word": "렌즈", "label": "LENS", "level": "B"}
+{"word": "알루미늄", "label": "ALUMINIUM", "level": "C"}
+{"word": "웨이터", "label": "WAITER", "level": "B"}
+{"word": "코치", "label": "COACH", "level": "C"}
+{"word": "패션", "label": "FASHION", "level": "B"}
+{"word": "프린터", "label": "PRINTER", "level": "C"}
+{"word": "피디", "label": "PD", "level": "C"}
+{"word": "채널", "label": "CHANNEL", "level": "B"}
+{"word": "세트", "label": "SET", "level": "C"}
+{"word": "주스", "label": "JUICE", "level": "A"}
+{"word": "콜라", "label": "COLA", "level": "A"}
+{"word": "플라스틱", "label": "PLASTIC", "level": "B"}
+{"word": "데이트", "label": "DATE", "level": "C"}
+{"word": "라운드", "label": "ROUND", "level": "C"}
+{"word": "골프", "label": "GOLF", "level": "B"}
+{"word": "브랜드", "label": "BRAND", "level": "C"}
+{"word": "클럽", "label": "CLUB", "level": "C"}
+{"word": "키스", "label": "KISS", "level": "C"}
+{"word": "로봇", "label": "ROBOT", "level": "C"}
+{"word": "세미나", "label": "SEMINAR", "level": "C"}
+{"word": "챔피언", "label": "CHAMPION", "level": "B"}
+{"word": "캐릭터", "label": "CHARACTER", "level": "C"}
+{"word": "커튼", "label": "CURTAIN", "level": "B"}
+{"word": "비타민", "label": "VITAMIN", "level": "B"}
+{"word": "빌딩", "label": "BUILDING", "level": "B"}
+{"word": "잠바", "label": "JUMPER", "level": "C"}
+{"word": "필름", "label": "FILM", "level": "B"}
+{"word": "시디롬", "label": "CD-ROM", "level": "C"}
+{"word": "유머", "label": "HUMOR", "level": "C"}
+{"word": "핸드백", "label": "HANDBAG", "level": "C"}
+{"word": "햄버거", "label": "HAMBURGER", "level": "A"}
+{"word": "바이러스", "label": "VIRUS", "level": "C"}
+{"word": "슈퍼마켓", "label": "SUPERMARKET", "level": "A"}
+{"word": "미니", "label": "MINI", "level": "C"}
+{"word": "벤치", "label": "BENCH", "level": "C"}
+{"word": "스웨터", "label": "SWEATER", "level": "B"}
+{"word": "넥타이", "label": "NECKTIE", "level": "A"}
+{"word": "라이터", "label": "LIGHTER", "level": "B"}
+{"word": "코미디", "label": "COMEDY", "level": "C"}
+{"word": "아스팔트", "label": "ASPHALT", "level": "C"}
+{"word": "알코올", "label": "ALCOHOL", "level": "C"}
+{"word": "액세서리", "label": "ACCESSORY", "level": "B"}
+{"word": "에어컨", "label": "AIR CONDITIONER", "level": "A"}
+{"word": "조깅", "label": "JOGGING", "level": "C"}
+{"word": "캠퍼스", "label": "CAMPUS", "level": "B"}
+{"word": "터널", "label": "TUNNEL", "level": "B"}
+{"word": "메모", "label": "MEMO", "level": "B"}
+{"word": "팬티", "label": "PANTIES", "level": "B"}
+{"word": "포인트", "label": "POINT", "level": "C"}
+{"word": "포크", "label": "FORK", "level": "C"}
+{"word": "레몬", "label": "LEMON", "level": "B"}
+{"word": "마라톤", "label": "MARATHON", "level": "C"}
+{"word": "매스컴", "label": "MASS COMMUNICATION", "level": "C"}
+{"word": "바나나", "label": "BANANA", "level": "A"}
+{"word": "블라우스", "label": "BLOUSE", "level": "B"}
+{"word": "앨범", "label": "ALBUM", "level": "C"}
+{"word": "팩시밀리", "label": "FACSIMILE", "level": "C"}
+{"word": "노트", "label": "NOTE", "level": "A"}
+{"word": "초콜릿", "label": "CHOCOLATE", "level": "A"}
+{"word": "터미널", "label": "TERMINAL", "level": "B"}
+{"word": "마사지", "label": "MASSAGE", "level": "B"}
+{"word": "박스", "label": "BOX", "level": "B"}
+{"word": "벨트", "label": "BELT", "level": "B"}
+{"word": "온라인", "label": "ON-LINE", "level": "C"}
+{"word": "홈페이지", "label": "HOMEPAGE", "level": "B"}
+{"word": "가톨릭", "label": "CATHOLIC", "level": "C"}
+{"word": "그래픽", "label": "GRAPHIC", "level": "C"}
+{"word": "레이저", "label": "LASER", "level": "C"}
+{"word": "배드민턴", "label": "BADMINTON", "level": "B"}
+{"word": "버튼", "label": "BUTTON", "level": "B"}
+{"word": "샤워", "label": "SHOWER", "level": "A"}
+{"word": "오븐", "label": "OVEN", "level": "B"}
+{"word": "와인", "label": "WINE", "level": "B"}
+{"word": "테스트", "label": "TEST", "level": "B"}
+{"word": "레저", "label": "LEISURE", "level": "C"}
+{"word": "로터리", "label": "ROTARY", "level": "C"}
+{"word": "소시지", "label": "SAUSAGE", "level": "B"}
+{"word": "쇼핑", "label": "SHOPPING", "level": "A"}
+{"word": "스케줄", "label": "SCHEDULE", "level": "B"}
+{"word": "스키", "label": "SKI", "level": "A"}
+{"word": "코트", "label": "COURT", "level": "C"}
+{"word": "라켓", "label": "RACKET", "level": "C"}
+{"word": "리터", "label": "LITER", "level": "C"}
+{"word": "볼펜", "label": "BALL PEN", "level": "A"}
+{"word": "카레", "label": "CURRY", "level": "B"}
+{"word": "컨디션", "label": "CONDITION", "level": "C"}
+{"word": "코스모스", "label": "COSMOS", "level": "C"}
+{"word": "킬로", "label": "KILO", "level": "B"}
+{"word": "티셔츠", "label": "T-SHIRTS", "level": "B"}
+{"word": "페인트", "label": "PAINT", "level": "C"}
+{"word": "디자이너", "label": "DESIGNER", "level": "B"}
+{"word": "라이벌", "label": "RIVAL", "level": "C"}
+{"word": "섹시하다", "label": "SEXY-", "level": "C"}
+{"word": "오피스텔", "label": "OFFICE HOTEL", "level": "B"}
+{"word": "와이셔츠", "label": "WHITE SHIRTS", "level": "C"}
+{"word": "원피스", "label": "ONE-PIECE", "level": "B"}
+{"word": "콘서트", "label": "CONCERT", "level": "B"}
+{"word": "핸드폰", "label": "HAND PHONE", "level": "A"}
+{"word": "볼링", "label": "BOWLING", "level": "C"}
+{"word": "다이어트", "label": "DIET", "level": "B"}
+{"word": "아이스크림", "label": "ICE-CREAM", "level": "A"}
+{"word": "스케이트", "label": "SKATE", "level": "B"}
+{"word": "클래식", "label": "CLASSIC", "level": "C"}
+{"word": "팝송", "label": "POP SONG", "level": "C"}
+{"word": "팩스", "label": "FAX", "level": "C"}
+{"word": "메일", "label": "MAIL", "level": "B"}
+{"word": "케첩", "label": "KETCHUP", "level": "C"}
+{"word": "대왕", "label": "大王", "type": "고유명사"}
+{"word": "다양", "label": "多樣"}

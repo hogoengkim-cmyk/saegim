@@ -1,0 +1,241 @@
+{"_meta": {"layer": "낱말 뜻(영어·베트남어)", "version": "v2026.12.09", "license": "CC BY-SA 2.0 KR (https://creativecommons.org/licenses/by-sa/2.0/kr/)", "sources": ["국립국어원 한국어기초사전(https://krdict.korean.go.kr), CC BY-SA 2.0 KR — 대역어", "새김자막(Saegim) — 대역어 중 하나를 AI 두 모델이 따로 골라 같을 때만 채택"], "description": "dict-hun-en/vi.js 의 WORD_EN·WORD_VI. 한국어기초사전 대역어에서 고른 낱말 단위 뜻.", "rows": 240, "generated_from_commit": "ea10d158c7d93d7607429f52c89557ed8bb04921"}}
+{"word": "가능", "label": "可能", "en": "possible"}
+{"word": "가로등", "label": "街路燈", "en": "streetlamp", "vi": "đèn đường"}
+{"word": "가면", "label": "假面", "en": "mask", "vi": "mặt nạ"}
+{"word": "가식", "label": "假飾", "en": "fake", "vi": "giả tạo"}
+{"word": "가족", "label": "家族", "en": "family", "vi": "gia đình"}
+{"word": "가치", "label": "價値", "en": "value"}
+{"word": "간단", "label": "簡單", "en": "simple"}
+{"word": "갈증", "label": "渴症", "en": "thirst"}
+{"word": "감각", "label": "感覺", "en": "sense"}
+{"word": "감정", "label": "感情", "vi": "cảm xúc"}
+{"word": "거대", "label": "巨大", "en": "huge", "vi": "to lớn"}
+{"word": "거부", "label": "拒否", "vi": "từ chối"}
+{"word": "거절", "label": "拒絕", "vi": "từ chối"}
+{"word": "결말", "label": "結末", "en": "ending", "vi": "phần kết thúc"}
+{"word": "경계선", "label": "境界線", "en": "boundary", "vi": "ranh giới"}
+{"word": "계절", "label": "季節", "en": "season", "vi": "mùa"}
+{"word": "계획", "label": "計劃", "en": "plan"}
+{"word": "고민", "label": "苦悶", "en": "worry", "vi": "lo lắng"}
+{"word": "고백", "label": "告白", "en": "confession", "vi": "thổ lộ"}
+{"word": "고생", "label": "苦生", "en": "hardship", "vi": "vất vả"}
+{"word": "고장", "label": "故障", "vi": "hư hỏng"}
+{"word": "고통", "label": "苦痛", "en": "pain"}
+{"word": "공간", "label": "空間", "en": "space"}
+{"word": "공기", "label": "空氣", "en": "air"}
+{"word": "공허", "label": "空虛", "en": "empty"}
+{"word": "과감", "label": "果敢", "en": "bold", "vi": "quả cảm"}
+{"word": "과거", "label": "過去", "en": "past"}
+{"word": "금지", "label": "禁止", "en": "ban"}
+{"word": "기대", "label": "期待", "en": "expectation", "vi": "mong đợi"}
+{"word": "기분", "label": "氣分", "en": "mood", "vi": "tâm trạng"}
+{"word": "기억", "label": "記憶", "en": "memory"}
+{"word": "기적", "label": "奇跡", "en": "miracle"}
+{"word": "기준", "label": "基準", "en": "standard", "vi": "tiêu chuẩn"}
+{"word": "기회", "label": "機會", "en": "opportunity"}
+{"word": "긴장", "label": "緊張", "en": "tension", "vi": "căng thẳng"}
+{"word": "나침반", "label": "羅針盤", "en": "compass"}
+{"word": "남자", "label": "男子", "en": "man"}
+{"word": "낭만", "label": "浪漫", "en": "romance", "vi": "lãng mạn"}
+{"word": "낭비", "label": "浪費", "en": "waste"}
+{"word": "다정", "label": "多情", "en": "kind"}
+{"word": "다채", "label": "多彩", "en": "colorful", "vi": "muôn màu muôn vẻ"}
+{"word": "단어", "label": "單語", "en": "word", "vi": "từ"}
+{"word": "당당", "label": "堂堂", "en": "confident"}
+{"word": "당신", "label": "當身", "en": "you"}
+{"word": "당장", "label": "當場", "en": "right now"}
+{"word": "대답", "label": "對答", "en": "answer"}
+{"word": "대화", "label": "對話", "en": "conversation"}
+{"word": "도망", "label": "逃亡", "en": "escape", "vi": "trốn chạy"}
+{"word": "도시", "label": "都市", "en": "city"}
+{"word": "도착", "label": "到着", "en": "arrive", "vi": "đến nơi"}
+{"word": "등장", "label": "登場", "en": "appearance"}
+{"word": "마법", "label": "魔法", "en": "magic", "vi": "ma thuật"}
+{"word": "만족", "label": "滿足", "en": "satisfaction"}
+{"word": "매력", "label": "魅力", "vi": "sức hấp dẫn"}
+{"word": "매번", "label": "每番", "en": "every time", "vi": "mỗi lần"}
+{"word": "매일", "label": "每日", "en": "every day", "vi": "mỗi ngày"}
+{"word": "매일매일", "label": "每日每日", "en": "daily", "vi": "ngày ngày"}
+{"word": "명예", "label": "名譽", "en": "honor"}
+{"word": "모험", "label": "冒險", "en": "adventure"}
+{"word": "목적지", "label": "目的地", "en": "destination"}
+{"word": "목표", "label": "目標", "en": "goal"}
+{"word": "몰입", "label": "沒入", "en": "immersion", "vi": "mải mê"}
+{"word": "무대", "label": "舞臺", "en": "stage", "vi": "sân khấu"}
+{"word": "무리", "label": "無理", "en": "too much"}
+{"word": "무시", "label": "無視", "vi": "coi thường"}
+{"word": "무한", "label": "無限", "en": "infinite"}
+{"word": "문제", "label": "問題", "en": "problem"}
+{"word": "미래", "label": "未來", "en": "future", "vi": "tương lai"}
+{"word": "미로", "label": "迷路", "en": "maze", "vi": "mê cung"}
+{"word": "미소", "label": "微笑", "en": "smile"}
+{"word": "미안", "label": "未安", "en": "sorry"}
+{"word": "박수", "label": "拍手", "vi": "vỗ tay"}
+{"word": "반대편", "label": "反對便", "en": "opposite side", "vi": "phía đối diện"}
+{"word": "발견", "label": "發見", "vi": "phát hiện"}
+{"word": "방금", "label": "方今", "vi": "vừa mới"}
+{"word": "방법", "label": "方法", "en": "way"}
+{"word": "방식", "label": "方式", "en": "way"}
+{"word": "방향", "label": "方向", "en": "direction"}
+{"word": "방황", "label": "彷徨", "en": "wandering", "vi": "lang thang"}
+{"word": "복잡", "label": "複雜", "en": "complicated"}
+{"word": "본능", "label": "本能", "en": "instinct"}
+{"word": "분위기", "label": "雰圍氣", "vi": "bầu không khí"}
+{"word": "불완전", "label": "不完全", "en": "imperfect", "vi": "không hoàn hảo"}
+{"word": "비교", "label": "比較", "en": "compare", "vi": "so sánh"}
+{"word": "비밀", "label": "祕密", "vi": "bí mật"}
+{"word": "비행기", "label": "飛行機", "en": "plane", "vi": "máy bay"}
+{"word": "상상", "label": "想像", "en": "imagination"}
+{"word": "상처", "label": "傷處", "en": "wound", "vi": "vết thương"}
+{"word": "상태", "label": "狀態", "en": "state"}
+{"word": "색칠", "label": "色漆", "en": "color", "vi": "tô màu"}
+{"word": "선명", "label": "鮮明", "en": "clear"}
+{"word": "선물", "label": "膳物", "en": "gift", "vi": "món quà"}
+{"word": "선율", "label": "旋律", "en": "melody", "vi": "giai điệu"}
+{"word": "선택", "label": "選擇", "en": "choice"}
+{"word": "설명", "label": "說明", "en": "explain"}
+{"word": "세계", "label": "世界", "en": "world"}
+{"word": "세상", "label": "世上", "en": "world"}
+{"word": "세포", "label": "細胞", "en": "cell"}
+{"word": "소년", "label": "少年", "en": "boy"}
+{"word": "소란", "label": "騷亂", "en": "noisy"}
+{"word": "소원", "label": "所願", "en": "wish"}
+{"word": "속도", "label": "速度", "en": "speed"}
+{"word": "수만", "label": "數萬", "vi": "hàng vạn"}
+{"word": "순간", "label": "瞬間", "en": "moment", "vi": "khoảnh khắc"}
+{"word": "습관", "label": "習慣", "en": "habit"}
+{"word": "승리", "label": "勝利", "en": "victory"}
+{"word": "시간", "label": "時間", "en": "time"}
+{"word": "시계", "label": "時計", "vi": "đồng hồ"}
+{"word": "시동", "label": "始動", "en": "start"}
+{"word": "시련", "label": "試鍊", "vi": "thử thách"}
+{"word": "시선", "label": "視線", "en": "gaze", "vi": "ánh mắt"}
+{"word": "시야", "label": "視野", "en": "sight"}
+{"word": "시작", "label": "始作", "vi": "bắt đầu"}
+{"word": "신호", "label": "信號", "en": "signal"}
+{"word": "실패", "label": "失敗", "en": "failure"}
+{"word": "심장", "label": "心臟", "en": "heart"}
+{"word": "악몽", "label": "惡夢", "en": "nightmare"}
+{"word": "약속", "label": "約束", "en": "promise", "vi": "hứa hẹn"}
+{"word": "어색", "label": "語塞", "en": "awkward"}
+{"word": "어차피", "label": "於此彼", "vi": "dù sao"}
+{"word": "언어", "label": "言語", "en": "language"}
+{"word": "여전", "label": "如前", "en": "as before", "vi": "vẫn"}
+{"word": "연습", "label": "練習", "en": "practice"}
+{"word": "열기", "label": "熱氣", "en": "heat"}
+{"word": "열정", "label": "熱情", "en": "passion"}
+{"word": "영원", "label": "永遠", "en": "forever"}
+{"word": "영혼", "label": "靈魂", "en": "soul"}
+{"word": "예고", "label": "豫告", "vi": "báo trước"}
+{"word": "예상", "label": "豫想", "en": "expectation"}
+{"word": "예측", "label": "豫測", "en": "predict"}
+{"word": "오만", "label": "傲慢", "en": "arrogance"}
+{"word": "오해", "label": "誤解", "en": "misunderstanding", "vi": "hiểu lầm"}
+{"word": "온기", "label": "溫氣", "en": "warmth", "vi": "hơi ấm"}
+{"word": "온도", "label": "溫度", "en": "temperature", "vi": "nhiệt độ"}
+{"word": "완벽", "label": "完璧", "en": "perfect", "vi": "hoàn hảo"}
+{"word": "완성", "label": "完成", "en": "complete"}
+{"word": "왕관", "label": "王冠", "en": "crown"}
+{"word": "외계인", "label": "外界人", "en": "alien", "vi": "người ngoài trái đất"}
+{"word": "욕망", "label": "欲望", "en": "desire"}
+{"word": "욕심", "label": "欲心", "en": "greed", "vi": "tham lam"}
+{"word": "용기", "label": "勇氣", "en": "courage"}
+{"word": "우산", "label": "雨傘", "en": "umbrella", "vi": "ô"}
+{"word": "우연", "label": "偶然", "en": "chance"}
+{"word": "우주", "label": "宇宙", "en": "universe"}
+{"word": "운명", "label": "運命", "en": "fate"}
+{"word": "원래", "label": "元來", "vi": "vốn dĩ"}
+{"word": "위로", "label": "慰勞", "vi": "an ủi"}
+{"word": "위태", "label": "危殆", "vi": "nguy hiểm"}
+{"word": "위험", "label": "危險", "en": "dangerous"}
+{"word": "은밀", "label": "隱密", "en": "secret", "vi": "bí mật"}
+{"word": "음악", "label": "音樂", "en": "music"}
+{"word": "의미", "label": "意味", "en": "meaning", "vi": "ý nghĩa"}
+{"word": "의심", "label": "疑心", "en": "doubt", "vi": "nghi ngờ"}
+{"word": "이상", "label": "異常", "en": "strange"}
+{"word": "이유", "label": "理由", "en": "reason"}
+{"word": "인사", "label": "人事", "vi": "chào hỏi"}
+{"word": "인생", "label": "人生", "en": "life"}
+{"word": "일상", "label": "日常", "en": "everyday life"}
+{"word": "자극", "label": "刺戟", "en": "stimulate", "vi": "kích thích"}
+{"word": "자신", "label": "自信", "en": "confidence", "vi": "tự tin"}
+{"word": "자유", "label": "自由", "en": "free"}
+{"word": "자존심", "label": "自尊心", "en": "pride", "vi": "lòng tự trọng"}
+{"word": "잔상", "label": "殘像", "en": "afterimage", "vi": "dư ảnh"}
+{"word": "잔인", "label": "殘忍", "en": "cruel"}
+{"word": "장면", "label": "場面", "en": "scene", "vi": "cảnh"}
+{"word": "전부", "label": "全部", "en": "all"}
+{"word": "전율", "label": "戰慄", "vi": "rùng mình"}
+{"word": "전쟁", "label": "戰爭", "en": "war"}
+{"word": "절대", "label": "絕對", "vi": "tuyệt đối"}
+{"word": "절망", "label": "絕望", "en": "despair", "vi": "tuyệt vọng"}
+{"word": "절벽", "label": "絕壁", "vi": "vách đá"}
+{"word": "점점", "label": "漸漸", "en": "gradually", "vi": "dần dần"}
+{"word": "정답", "label": "正答", "en": "correct answer", "vi": "đáp án đúng"}
+{"word": "정신", "label": "精神", "en": "mind"}
+{"word": "조심", "label": "操心", "en": "caution", "vi": "cẩn thận"}
+{"word": "존재", "label": "存在", "en": "existence"}
+{"word": "종일", "label": "終日", "en": "entire day", "vi": "cả ngày"}
+{"word": "주변", "label": "周邊", "en": "around", "vi": "xung quanh"}
+{"word": "주위", "label": "周圍", "vi": "xung quanh"}
+{"word": "주인공", "label": "主人公", "en": "main character", "vi": "nhân vật chính"}
+{"word": "주저", "label": "躊躇", "en": "hesitation", "vi": "do dự"}
+{"word": "중심", "label": "中心", "en": "center"}
+{"word": "중요", "label": "重要", "en": "important", "vi": "quan trọng"}
+{"word": "지구", "label": "地球", "en": "Earth"}
+{"word": "지금", "label": "只今", "en": "now", "vi": "bây giờ"}
+{"word": "직진", "label": "直進", "vi": "đi thẳng"}
+{"word": "진실", "label": "眞實", "en": "truth"}
+{"word": "진심", "label": "眞心", "en": "sincerity"}
+{"word": "질문", "label": "質問", "en": "question", "vi": "câu hỏi"}
+{"word": "질투", "label": "嫉妬", "en": "jealousy"}
+{"word": "차이", "label": "差異", "en": "difference"}
+{"word": "착각", "label": "錯覺", "vi": "nhầm lẫn"}
+{"word": "찰나", "label": "刹那", "en": "instant"}
+{"word": "책임", "label": "責任", "en": "responsibility"}
+{"word": "천국", "label": "天國", "en": "heaven"}
+{"word": "천사", "label": "天使", "en": "angel"}
+{"word": "청춘", "label": "靑春", "en": "youth"}
+{"word": "추락", "label": "墜落", "en": "fall"}
+{"word": "추억", "label": "追憶", "en": "memory"}
+{"word": "축제", "label": "祝祭", "en": "festival", "vi": "lễ hội"}
+{"word": "충분", "label": "充分", "vi": "đủ"}
+{"word": "취향", "label": "趣向", "vi": "sở thích"}
+{"word": "친구", "label": "親舊", "en": "friend", "vi": "bạn"}
+{"word": "침대", "label": "寢臺", "en": "bed", "vi": "giường"}
+{"word": "침묵", "label": "沈默", "en": "silence"}
+{"word": "태도", "label": "態度", "en": "attitude"}
+{"word": "태양", "label": "太陽", "en": "sun", "vi": "mặt trời"}
+{"word": "통제", "label": "統制", "en": "control"}
+{"word": "투명", "label": "透明", "en": "clear", "vi": "trong suốt"}
+{"word": "특별", "label": "特別", "en": "special"}
+{"word": "파도", "label": "波濤", "en": "wave"}
+{"word": "판단", "label": "判斷", "en": "judgment"}
+{"word": "편견", "label": "偏見", "en": "prejudice"}
+{"word": "평범", "label": "平凡", "en": "ordinary", "vi": "bình thường"}
+{"word": "평생", "label": "平生", "en": "entire life"}
+{"word": "포기", "label": "抛棄", "en": "give up", "vi": "từ bỏ"}
+{"word": "폭풍", "label": "暴風", "en": "storm"}
+{"word": "표정", "label": "表情", "en": "facial expression", "vi": "vẻ mặt"}
+{"word": "표현", "label": "表現", "en": "expression"}
+{"word": "피곤", "label": "疲困", "en": "tired", "vi": "mệt mỏi"}
+{"word": "필요", "label": "必要", "en": "need"}
+{"word": "한계", "label": "限界", "en": "limit", "vi": "giới hạn"}
+{"word": "항상", "label": "恒常", "en": "always", "vi": "luôn luôn"}
+{"word": "행복", "label": "幸福", "en": "happy"}
+{"word": "행운", "label": "幸運", "en": "luck", "vi": "vận may"}
+{"word": "향기", "label": "香氣", "vi": "mùi thơm"}
+{"word": "현실", "label": "現實", "en": "reality"}
+{"word": "혈관", "label": "血管", "en": "blood vessel"}
+{"word": "호기심", "label": "好奇心", "en": "curiosity", "vi": "tính tò mò"}
+{"word": "혼돈", "label": "混沌", "en": "chaos", "vi": "hỗn độn"}
+{"word": "혼란", "label": "混亂", "en": "confusion"}
+{"word": "화려", "label": "華麗", "en": "splendid"}
+{"word": "확인", "label": "確認", "en": "check"}
+{"word": "환상", "label": "幻想", "vi": "ảo tưởng"}
+{"word": "황홀", "label": "恍惚", "vi": "ngây ngất"}
+{"word": "후회", "label": "後悔", "en": "regret", "vi": "hối hận"}
+{"word": "흔적", "label": "痕跡", "en": "trace", "vi": "dấu vết"}
+{"word": "흥미", "label": "興味", "en": "interest", "vi": "hứng thú"}
+{"word": "희망", "label": "希望", "en": "hope"}
+{"word": "희미", "label": "稀微", "vi": "mờ nhạt"}
