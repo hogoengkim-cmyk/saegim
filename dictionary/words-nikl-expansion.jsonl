@@ -1,4 +1,4 @@
-{"_meta": {"layer": "학습용 어휘 목록 확장", "version": "v2026.12.09", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["국립국어원 「한국어 학습용 어휘 목록」(https://www.korean.go.kr), 공공누리 제1유형 — 표제어·원어·등급"], "description": "dict-expansion.js. 목록의 원어와 글자 훈음 표만으로 기계적으로 만든 항목(AI가 지은 뜻 없음).", "rows": 440, "generated_from_commit": "ea10d158c7d93d7607429f52c89557ed8bb04921"}}
+{"_meta": {"layer": "학습용 어휘 목록 확장", "version": "v2026.12.09b", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["국립국어원 「한국어 학습용 어휘 목록」(https://www.korean.go.kr), 공공누리 제1유형 — 표제어·원어·등급"], "description": "dict-expansion.js. 목록의 원어와 글자 훈음 표만으로 기계적으로 만든 항목(AI가 지은 뜻 없음).", "rows": 440, "generated_from_commit": "4526bda5f5eeb12a9858ff5b5ae4396a08cf3d3f"}}
 {"word": "구입", "label": "購入", "level": "C"}
 {"word": "급속", "label": "急速", "level": "C"}
 {"word": "내외", "label": "內外", "level": "C"}

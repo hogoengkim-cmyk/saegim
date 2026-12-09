@@ -1,4 +1,4 @@
-{"_meta": {"layer": "한자 훈음(글자)", "version": "v2026.12.09", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["한국어 위키낱말사전(https://ko.wiktionary.org), CC BY-SA 4.0"], "description": "content.js 의 HANJA_HUN. 한자 한 글자의 훈·음(예: 天 → 하늘 천).", "rows": 1028, "generated_from_commit": "ea10d158c7d93d7607429f52c89557ed8bb04921"}}
+{"_meta": {"layer": "한자 훈음(글자)", "version": "v2026.12.09b", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["한국어 위키낱말사전(https://ko.wiktionary.org), CC BY-SA 4.0"], "description": "content.js 의 HANJA_HUN. 한자 한 글자의 훈·음(예: 天 → 하늘 천).", "rows": 1028, "generated_from_commit": "4526bda5f5eeb12a9858ff5b5ae4396a08cf3d3f"}}
 {"hanja": "庭", "hun": "뜰 정"}
 {"hanja": "園", "hun": "동산 원"}
 {"hanja": "定", "hun": "정할 정"}

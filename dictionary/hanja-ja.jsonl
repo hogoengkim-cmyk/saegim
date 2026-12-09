@@ -1,4 +1,4 @@
-{"_meta": {"layer": "일본 신자체 대응", "version": "v2026.12.09", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["새김자막(Saegim) — AI 두 모델 합의, 자형이 바뀌는 글자만"], "description": "dict-hanja-ja.js. 한국 정자 → 일본 신자체.", "rows": 293, "generated_from_commit": "ea10d158c7d93d7607429f52c89557ed8bb04921"}}
+{"_meta": {"layer": "일본 신자체 대응", "version": "v2026.12.09b", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["새김자막(Saegim) — AI 두 모델 합의, 자형이 바뀌는 글자만"], "description": "dict-hanja-ja.js. 한국 정자 → 일본 신자체.", "rows": 293, "generated_from_commit": "4526bda5f5eeb12a9858ff5b5ae4396a08cf3d3f"}}
 {"ko": "乘", "ja": "乗"}
 {"ko": "亂", "ja": "乱"}
 {"ko": "佛", "ja": "仏"}

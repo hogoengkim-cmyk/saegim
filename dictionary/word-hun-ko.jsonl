@@ -1,4 +1,4 @@
-{"_meta": {"layer": "낱말 단위 훈음", "version": "v2026.12.09", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["한국어 위키낱말사전(https://ko.wiktionary.org)·영어 위키낱말사전(https://en.wiktionary.org), CC BY-SA 4.0 — 글자 훈", "새김자막(Saegim) — 낱말 소리에 맞는 읽기 선택(AI 두 모델 합의 포함)"], "description": "content.js 의 HUN_BY_WORD. 한 글자에 읽기가 여럿일 때 낱말 소리에 맞춘 훈음.", "rows": 262, "generated_from_commit": "ea10d158c7d93d7607429f52c89557ed8bb04921"}}
+{"_meta": {"layer": "낱말 단위 훈음", "version": "v2026.12.09b", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["한국어 위키낱말사전(https://ko.wiktionary.org)·영어 위키낱말사전(https://en.wiktionary.org), CC BY-SA 4.0 — 글자 훈", "새김자막(Saegim) — 낱말 소리에 맞는 읽기 선택(AI 두 모델 합의 포함)"], "description": "content.js 의 HUN_BY_WORD. 한 글자에 읽기가 여럿일 때 낱말 소리에 맞춘 훈음.", "rows": 262, "generated_from_commit": "4526bda5f5eeb12a9858ff5b5ae4396a08cf3d3f"}}
 {"word": "부잣", "label": "富者", "hun": "부유할 부·사람 자"}
 {"word": "수돗", "label": "水道", "hun": "물 수·길 도"}
 {"word": "숫자", "label": "數字", "hun": "셀 수·글자 자"}

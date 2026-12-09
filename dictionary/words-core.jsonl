@@ -1,4 +1,4 @@
-{"_meta": {"layer": "기본 사전(확장 내장)", "version": "v2026.12.09", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["국립국어원 「한국어 학습용 어휘 목록」(https://www.korean.go.kr), 공공누리 제1유형 — 표제어·원어·등급(level)", "새김자막(Saegim) — 뜻(gloss)·문맥 낱말(keywords)·고유명사 항목"], "description": "확장 content.js 의 DICTIONARY. label=원어(한자 또는 로마자), level=학습용 어휘 목록 등급(A/B/C, 목록 밖이면 없음).", "rows": 2075, "generated_from_commit": "ea10d158c7d93d7607429f52c89557ed8bb04921"}}
+{"_meta": {"layer": "기본 사전(확장 내장)", "version": "v2026.12.09b", "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)", "sources": ["국립국어원 「한국어 학습용 어휘 목록」(https://www.korean.go.kr), 공공누리 제1유형 — 표제어·원어·등급(level)", "새김자막(Saegim) — 뜻(gloss)·문맥 낱말(keywords)·고유명사 항목"], "description": "확장 content.js 의 DICTIONARY. label=원어(한자 또는 로마자), level=학습용 어휘 목록 등급(A/B/C, 목록 밖이면 없음).", "rows": 2075, "generated_from_commit": "4526bda5f5eeb12a9858ff5b5ae4396a08cf3d3f"}}
 {"word": "마케팅", "label": "MARKETING"}
 {"word": "얼리 어답터", "label": "EARLY ADOPTER"}
 {"word": "정원", "label": "庭園", "gloss": "뜰", "keywords": ["저택", "꽃", "나무", "뜰"], "level": "B"}

@@ -1,4 +1,4 @@
-# 새김자막 일반 사전 v2026.12.09
+# 새김자막 일반 사전 v2026.12.09b
 
 새김자막(Saegim) 크롬 확장이 자막 위에 한자·원어와 뜻을 띄울 때 쓰는 **일반 사전**이다.
 K팝 곡별 데이터와 가사는 이 묶음에 들어 있지 않다.
@@ -15,7 +15,7 @@ K팝 곡별 데이터와 가사는 이 묶음에 들어 있지 않다.
 | `hanja-hun-ko.jsonl` | 한자 훈음(글자) | 1,028 | CC BY-SA 4.0 | 한국어 위키낱말사전(https://ko.wiktionary.org), CC BY-SA 4.0 |
 | `word-hun-ko.jsonl` | 낱말 단위 훈음 | 262 | CC BY-SA 4.0 | 한국어 위키낱말사전(https://ko.wiktionary.org)·영어 위키낱말사전(https://en.wiktionary.org), CC BY-SA 4.0 — 글자 훈<br>새김자막(Saegim) — 낱말 소리에 맞는 읽기 선택(AI 두 모델 합의 포함) |
 | `char-gloss.jsonl` | 글자 뜻(영어·베트남어·스페인어) | 1,545 | CC BY-SA 4.0 | 새김자막(Saegim) — AI 두 모델 합의분<br>베트남어 독음 대조 자료: Unicode, Inc. Unihan Database(https://www.unicode.org/charts/unihan.html), Unicode License V3(kVietnamese, 값을 옮겨 싣지 않고 대조에만 사용)·한국어 위키낱말사전(https://ko.wiktionary.org)·영어 위키낱말사전(https://en.wiktionary.org), CC BY-SA 4.0 |
-| `word-gloss.jsonl` | 낱말 뜻(영어·베트남어) | 240 | CC BY-SA 2.0 KR | 국립국어원 한국어기초사전(https://krdict.korean.go.kr), CC BY-SA 2.0 KR — 대역어<br>새김자막(Saegim) — 대역어 중 하나를 AI 두 모델이 따로 골라 같을 때만 채택 |
+| `word-gloss.jsonl` | 낱말 뜻(영어·베트남어·스페인어) | 4,570 | CC BY-SA 2.0 KR | 국립국어원 한국어기초사전(https://krdict.korean.go.kr), CC BY-SA 2.0 KR — 대역어<br>새김자막(Saegim) — 대역어 중 하나를 AI 두 모델이 따로 골라 같을 때만 채택, 이어 품질 관문(기초사전 첫 뜻풀이 대역어 + 셋째 모델 확인) 통과분만 |
 | `hanja-ja.jsonl` | 일본 신자체 대응 | 293 | CC BY-SA 4.0 | 새김자막(Saegim) — AI 두 모델 합의, 자형이 바뀌는 글자만 |
 | `hanja-zht.jsonl` | 번체(대만) 자형 대응 | 44 | Unicode License V3 | Unicode, Inc. Unihan Database(https://www.unicode.org/charts/unihan.html), Unicode License V3 |
 
@@ -25,7 +25,7 @@ K팝 곡별 데이터와 가사는 이 묶음에 들어 있지 않다.
 - `hanja-hun-ko.jsonl`: content.js 의 HANJA_HUN. 한자 한 글자의 훈·음(예: 天 → 하늘 천).
 - `word-hun-ko.jsonl`: content.js 의 HUN_BY_WORD. 한 글자에 읽기가 여럿일 때 낱말 소리에 맞춘 훈음.
 - `char-gloss.jsonl`: dict-hun-en/vi/es.js 의 HUN_EN·HUN_VI·HUN_ES. 낱말을 이루는 한자 글자별 뜻(' · '로 구분). vi_type=sino_vietnamese_reading 이면 한월 독음.
-- `word-gloss.jsonl`: dict-hun-en/vi.js 의 WORD_EN·WORD_VI. 한국어기초사전 대역어에서 고른 낱말 단위 뜻.
+- `word-gloss.jsonl`: dict-hun-en/vi/es.js 의 WORD_EN·WORD_VI·WORD_ES. 한국어기초사전 대역어에서 고른 낱말 단위 뜻.
 - `hanja-ja.jsonl`: dict-hanja-ja.js. 한국 정자 → 일본 신자체.
 - `hanja-zht.jsonl`: dict-hanja-zht.js. 한국 정자 → 대만 표준 자형(Unihan 이체 정보로 명백한 것만). Unicode 저작권·허락 고지를 함께 배포해야 한다.
 
@@ -61,6 +61,6 @@ K팝 곡별 데이터와 가사는 이 묶음에 들어 있지 않다.
 
 ## 판과 생성 커밋
 
-- 판: v2026.12.09
-- 생성 원본 커밋: `ea10d158c7d93d7607429f52c89557ed8bb04921`
+- 판: v2026.12.09b
+- 생성 원본 커밋: `4526bda5f5eeb12a9858ff5b5ae4396a08cf3d3f`
 - 새 판은 같은 내보내기 스크립트로 다시 만든다. 숫자는 판마다 늘어날 수 있다.
