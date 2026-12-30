@@ -23,74 +23,41 @@
 </head>
 <body>
 <h1>새김자막 — 개인정보처리방침</h1>
-<p class="updated">최종 수정일: 2026-11-19</p>
+<p class="updated">최종 수정일: 2026-12-30</p>
 
-<p><b>요약: 새김자막은 기본 상태에서 어떤 사용자 데이터도 개발자 서버로 보내지 않습니다.</b> 자막 처리와 뜻 표시는 사용자의 브라우저 안에서 이루어집니다. 곡 사전이 없는 영상에서 사용자가 <b>"Request Saegim" 버튼을 누를 때만</b> 그 영상의 ID와 한국어 자막을 보내 새 곡 사전을 만듭니다. 버튼을 쓰지 않아도 다른 기능은 똑같이 쓸 수 있습니다.</p>
+<p><b>요약: 새김자막 1.0.6부터는 사용자 데이터를 개발자 서버로 보내지 않습니다.</b> 자막 처리와 뜻 표시는 사용자의 브라우저 안에서 이루어집니다. 곡을 요청하는 "Request Saegim" 버튼과 자동 전송 기능은 1.0.6에서 없앴습니다.</p>
 
-<p><b>적용 시점:</b> 이 방침은 "Request Saegim" 버튼이 포함된 버전부터 적용됩니다. 그 전 버전(0.5.0부터)은 안내 화면이나 팝업에서 직접 켠 사용자에 한해 재생 중 자동으로 보냈고, 0.5.0 이전 버전은 사용자 데이터를 보내지 않았습니다.</p>
+<p><b>적용 시점:</b> 이 방침은 1.0.6부터 적용됩니다. 1.0.5 이하 버전을 쓰고 있다면 아래 "1.0.5 이하 버전"을 함께 읽어 주세요.</p>
 
-<h2>보내는 정보</h2>
+<h2>확장이 접속하는 곳</h2>
 <ul>
-  <li><b>보내는 때</b> — 곡 사전이 없고 유튜브의 <b>한국어 수동 자막</b>(자동 생성·자동 번역 자막 제외)이 있는 영상에서 버튼을 누를 때. 처음 누를 때는 보내는 내용과 쓰임을 알리고 확인을 받습니다.</li>
-  <li><b>보내는 것</b> — 그 영상의 <b>영상 ID</b>, 한국어 자막의 <b>글자와 시작 시각·길이</b>, <b>확장 프로그램 버전</b>.</li>
-  <li><b>보내지 않는 것</b> — 이름, 계정, 이메일, 쿠키, 다른 영상의 시청 기록, 영상 주소의 다른 값, 사용자를 구분하는 고유 번호, 사용자가 직접 고친 자막 스크립트.</li>
-  <li><b>서버 접속 정보</b> — 인터넷 요청에는 IP 주소가 따라옵니다. 서버는 IP 주소 원본을 저장하지 않고, 아래 표의 해시 값만 남용 방지와 중복 집계 방지에 씁니다.</li>
-  <li><b>이전에 자동 전송을 직접 켠 사용자</b> — 그 설정은 사용자가 끄기 전까지 유지되어, 곡 사전이 없는 영상의 같은 정보를 재생 중에 보냅니다(같은 영상은 7일에 한 번). 새로 켜도록 권하지 않으며 팝업이나 안내 화면에서 끌 수 있습니다.</li>
+  <li><b>YouTube</b> — 보고 있는 영상의 자막을 유튜브에서 받습니다. 받은 자막은 브라우저 안에서만 처리합니다.</li>
+  <li><b>Netlify</b>(<code>https://saegim-644f6d0d.netlify.app</code>) — 곡 사전 묶음(곡별 뜻 데이터)을 주기적으로 통째로 내려받습니다. 어떤 영상을 보고 있는지, 자막, 쿠키는 보내지 않습니다. 인터넷 요청이므로 IP 주소와 브라우저 종류 같은 접속 정보는 Netlify에 전달됩니다.</li>
 </ul>
-<p>곡 사전 묶음(곡별 뜻 데이터)은 주기적으로 통째로 내려받고, 곡을 요청한 뒤에는 준비됐는지 보려고 최대 6분 동안 30초마다 다시 받습니다. 묶음을 받을 때는 어떤 영상을 보고 있는지 보내지 않습니다.</p>
-
-<h2>사용 목적</h2>
-<ul>
-  <li>받은 자막은 그 곡이 원곡 가사인지 확인하고 <b>그 곡의 곡 사전(낱말과 뜻)을 만드는 데에만</b> 씁니다.</li>
-  <li>만든 곡 사전은 곡 사전 묶음에 들어가 <b>그 곡을 보는 모든 새김자막 사용자</b>에게 쓰입니다.</li>
-  <li>영상 ID는 공식 K팝 채널의 영상인지 확인하고 곡을 구분하는 데 씁니다. 곡별 요청 수는 어떤 곡을 먼저 준비할지 정하는 데 씁니다.</li>
-  <li>광고, 사용자 분석, 신용 평가, 판매에는 쓰지 않습니다.</li>
-</ul>
-
-<h2>받는 곳</h2>
-<ul>
-  <li><b>개발자 서버</b> — <code>https://211.233.206.154</code> (「모두의 AI 실험실」이 제공하는 클라우드 서버, 개발자가 운영). 곡 요청을 받고 곡 사전 묶음을 내줍니다.</li>
-  <li><b>AI 서비스</b> — 「모두의 AI 실험실」이 제공하는 AI 서비스에 자막 글자와 곡 제목·아티스트를 보내 곡 사전을 만듭니다. IP 주소는 전달하지 않습니다.</li>
-  <li><b>YouTube Data API(Google)</b> — 서버 목록에 없는 영상은 영상 ID로 채널·제목·자막 유무·길이를 확인합니다. 자막과 IP 주소는 전달하지 않습니다.</li>
-  <li><b>Netlify</b> — 곡 사전 묶음을 내려받는 곳입니다. 사용자가 보낸 데이터를 받지 않습니다.</li>
-</ul>
-
-<h2>서버에 남는 것과 보관 기간</h2>
-<div class="table"><table>
-  <tr><th>항목</th><th>내용</th><th>보관</th></tr>
-  <tr><td>자막 글자</td><td>처리 대기·처리 중인 곡의 자막 글자</td><td>처리가 끝나면 바로 삭제. 가사 문장은 곡 사전·처리 기록·로그에 남기지 않습니다.</td></tr>
-  <tr><td>곡 사전</td><td>영상 ID, 아티스트, 곡 제목, 공개일, 낱말, 원어, 뜻, 표시 여부와 판정 값, 원곡 판정 결과(사유 글 제외), 요청을 보낸 확장 버전과 제출 횟수</td><td>서비스 운영 기간. 낱말·뜻은 공개 묶음으로 배포됩니다.</td></tr>
-  <tr><td>줄 지문</td><td>자막 줄을 정리해 만든 SHA-256 해시의 앞 12자리. 같은 곡인지 가리는 데 씁니다.</td><td>서비스 운영 기간</td></tr>
-  <tr><td>처리 기록</td><td>영상 ID, 처리 상태와 사유 코드, 아티스트, 곡 제목, 채널 ID, 공개일, 확장 버전, 제출 횟수, 낱말 수, 처리 시각. 거절한 영상은 영상 ID, 사유 코드, 확장 버전, 시각만 남깁니다.</td><td>서비스 운영 기간</td></tr>
-  <tr><td>곡별 요청 수</td><td>영상 ID별 합계, 처음·마지막 요청 시각. 누가 요청했는지는 없습니다.</td><td>서비스 운영 기간</td></tr>
-  <tr><td>AI 사용량</td><td>영상 ID, 모델, 사용량, 시각</td><td>서비스 운영 기간</td></tr>
-  <tr><td>IP 해시</td><td>날마다 바뀌는 비밀값으로 만든 IP 해시와 제출 시각. 영상 ID와 함께 저장하지 않습니다.</td><td>24시간 안에 삭제</td></tr>
-  <tr><td>중복 집계 표지</td><td>같은 사람의 같은 곡 요청을 하루 한 번만 세려고 IP 주소와 영상 ID를 함께 해시한 값. 서버 메모리에만 둡니다.</td><td>날이 바뀌거나 서버가 다시 시작되면 사라짐</td></tr>
-  <tr><td>일별 합계</td><td>제출 수, 영상 확인 횟수</td><td>약 7일</td></tr>
-  <tr><td>서비스 로그</td><td>영상 ID, 곡 제목, 후보 낱말, 처리 결과. IP 주소와 가사 문장은 남기지 않습니다.</td><td>서버의 로그 보관 설정에 따름</td></tr>
-</table></div>
-<p>공개 곡 사전 묶음에는 곡 제목, 아티스트, 낱말, 원어, 뜻, 표시 여부와 함께 보류되었거나 띄울 낱말이 없는 영상의 ID가 들어갑니다. 가사 문장과 요청 수는 들어가지 않습니다.</p>
+<p>이 두 곳 말고는 접속하지 않습니다. 이름, 계정, 이메일, 시청 기록, 사용자를 구분하는 고유 번호를 모으지 않고, 광고나 사용자 분석에 쓰는 도구도 없습니다.</p>
 
 <h2>기기 안에 저장하는 것</h2>
-<p><code>chrome.storage.local</code>에 다음을 저장하며 개발자에게 보내지 않습니다: 사용자가 직접 고친 자막 스크립트, 새김 표시 언어, 버튼 첫 확인 여부, 자동 전송 설정, 내려받은 곡 사전 묶음, 곡 요청을 보낸 영상 ID와 시각(7일 뒤 지움), 업데이트 알림.</p>
-
-<h2>선택과 삭제</h2>
-<ul>
-  <li>버튼을 누르지 않으면 아무것도 보내지 않습니다. 첫 확인 화면에서 취소해도 보내지 않습니다.</li>
-  <li>자동 전송을 켠 적이 있으면 팝업("Also send automatically while watching")이나 안내 화면에서 끌 수 있고, 끄면 자동 전송이 멈춥니다.</li>
-  <li>확장을 삭제하면 기기 안에 저장한 내용도 함께 지워집니다.</li>
-  <li>서버에는 사용자를 구분하는 정보가 없어 누가 보낸 요청인지 찾을 수 없습니다. 특정 영상의 곡 사전과 요청 수를 지우길 원하면 영상 주소를 아래 메일로 보내 주세요.</li>
-</ul>
+<p><code>chrome.storage.local</code>에 다음을 저장하며 개발자에게 보내지 않습니다: 사용자가 직접 고친 자막 스크립트, 새김 표시 언어, 내려받은 곡 사전 묶음, 업데이트 알림. 이전 버전이 저장한 곡 요청 설정, 요청 기록, 옛 서버에서 받은 곡 사전 묶음은 1.0.6으로 업데이트할 때 지웁니다. 확장을 삭제하면 기기 안에 저장한 내용도 함께 지워집니다.</p>
 
 <h2>확장 프로그램 권한과 사용 목적</h2>
 <ul>
-  <li><b>호스트 권한(<code>*://*.youtube.com/*</code>)</b> — 재생 중인 영상의 자막을 읽어 뜻을 표시하고, 영상 제목 아래에 요청 버튼을 보이는 데 씁니다.</li>
+  <li><b>호스트 권한(<code>*://*.youtube.com/*</code>)</b> — 재생 중인 영상의 자막을 읽어 뜻을 표시하는 데 씁니다.</li>
   <li><b><code>storage</code> 권한</b> — 위 "기기 안에 저장하는 것"에 씁니다.</li>
-  <li><b>서버 통신</b> — 별도 권한을 추가하지 않고, 위에 적은 경우에만 개발자 서버로 보냅니다. 원격 코드는 받거나 실행하지 않습니다.</li>
+  <li><b>원격 코드</b> — 곡 사전 묶음은 데이터(JSON)이며, 원격 코드는 받거나 실행하지 않습니다.</li>
+</ul>
+
+<h2>1.0.5 이하 버전</h2>
+<p>곡 요청을 받던 개발자 서버(<code>https://211.233.206.154</code>, 「모두의 AI 실험실」이 제공한 클라우드)는 2026-12-31에 운영을 끝냅니다. <b>1.0.5 이하 버전은 그 뒤에도 이 주소로 곡 사전 묶음을 받으려 접속하고, 버튼을 누르거나 자동 전송을 켜 두었다면 아래 정보를 보내려 합니다.</b> 이 주소는 이후 개발자와 관계없는 곳이 쓰게 될 수 있으니 1.0.6 이상으로 업데이트해 주세요. 업데이트 전에는 버튼을 누르지 말고, 자동 전송을 켠 적이 있으면 팝업("Also send automatically while watching")에서 꺼 주세요.</p>
+<ul>
+  <li><b>보낸 때</b> — 곡 사전이 없고 한국어 수동 자막이 있는 영상에서 "Request Saegim" 버튼을 누르고 확인했을 때. 0.5.0부터 자동 전송을 직접 켠 사용자는 재생 중에도(같은 영상은 7일에 한 번). 0.5.0 이전 버전은 보내지 않았습니다.</li>
+  <li><b>보낸 것</b> — 영상 ID, 한국어 자막의 글자와 시작 시각·길이, 확장 프로그램 버전. 이름, 계정, 쿠키, 다른 영상의 시청 기록, 사용자 고유 번호는 보내지 않았습니다.</li>
+  <li><b>쓴 곳</b> — 그 곡의 곡 사전을 만드는 데에만 썼습니다. 이를 위해 자막 글자와 곡 제목·아티스트를 「모두의 AI 실험실」 AI 서비스에, 영상 ID를 YouTube Data API(Google)에 보냈습니다.</li>
+  <li><b>지운 것</b> — 자막 글자는 처리가 끝나면 바로, IP 주소를 바꾼 해시 값은 24시간 안에 지웠습니다. IP 주소 원본은 저장하지 않았습니다.</li>
+  <li><b>남은 것</b> — 곡 사전, 영상 ID별 처리 기록과 요청 수 합계, 자막 줄을 알아볼 수 없게 바꾼 해시(줄 지문). 개발자가 보관하며, 누가 요청했는지는 들어 있지 않습니다. 곡 사전은 공개 묶음으로 배포됩니다. 특정 영상의 기록을 지우길 원하면 영상 주소를 아래 메일로 보내 주세요.</li>
 </ul>
 
 <h2>Chrome 웹 스토어 사용자 데이터 정책</h2>
-<p>새김자막이 받은 정보의 사용과 전송은 <b>Limited Use 요구 사항을 포함한 Chrome Web Store User Data Policy</b>를 따릅니다. 사용자 데이터는 위에 적은 단일 목적에만 쓰고, 판매하지 않으며, 광고나 신용 평가에 쓰지 않습니다. 사람이 사용자별 데이터를 읽는 일은 없고, 운영·보안·법적 의무에 필요할 때만 곡 단위 기록을 확인합니다.</p>
+<p>새김자막이 받은 정보의 사용과 전송은 <b>Limited Use 요구 사항을 포함한 Chrome Web Store User Data Policy</b>를 따릅니다. 사용자 데이터를 판매하지 않으며, 광고나 신용 평가에 쓰지 않습니다.</p>
 
 <h2>내장 사전 데이터의 출처</h2>
 <p>이 확장은 국립국어원 「한국어 학습용 어휘 목록」(공공누리 제1유형), 국립국어원 우리말샘(CC BY-SA 2.0 KR), 한국어 위키낱말사전(CC BY-SA 4.0)을 바탕으로 만든 사전을 내장합니다. 이는 사용자 개인정보가 아니라 확장 프로그램에 포함된 정적 콘텐츠입니다.</p>
@@ -103,9 +70,9 @@
 
 <h2 lang="en">English summary</h2>
 <div lang="en">
-<p>By default, Saegim sends no user data to the developer's server. Only when you press <b>Request Saegim</b> on a video without a song dictionary does it send the video ID, the Korean subtitle text with its timing, and the extension version. The first press asks you to confirm. Users who turned on automatic sending in an earlier version keep that choice until they turn it off.</p>
-<p>The data is used to check the song and build its song dictionary, which is then available to all Saegim users. It goes to the developer's server (211.233.206.154) and the Modu AI Lab AI service. The video ID may be checked with the YouTube Data API.</p>
-<p>Subtitle text is deleted when processing ends. The server keeps the song dictionary, song and processing records, hashed subtitle-line fingerprints, and a request count per video that does not say who asked. IP addresses are not stored as they are: a daily-changing hash is deleted within 24 hours.</p>
+<p>From version 1.0.6, Saegim sends no user data to the developer's server. Subtitles are processed in your browser. The <b>Request Saegim</b> button and automatic sending were removed in 1.0.6.</p>
+<p>The extension connects to two places only: YouTube, to read the subtitles of the video you are watching, and Netlify, to download the whole set of song dictionaries. The download does not include which video you are watching, subtitles or cookies. Like any web request, it carries your IP address and browser information to Netlify.</p>
+<p><b>Version 1.0.5 and earlier:</b> the developer's server (211.233.206.154) closes on 2026-12-31. These versions still try to connect to that address, and the address may later belong to someone else, so please update to 1.0.6 or later. Until then, do not press the button, and turn off automatic sending in the popup if you turned it on. When you pressed the button or had automatic sending on, those versions sent the video ID, the Korean subtitle text with its timing and the extension version, only to build that song's dictionary with the Modu AI Lab AI service and the YouTube Data API. Subtitle text was deleted after processing and hashed IP addresses within 24 hours. The developer keeps the song dictionaries, hashed subtitle-line fingerprints, and processing records and request counts per video, which do not say who asked.</p>
 <p>The use and transfer of information received from this extension adhere to the <b>Chrome Web Store User Data Policy, including the Limited Use requirements</b>. Data is not sold and is not used for advertising or creditworthiness.</p>
 </div>
 </body>
